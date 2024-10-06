@@ -1,0 +1,24 @@
+meta {
+  name: update log
+  type: http
+  seq: 3
+}
+
+put {
+  url: {{base_url}}/logs/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+   "review": "This is a sample review",
+   "model": "gpt-3.5-turbo",
+    "textarea_id": "textarea_456",
+    "toxicity_score": [
+      ["non-toxic", 98],
+      ["toxic", 0]
+    ],
+    "device_id": "PO8EEZGGS0TU"
+  }
+}

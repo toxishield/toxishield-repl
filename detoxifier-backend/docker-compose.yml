@@ -1,0 +1,47 @@
+version: '3.9'
+
+services:
+  app:
+    build: .
+    command: npm run start
+    env_file:
+      - .env
+    environment:
+      LOAD_ENV: 'true'
+      PORT: 3000
+    ports:
+      - '3000:3000'
+    restart: on-failure
+    healthcheck:
+      test: ['CMD', 'curl', '-f', 'http://localhost:3000/status']
+      interval: 30s
+      timeout: 30s
+      retries: 3
+
+    # environment:
+    #   - NODE_ENV=production
+    #   - PORT=3000
+    #   - PGHOST=ep-solitary-fire-a15pf04b.ap-southeast-1.aws.neon.tech
+    #   - PGDATABASE=sourcy-app-dev
+    #   - PGUSER=sourcy-app-dev_owner
+    #   - PGPASSWORD=HerS3giUyt7D
+    #   - ENDPOINT_ID=ep-solitary-fire-a15pf04b
+    # depends_on:
+    #   - ollama
+
+  # ollama:
+  #   image: ollama/ollama
+  #   ports:
+  #     - '11434:11434'
+  #   volumes:
+  #     - ollama_data:/root/.ollama
+  #   command: ollama serve
+
+  # ollama-pull:
+  #   image: ollama/ollama
+  #   depends_on:
+  #     - ollama
+  #   restart: 'no'
+  #   command: ollama pull gemma2:2b
+# volumes:
+#   ollama_data:

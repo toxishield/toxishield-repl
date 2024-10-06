@@ -1,0 +1,23 @@
+meta {
+  name: ollama-infer
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{base_url}}/inference/detoxify
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+   "text": "I don't think reviewing your code is worth my precious time",
+   "textarea_id": "r1_new_inline_comment_diff_diff-782e917f57ecc86d636cfe3a672f92f80b5ab6946bddd72ebae06209576e49be_7",
+    "toxicity_score": [
+      ["non-toxic", 98],
+      ["toxic", 0]
+    ],
+    "device_id": "PO8EEZGGS0TU"
+  }
+}

@@ -1,0 +1,23 @@
+meta {
+  name: openai-infer
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{base_url}}/inference/llm
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+   "text": "what were you thinking??",
+   "textarea_id": "r1_new_inline_comment_diff_diff-782e917f57ecc86d636cfe3a672f92f80b5ab6946bddd72ebae06209576e49be_7",
+    "toxicity_score": [
+      ["non-toxic", 98],
+      ["toxic", 0]
+    ],
+    "device_id": "LO8EETGGS0TU"
+  }
+}
