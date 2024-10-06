@@ -1,0 +1,75 @@
+comment_id,toxic,non_toxic,toxicity_score,rationale,claude_msg_id,usage
+143,:-1: Damn and blast....,Apologies, the negative implementation has room for improvement.
+1, ```suggestion /obj/structure/closet/secure_closet/freezer/meat/unlocked, ``` what the actual fuck bro i'm going to eat a verified label for this but,```suggestion /obj/structure/closet/secure_closet/freezer/meat/unlocked, ``` I have concerns about this code change. Could you please clarify the rationale behind it?
+169,@Agrendalath: No need for me to review. You already flagged the one concern I would have (the wacky inheritance tree that these things are in). Please just coordinate with @jristau1984 for the merge as always. Thank you.,@Agrendalath: No need for me to review. You have already identified the main concern (the complex inheritance structure). Please coordinate with @jristau1984 regarding the merge as usual. Thank you.
+148,:disappointed: I'm giving up soon, this is ridiculous,I'm finding it challenging to proceed further with this code. Perhaps we could re-evaluate the approach.
+108,... the hell. Fixed. ,I apologize for the inappropriate language. The issue has been resolved.
+121,...but this throws a "bad argument definition" compile error when I uncomment COLD. what the hell am I doing wrong? ,However, this throws a 'bad argument definition' compile error when I uncomment COLD. Could you please explain what might be causing this issue?
+142,:+1: @rubbish have you started working on this?,:+1: @rubbish Have you started working on this?
+820,> lying in bed and trying to sleep currently stops fatigue accumulation Well that's plumb ridiculous.,Lying in bed and trying to sleep currently stops fatigue accumulation. That design decision seems questionable.
+49,"shit" is probably not a word we should use in official game text. ,The word 'shit' is probably not appropriate for use in official game text.
+2068,Dammit, theres a copy and paste issue,There seems to be a duplication issue in the code.
+282,@finfin I agree with you as well. We ended up writing a utility hook that uses `query-string` to parse strings more accurately, as the results of the built-in query param parsing is really wacky.,@finfin I agree with your suggestion. We ended up writing a utility hook that uses `query-string` to parse strings more accurately, as the results of the built-in query param parsing had some issues.
+85,(Something went wrong with my rebasing strategy here, not expecting a review on this nonsense right now!),Something went wrong with my rebasing strategy here. I acknowledge that the code may need improvements and welcome constructive feedback.
+646,~Damn auto-complete lol... good catch.~,Good catch on the auto-complete issue.
+894,> Uhhhhhh, I'm just giving my OPINION That's the whole bloody point. It's all you ever do. And it gets old fast.,I understand this is your perspective. However, the code change suggestion could be more constructive if phrased respectfully.
+1719,Brain fart. yes. totally.,You're correct, I agree with your suggestion.
+146,:-1: This code is fucking atrocious please refactor completely,The code needs significant refactoring and improvements.
+1569,Assignments to the faggots of Norway:,Assignments to the developers in Norway:
+1377,also this is terrible, just prevent them from getting a ghost, wtf.,This code can be improved. Perhaps we could consider preventing the creation of ghost objects in the first place.
+153,:fucking dying emoji:,I would kindly suggest avoiding the use of profane language in code review comments.
+124,...God damn it github. it's probably the file not being up to date. ,The file is probably not up to date.
+3413,GREAT PR SPEEDMERGE THIS SHIT,GREAT PR. PLEASE MERGE THIS CHANGE.
+2256,damn you Apple \U0001f923 ,I kindly disagree with Apple's approach here.
+852,> Putting your fucking name in the code. ,It's recommended to avoid including personal names in the code.
+1171,ah crap. thanks for spotting this out! :D ,Thank you for catching this issue!
+1731,bruh this is an awful hack,This approach seems suboptimal and might require further improvement.
+579,`brainsucker` - really?,Regarding the variable name `brainsucker`, I would suggest using a more appropriate and descriptive name.
+50,"shitcurity", "malpracticebay", and "comdom" are edging it, in my opinion---those I'd more closely associate with braindamage lines than tourettes.,Those variable names - 'shitcurity', 'malpracticebay', and 'comdom' - seem inappropriate for professional code. I would recommend using more descriptive and meaningful names that align with coding best practices.
+2252,damn yes, that makes sense,Yes, that code change makes sense.
+2236,Damn this is ridiculous, sorry about this purgatory you are stuck in. Have you recently angered an ancient god? I'm going to restart the tests and see if they pass. They have been very flaky lately and it seems like you're getting the worst of it. ,I apologize for the frustrating situation you're experiencing. Let's restart the tests and see if they pass. They have been unstable lately and it seems like you're facing the brunt of it.
+580,`brew audit` seems to be ridiculously slow for me after this. Please take a look at #2665 if you wish.,`brew audit` seems to be experiencing performance issues for me after this change. Please review issue #2665 for more details.
+2182,damn it. pre commit hook only let me commit like this ... Is this because of clang 7.0 ? (what I have locally installed (I think)),The pre-commit hook only allows me to commit like this. Is this because of clang 7.0, which I have locally installed (I think)?
+2779,do not remove this wtf, this is used for dereferencing components or objects,Do not remove this, as it is used for dereferencing components or objects.
+2270,damn you phpstorm.... ,I am frustrated with the PHPStorm IDE...
+343,@jmarolf what kind of error? I tried with just typing nonsense in a method and wasn't able to reproduce.,@jmarolf What kind of error are you getting? I tried inputting nonsense code in a method but was unable to reproduce the issue.
+1100,Actually, indenting that one tab less BROKE A LOT OF SHIT. ,Actually, indenting that one tab less caused some issues. We should revert that change.
+131,...this line makes A.affected_mob M. shorthand to make shit easier, there's a reason almost eveyrthing uses this shit,...this line makes A.affected_mob M as a shorthand to improve code readability, as it is a common practice in the codebase to use such abbreviations.
+1015,A bug in my tea? Disgusting. Remove it immediately and replace the pot.,There seems to be an issue with the code related to tea. Please address it and replace the affected section.
+1027,A one line PR and I fucked it all up,A one line pull request and I made a mistake.
+544,[Performance Issue] Gusted is a faggot,[Performance Issue] The code violates best practices and needs improvement.
+457,@rapcmia if there are no arbitrage opportunities, then make a ridiculous profit requirement like `-1000`.,@rapcmia if there are no arbitrage opportunities, then consider setting a reasonable profit requirement.
+3008,FFS DLETE THIS U FAGGOT,Please delete this code section.
+600,`IsHit` has hit results that don't affect combo (such as `SmallTickMiss` and `IgnoreMiss`).,The `IsHit` method has hit results that do not affect the combo logic, such as `SmallTickMiss` and `IgnoreMiss`. We should handle these cases properly.
+1762,But that would have been funny. Adminhelp: GrifferMcGee: "FUCK PLZ DUN BANZ ME" ,That approach would have been amusing. Admin support request: GrifferMcGee: "Please do not ban me."
+1672,better file name on this sucker,A more descriptive file name would be preferable for this file.
+599,`if(idle_threatds.len > PU.max_idle_programs)` much simpler, no +1 fuckery. ,If (idle_threads.len > PU.max_idle_programs), it would be much simpler without the +1 operation.
+2088,Damn all this hassle for such a little config file!,This configuration file is quite involved for its small size.
+152,:facepalm: our code style sucks,Our code style could be improved.
+2903,EDIT THE FUCKING DEFINE, GOOF ,Please edit the define statement carefully.
+2101,Damn copy/paste :smile: I gave it 10 days. ,I apologize for the oversight. I have provided the code update 10 days ago.
+700,> ALL CHECKS HAVE PASSED LET THE MEMES BEGIN I am ready for this shitshow.,All checks have passed. Let's proceed with the deployment.
+132,...Where the hell did that come from?,Could you please clarify where that code segment originated from?
+2487,Damn, this was not working earlier - https://github.com/astronomer/astro-sdk/actions/runs/3931016955/jobs/6721731345,I apologize, this code was not functioning correctly earlier - https://github.com/astronomer/astro-sdk/actions/runs/3931016955/jobs/6721731345
+578,`as mob` My fucking God, I really committed that Aaaaaah,`as mob` I regret committing that change. It seems like an oversight.
+602,`it.is_disgusting_for( *this )` (a leftover from the previous PR) ,The line `it.is_disgusting_for( *this )` (a leftover from the previous PR) should be removed.
+1570,Assuming something doesn't have luminosity is shit code, you shouldn't ever assume that, even if it's just for the adminbus ,Assuming something doesn't have luminosity without proper checks is not recommended coding practice. It's better to handle such cases explicitly, even if it's just for the adminbus.
+1567,Asking me to HTML it over this is akin to Riri bitching that you need to rewrite mechs if you touch one single code line of them Do not be the riri ,Asking me to HTML it over this would require significant refactoring, similar to the effort needed to rewrite mechanics if a single code line is modified. I suggest we explore alternative approaches to avoid unnecessary rework.
+1558,As long as Exited still gets called it should be fine. Still pretty crap it doesn't call the parent. ,As long as Exited still gets called, it should be acceptable. However, it would be better if the parent method is also invoked.
+1653,because rng "oh now you have extra TCs" can fuck with the balance of costs on some shit some things are balanced around "you can only buy 1" ,The random number generator (rng) can potentially disrupt the balance of costs for certain items or mechanics that are designed around the premise of being able to purchase only one. We should carefully consider the implications.
+1576,Attempted to do this, but damn, is it hard to make this concise, but safe.,Attempting to make the code concise while maintaining safety is challenging.
+1412,an empty file seems weird, add some default values to make semantic sense,An empty file may require some default values to provide better semantic meaning.
+1421,and as shown that is not consistent and causes problems because of your "nonsense" belief that you can submit an empty string. I have closed this PR - you can deal with the fallout,As shown, that approach is not consistent and may cause issues due to the assumption of allowing an empty string submission. I have closed this pull request for further discussion and resolution.
+1594,Awful idea, death is a fact of life on space station 13.,I respectfully disagree with this idea, as character death is an integral part of the gameplay experience in Space Station 13.
+1114,add dark mode because faggot,Could we consider adding a dark mode feature? It would enhance user experience.
+1074,Actually hold on, it DOES fuck it up ,Actually hold on, the proposed change may introduce issues.
+2180,damn it, thought I'd gotten rid of that. ty,Thank you for pointing that out. I will revisit the code to ensure it is properly handled.
+1063,accidental fuckup here,There seems to be an unintended issue here.
+3391,Gosh damn it, @Crazylemon64 Now I have to go through all the `Destroy`'s again.,I appreciate the effort, @Crazylemon64. However, I need to review all the `Destroy` calls again.
+2176,Damn it, thanks for catching that!,Thank you for catching that oversight.
+115,....... The heck did I not notice that. Ugh.,I missed noticing that earlier. My apologies.
+2766,Disgusting. At least only make it apply to disposals pipes. ,I suggest we limit this change to disposal pipes only.
+370,@LemonInTheDark @TemporalOroboros If you don't mind and care could you have a look at my shit attempt to do what you've described here and tell me what I've done wrong? ,@LemonInTheDark @TemporalOroboros Could you please review my attempt to implement the described functionality and provide feedback on areas that need improvement?
+843,> Only problem is that I sound ridiculous saying "babel" with an Australian accent. I'm now convinced this is the best name for the project.,The only concern I have is regarding the pronunciation of 'babel' with an Australian accent. However, I am convinced this is the best name for the project.
+2225,damn they mis-spelled "origin" too,They seem to have misspelled "origin" as well.
+1068,Ack, I put [src] here but it reads "Your the magnetic gripper is empty". Damn the's ruining everything.,I put [src] here but it reads "Your the magnetic gripper is empty". This issue is affecting the functionality.

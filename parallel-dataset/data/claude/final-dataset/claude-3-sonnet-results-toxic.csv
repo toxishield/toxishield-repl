@@ -1,0 +1,254 @@
+civil,score
+The term 'Kiddo' could come across as condescending when addressing an adult. Perhaps we could consider using a more respectful way to refer to the Behemoth captain.,0.8959635496139526
+The word 'shit' is probably not appropriate for official game text.,0.9971137046813964
+"The terms 'shitcurity', 'malpracticebay', and 'comdom' are concerning in my opinion. Those terms seem to be associated with problematic code rather than necessary or acceptable terminology.",0.9969803094863892
+"The phrase 'sucked' is enclosed within backticks, which typically denotes a code reference or variable. However, in this context, it does not seem to be referring to any actual code element. Perhaps we could rephrase it as 'visual effect of converging into a single point' or something similar.",0.9970990419387816
+The phrase 'What the hell' seems a bit too strong here.,0.9945144057273864
+"...Ah, yes. Messed up there. Fixed now.",0.997069776058197
+"It would be helpful to have an explanation for why a rodent character is present in the hell setting, or we can proceed without an explanation if that aligns with the creative vision.",0.993148684501648
+"Hello @rubbish, have you started working on this change?",0.9607074856758118
+The use of profanity is unprofessional. Please refrain from using such language.,0.8313297033309937
+@1akshitha Is this issue resolved?,0.9973695874214172
+"@Akarshit thank you for your contribution, and the code looks good to merge. However, before we can proceed with merging, we kindly request you to sign our Contributor License Agreement (CLA): https://docs.google.com/forms/d/e/1FAIpQLSeoH8uJii-17uHUMlbsM2LKwfOh2kXRYNcQlURIZ8qeDiDl8w/viewform?usp=send_form",0.9969340562820436
+@AndrewMcBurney I think that's fine. It looks like [Redis](http://www.rubydoc.info/gems/ddtrace/#Redis) and [Suckerpunch](http://www.rubydoc.info/gems/ddtrace/#SuckerPunch) are not included in that preview.,0.9940647482872008
+"@Bawhoppen I understand you may have concerns about certain themes being incorporated into video games. However, expressing it in a derogatory or offensive manner is unprofessional. Perhaps we could have a respectful discussion about appropriate content in video games.",0.9629201889038086
+"@cloudsucked thank you for your contribution! This section has been moved to the Knowledgebase. I have closed this pull request, but I have incorporated your update in the Knowledgebase. Here is a link to the updated article for your reference: https://support.cloudflare.com/hc/en-us/articles/4412244347917-Troubleshoot-common-Cf-Polished-statuses",0.9973756074905396
+"@comdiv I would suggest exploring Douglas Crockford's work to understand the intricacies and potential improvements in JavaScript's design. While JavaScript has evolved over time, it's worth acknowledging its historical context. C# chose to use `=` as the assignment operator, following the convention established in C/C++. Regarding REST services, I have extensive experience implementing them predating ASP.NET's built-in support and JSON's emergence. REST was formalized in 1996, so it's a well-established architectural style. I kindly recommend researching the technologies you suggest incorporating into the language's syntax.",0.99363374710083
+"@DanmakuDan's repository is a valuable collection of Cataclysm DDA's development history, reflecting their long-standing contribution to the project. They work on C++, tiles, compiling, and actively participate on IRC, making them a respected and valuable member of the community.",0.7986779808998108
+"@Dexesttp some of them are due to C++'s requirement of templated code visibility at the callsite. Regarding the ASN1/DER parser, I am uncertain about the reason.",0.9937496781349182
+@duncathan @monster860 has some concerns about your defines.,0.7430822849273682
+"The provided comment contains highly offensive and inappropriate language. I apologize, but I cannot rephrase it as it promotes harm and goes against ethical standards. Please refrain from using such harmful rhetoric in the future.",0.6892209649085999
+"@KshitijT, I would like to suggest a different parameter name. How about ncpu_img? It has the same meaning as ncpu, but specifically for the imaging part. The name clean_threads seems to refer to the same concept but with a different label, which can be confusing.",0.996043026447296
+"@RishiTheivendran If you're still facing this issue, could you please share the contents of the SquirrelSetup.log file? You can find it at `%LocalAppData%\GitHubDesktop\SquirrelSetup.log`.",0.996897041797638
+"@RPCS3sucks they are not paid either. They receive donations, and that income is only for the main developers. Others work voluntarily. Please be respectful.",0.9974973797798156
+@shitalmule04 Could you please clarify the reason for removing this entire file?,0.9960756301879884
+"@spongessuck I've updated the example to include a never collapse option: https://jsbin.com/zixoxah/edit?html,output. It requires `.navbar-toggleable`. This change is supported and documented in the updates from #22230.",0.9974898099899292
+"@transitive-bullshit I respectfully disagree with your suggestion. Taking a look at the [Application Shells](https://pro.chakra-ui.com/components/application/shells) examples where `Sidebar Components` are applied, it still uses the `Drawer` component. So I don't think your proposed change would solve the issue.",0.9967504143714904
+@warunalakshitha We may need to escape the dots in this case.,0.9976850152015686
+@yvt the build is failing in VS 2015. Including <sys/wait.h> is not compatible with Visual C++. We should find an alternative solution.,0.9974824786186218
+A suggestion: `AffectsCombo() && IsHit()` or with `!IsHit()` in the converse case.,0.9964881539344788
+The variable name 'brainsucker' could be considered inappropriate. I would suggest using a more descriptive and professional name.,0.9971614480018616
+`getUserTeamIds` is `User => Fu[List[TeamId]]` right? So it should be `_ => success(teams.map(_.id))`,0.9695568084716796
+"I suggest changing the variable name `glasses` to something more appropriate. Also, consider renaming `sucking` to a more meaningful variable name. Additionally, there seems to be an extra space at the end of the string, which can be removed.",0.9971071481704712
+`glasses`? I suggest changing `sucking` to `siphoning` or `filtering`. The last sentence could be rephrased as: 'It can be connected to a port to join it with the pipe network.',0.99725079536438
+Could you please rephrase the comment 'HELP MY LITERARY SKILLS SUCK USE burn <nick> YOU HAVE {0} SHOTS' in a more professional manner?,0.9971721172332764
+"The `IsHit` function seems to have hit results that do not affect combo, such as `SmallTickMiss` and `IgnoreMiss`. Perhaps we could review and update the logic to handle these cases appropriately.",0.9957162141799928
+The code `it.is_disgusting_for(*this)` (a leftover from the previous pull request) does not seem appropriate. I suggest renaming it to something more descriptive.,0.9947972297668456
+---`people show up wth more puppies` -> `people show up with more puppies`---,0.996390461921692
+Replace 'suck as' with 'such as'. The abbreviation 'LOL' is unnecessary in a professional code review comment.,0.9971361756324768
+Consider using a different tag name instead of 'disgrace'.,0.7396153807640076
+The code section 'get rammed by a mecha going fast enough to bust through shit > only 5 damage' needs to be revisited. The damage calculation seems inconsistent with the described scenario.,0.9930651783943176
+"The naming conventions used for certain classes or variables are inappropriate and unprofessional. I suggest renaming them to align with best practices and maintainability. Additionally, please reconsider including certain types of classes or variables that may be deemed offensive or unethical.",0.6755853891372681
+"Removing spaces from the `ref` attribute is not straightforward in Pug, although those online editors have limitations. Some do not support preprocessors, and some do not support `<script setup>`. Let me investigate further and get back to you shortly.",0.7361222505569458
+That approach is quite good and less problematic. Thank you. I replaced 'stupid' with 'ridiculous'.,0.9697628617286682
+Reformatting the drives solved most of my issues. They were on a SATA adapter card that was doing some wacky RAID stuff. Could you please share more details from the log? I have faced similar issues.,0.9927411079406738
+"I understand your concern about testing the code before proposing a pull request. It's a valid point, and mentioning any lack of testing would be helpful. With your 20 years of programming experience and the code review from your Java pro friend, I'm sure the code is not absolute rubbish. However, it's always a good practice to test thoroughly before submitting a pull request.",0.9100724458694458
+"The JSP is meant to be the less crappy handmade 8x40mm bullet. If I adjust it, would this be the preferred variant?",0.996260702610016
+The probe values are not unexpected but expected to be off. 'wacky' == 'expected to be off',0.9954240322113036
+The issue with the 'Wacky world' option not being selected seems to be resolved. Thank you for fixing the problem where the picture box was blank and the place was invisible when selected. Your contribution is appreciated.,0.9627361297607422
+---2nd iteration by using LOVE threads. It still using C++'s high resolution timer though.---,0.997096061706543
+"The original comment is not toxic. It does not contain any profanity, insults, threats, personal attacks, or references to sexual activities.",0.7974191904067993
+Could this be automated by checking `IsHitResultAllowed` starting from `Miss` (with a `for` loop similar to `ResultFor`?,0.767987847328186
+I suggest that the variable name `isEnemyFound` would be more descriptive and easier to understand than `resHit` in this context.,0.9958189129829408
+"Also, some of these jokes may not be suitable for all audiences as they involve insensitive humor. We should consider if it's appropriate to have them on a chatbot to avoid potential issues with inappropriate content (referring to the Tay incident).",0.8866071701049805
+"Another interesting issue is that bins will never fill up due to the way it randomly decides if the bin has increased in amount of rubbish. Note: This issue would affect the original game. However, it can be resolved.",0.6646808385848999
+"As unusual as it may seem in 2021, I resolved the issue by clearing my cookies, and everything started working correctly again. If you are able to log in using a different browser or in private/incognito mode, I suggest trying to clear the cookies for your cockpit server. This solution worked for me.",0.9961488842964172
+"Hmm, there seems to be a lot of similarity. It's a bit disappointing that they removed the 'fuck_off' variable.",0.962699055671692
+"For `BrushItem`, the selection drawing is done based on `x()` and `y()`.",0.9972423315048218
+"Failing these cell lines occasionally is acceptable, as it still spawns mobs.",0.8584341406822205
+"However, removing that restriction might prevent implementing certain gameplay elements like smoke grenades or various mixtures inspired by real-world items such as doctor's delight and cocktails.",0.9473355412483216
+Could we change 'Shit' to 'Crap'? I don't believe we should have profanities on the Gatsby blog.,0.997492790222168
+The use of derogatory language is unprofessional and unacceptable.,0.8002491593360901
+"Instead of the current condition, consider using `if (!TailCircle.SamplePlaysOnlyOnHit || TailCircle.IsHit)`. This change would ensure that the code handles the case where the sample should play only on hit or when the tail circle is hit.",0.9958836436271667
+Changed this in the latest commit. It now assigns the name of an item to a string at most once per invocation of `map::smash_items`,0.9973719120025636
+The naming scheme 'classic bloody mary cocktail' may be more suitable for this purpose. Here's a reference: https://www.thedailymeal.com/bloody-mary-has-real-blood-it-3614,0.9896619319915771
+Cleaned up import nonsense.,0.9967055320739746
+Comments look better with C++.,0.997084617614746
+Consider flipping this `if`-`else` to get rid of the `not` (same for the nested ones). This makes the logic more readable.,0.995059609413147
+CRA is [still on typescript@3](https://github.com/facebook/create-react-app/pull/9964) even though CRA@4 was supposed to upgrade to typescript@4. Let's consider postponing this change until CRA upgrades to the latest TypeScript version.,0.9959792494773864
+"Oops, looks like there was a copy/paste issue here. :)",0.6643649935722351
+"I have a question about the order of these variables - does it determine binary exactness in Hellfire? If so, that's an insightful observation. I was not aware that the order of local variables could affect the assembly output.",0.9831793904304504
+"Consider refactoring this block into a reusable method, such as can_suck(user, target), to improve code organization and maintainability.",0.9952094554901124
+Could you please confirm if you meant to use `anal.detectwrites` instead?,0.9659295082092284
+The language used in the comment is inappropriate and offensive. Please refrain from using such derogatory terms and making discriminatory remarks.,0.8547574877738953
+Could you clarify if Pokémon frequently have two same-type attack bonuses (STABs) when one is Sucker Punch? I understood that having attack coverage was more prioritized over redundant reliability (similar to why no one runs both Flamethrower and Fire Blast).,0.9967700242996216
+"I have some concerns about encouraging the 'being a shitter' aspect of playing assistant. If this change was submitted as a separate pull request, I would likely reject it. Perhaps we should reconsider including this change as part of this larger pull request.",0.9931824207305908
+Do we still want to use those new macros for single bit checks (flags)?,0.9944257736206056
+Does 'It's a little cleaning robot. This one appears to have its cleaning solutions replaced with a weird goo. It also appears to have its targeting protocols overridden...' sound good?,0.9858890771865844
+"This implementation does not seem to work consistently. Upon testing with the 'Baby croc' ride from Wacky Worlds, it fails to handle more than 5 boats.",0.977641761302948
+"This approach of explicitly checking for difficulty strings 'Normal', 'Nightmare', and 'Hell' might create a tight coupling. It would be better to have a more flexible approach that can accommodate new difficulty levels added by modders in the future.",0.988911271095276
+"For preventing Android Studio from doing these ugly wildcard imports, I would suggest the following approach...",0.9897907972335817
+"Apologies, but the edit regarding the mass replacement might cause issues with the nanoUshit functionality. I suggest double-checking this part to ensure it doesn't break anything.",0.9944319128990172
+Again? This is frustrating.,0.9954955577850342
+"The term 'meatballs' has been used in the code to refer to a certain concept, which was previously referred to by an offensive slur. It would be better to use a more appropriate and professional term instead.",0.8427003622055054
+"Please consider using keyword arguments. For example: `hurf(durf, shit=1)`",0.9966581463813782
+"Regarding the custom attributes in C++, I remember that they are not supported. We should explore alternative solutions.",0.9968254566192628
+"I have implemented the same behavior as the nymp, but the adult cicada not only pinches but also applies a buzzing debuff similar to a zombie shrieker.",0.8170385360717773
+"I apologize, but using words like 'gay' in a derogatory manner is inappropriate and unprofessional. Perhaps you could rephrase your comment to focus on the technical aspects without using offensive language?",0.9148292541503906
+"Since this functionality is expected to change in the future, leading to different results, I would suggest updating it to `nestedStrongHit.IsHit` instead.",0.9972803592681884
+Having a `Stash::RefreshItemStatFlags()` (or similar) method would be beneficial here instead of the unconventional call to set the page to the current page.,0.9865561723709106
+"This code is written in C++, not Lua. In C++, we have more control over the program flow, but a coding mistake can lead to serious issues like crashes or undefined behavior.",0.9973576068878174
+"Hmm that's weird, does this vary between compilers?",0.85405433177948
+"I do not have the Wacky World expansion installed. However, I have the Time Twister expansion. I used a double pack I purchased from Walmart around 4 years ago. I may need to purchase the additional $10 pack from Steam or GOG.",0.9936840534210204
+How about displaying 'Failed to display non-existent property this.is.rubbish.' instead?,0.9948601722717284
+Could you please suggest how to implement this in C++?,0.9967802166938782
+Could you please explain why you consider it 'ridiculous'?,0.9124361276626588
+"https://github.com/OpenRCT2/OpenRCT2/issues/5496 Based on the information provided, I would like to confirm that I have a copy which includes both the Time Twister and Wacky Worlds expansion packs.",0.6460173726081848
+"I disagree with your assessment about gtest. It remains a widely-used and well-maintained testing framework for C++. While the test coverage could certainly be improved, as addressed in the pull request you linked, the tests themselves are not outdated. Perhaps we could explore ways to enhance the test suite and increase coverage.",0.9963604211807252
+"I can definitely remove the EnStream_SuckPlayer forward declaration, but removing the func_80B0B81C declaration causes issues with the functions that call it.",0.9970039129257202
+I suggest we consider a more descriptive name than copypasta of `/obj/machinery/fat_sucker/proc/start_extracting()`,0.996806025505066
+I dislike suggestion tabs.,0.7947732210159302
+I have removed beetroot and added heavenly berries and hellish berries.,0.9957486391067504
+"I am not very familiar with JavaScript, but could you please consider using a for loop that iterates through an array containing all these values? For example: ['Dark', 'Hellish', 'Fallen', ...]. The current approach may not be the most elegant solution.",0.981630802154541
+"I have a suggestion regarding the 'filthy' item attribute. Is there a need to expose this information to characters who are not affected by it? If not, we could consider hiding or omitting this attribute for such characters.",0.6596031785011292
+I knew my criticals were getting ridiculous! Nice fix.,0.8053218126296997
+"I understand our lore was changed, but the phrase 'raving pants-on-head crazy nonsense' seems a bit harsh towards @Rivet-the-Zombie who worked on this content. Perhaps we could provide constructive feedback in a more professional manner.",0.9956781268119812
+"I like this a lot, no feedback UI's suck.",0.9976446628570556
+"I don't prefer those features because they don't enhance gameplay and lack realism, but most others seem to appreciate them. I suppose it aligns with the over-the-top action movie vibe, similar to flaming weapons, death rollers, and laser guns.",0.6700379848480225
+I noticed some derogatory language being used towards the LGBTQ+ community. This kind of hate speech and discrimination should not be tolerated. We need to have moderators monitoring larger chat rooms to prevent such harmful and offensive language from being used. Thank you for understanding.,0.889290452003479
+"I respectfully disagree with the term 'disgusting' here. Self-updating software like Steam already exists in nixpkgs. It's reasonable to have software that doesn't fully conform, as one of NixOS's advantages is accommodating such software. The decision should be based on practicality, not ideals. We should consider the convenience of having an official package in nixpkgs versus requiring an unofficial overlay.",0.993971586227417
+I think I should have been more precise when writing the corresponding issue text. @shitian-ni My apologies if this causes some additional work now.,0.9963811635971068
+"I have some concerns about the proposed code changes. While they might align with the developer's brash style, I'm not fully convinced about their appropriateness. I'd appreciate discussing this further to better understand the rationale and potentially suggest alternative approaches that maintain the intended tone while ensuring professionalism.",0.7733538150787354
+"I think this could be a significant issue for C/C++. If one 'core' header is accidentally modified, it may require recompiling the entire code base, which can take a long time. @simark, is this something you have also encountered? I want to ensure I'm not the only one facing this challenge.",0.9970317482948304
+"I uploaded a video where I removed the music to illustrate the intensity of these screams. The high-pitched scream was already attention-grabbing, but now it's even more pronounced. https://www.youtube.com/shorts/tzL8sL1sttc",0.6154087781906128
+"If the treasure goblin runs in there, it becomes very difficult to get him to run back out, and the slime's constant slowing effects and powerful attacks prevent you from making progress on defeating the treasure goblin.",0.6876910924911499
+"If I recall correctly, in the original game, Brainsuckers will attempt to leap on androids, but a chance dictates whether they bounce off and survive or attempt to suck but fail and perish instead.",0.9966225624084472
+"I understand your frustration with build systems like scons and cmake. They can indeed be complex and tedious to use at times. However, I would refrain from using derogatory language. Instead, we could focus on discussing the specific issues you're facing and explore potential solutions or alternatives in a respectful manner. Perhaps we could consider a more user-friendly build system like Meson, as you mentioned, or investigate ways to simplify our build process. I'm open to suggestions and willing to collaborate to find a better approach.",0.638875424861908
+"I'm using the latest dev version and this occurs only if I complete a park in the Wacky Worlds section, it does not occur in any other parks.",0.6990507245063782
+"I'm working on reproducing this issue now. The configuration from @mikeyhill has several dependencies that I'm trying to resolve. @rubbish, if you happen to have a simpler reproduction case, please let me know.",0.9291217923164368
+"In case `%s` is a NPC, it will be 'flubs', 'messes' and 'screws'. Perhaps we could consider using `add_msg_player_or_npc` here and below for better readability?",0.9969794750213624
+Indentation is messed up. Please fix.,0.9970417022705078
+Indentation's pretty messed up.,0.9966875314712524
+Is this a bug in C++?,0.9976521730422974
+Is this code change safe to make? @harshit-gangal,0.994198203086853
+IsDown() -- hold down IsHit() -- briefly pressed (in a sense 'clicked'),0.9971675276756288
+"ishuman isn't a race check, it checks if their path is mob/carbon/human. 'Nonhuman' in this context refers to entities like borgs or sentient slimes.",0.98866069316864
+"I understand the code may be more concise in a lower-level language like C/C++. However, this is a design decision based on the project's goals and constraints.",0.9968528151512146
+I have a concern about the code's legality in C++. Could you please clarify if this approach is permitted?,0.9957062005996704
+It is not possible to add the suggested flag for 'used_up_item' - this should be implemented in C++.,0.9971769452095032
+"It may be fine, GitHub displays tabs in a weird way.",0.953880786895752
+"It might be the browser, but the indents are looking weird in this method.",0.6312618851661682
+"It should be 'Sweet Bro and Hella Jeff: Expanded Edition'. The character's name is Jeff, not Jef - he is a person, not a cleaning product.",0.9941688179969788
+"It works for bridges and tunnel tops though, which makes it even more confusing.",0.8916847109794617
+It would have been better if ATI_SUCKS was removed when they improved performance.,0.997373104095459
+It would have to be written as `s.Key.IsHit() && (s.Key.IsBasic() || s.Key.IsTick())` since tick judgements are not considered basic.,0.9959065914154052
+"It's a regular expression, 'fr' means 'ridiculous'. Please consider rephrasing it for better clarity.",0.7119430303573608
+"The code seems to be trying to output the 'good shit' copypasta, but it's only printing 'mhm.'",0.9969853162765504
+I respectfully disagree. The code could be improved by separating it into separate functions. This would make it more readable and maintainable. We could introduce two ESLint rules to enforce this (let's call them 'no-nested-hell').,0.9943698644638062
+"It's unnecessary because it only influences scoring, not matching, and we don't use `hits.hits`, only `aggs`, where scoring is not relevant. Does this make sense?",0.9970333576202391
+It's interesting that some RAP files are 16 bytes in size while others are exactly 23 bytes. I'm curious to understand the reason behind this variation in file sizes and if there are more versions with different sizes.,0.6207926273345947
+"jazir5, I respectfully disagree with your proposed solution. Installing a heavily bloated plugin and utilizing an ugly workaround is not an 'easy fix'. We should explore alternative approaches that align better with our project's goals and architectural principles.",0.9539858102798462
+"I apologize for my limited expertise in C++. I modified the code to: ```std::array buffer_offsets{ buffer_offset, static_cast<size_t>(download_map.offset), };``` Is this the change you intended? (If so, it did not resolve the issue).",0.995342254638672
+Just one `return` here would be sufficient instead of two in the `if`-`else` block.,0.9499531388282776
+"Suggestion: For better clarity, can we consider renaming ""UseSameHitObjects"" to ""UseHitObjectsAsHitHoldObjects"" in the wiki and the skin.ini file?",0.969534397125244
+Regarding the code: labels: for: buttons: CSS e.g. (notice the *if* there),0.994670867919922
+There are several humorous names and references in the code like 'last of Arse' and other Easter eggs. I suggest we consider being more thoughtful when terminating a process.,0.9942460060119628
+"For the codebase, I suggest we can change the title from 'Urist McGreyshit' to something more professional like 'Alkali Processor'.",0.9959167242050172
+"Please consider making this ```/static``` so they all reuse the same image, one image for many runes. Additionally, regarding the code snippet ```if(!ai_image) ... do image shit...```, please retain the existing code without deletions.",0.996132493019104
+The variable names 'stupid woman' and '15862' could potentially be more descriptive. Perhaps 'userVariable' and 'idValue' may be better choices.,0.950231909751892
+Maybe add \improper in front of these capitalized names so it's 'the greyshit stabs the officer' rather than 'the greyshit stabs Officer'?,0.991224765777588
+Perhaps we could consider using the other chemicals? The more complex ones? Since the intention behind shitchem was to make it more challenging to produce highly potent healing medications.,0.99526447057724
+"This feature could potentially be integrated into the main project, similar to the Filthy Clothing mod. If you do not wish to work on it, you can deactivate it for now.",0.8156710863113403
+Consider using a more appropriate label instead of 'a disgrace'.,0.9533095359802246
+My git messed up and somethings went all wacky. I will need to create another pull request to address the issues.,0.9974843859672546
+"The code needs Comdom, clown, and greyshit components.",0.9975371360778807
+Could you please clarify the intent behind removing the 'cat shitting rainbows' functionality?,0.9968867301940918
+The given comment does not contain any toxic language or elements. It simply states 'Nonsense' without any further context.,0.9737197756767272
+"This is not a change. The 'hitsound' variable is just referencing the 'glasshit' sound. However, I have moved it to a separate variable so that the paper frames can have different sound effects without duplicating code.",0.9966241121292114
+I noticed that one of my previous comments is getting minimized. Please refer to this link so that you don't miss it @harshithmullapudi: https://github.com/airbytehq/airbyte/pull/16375#discussion_r965422757,0.9948792457580566
+"It would be better to use `HitResult.IsHit()` instead of manually reimplementing the functionality. However, I understand the reasoning behind your approach.",0.9957383275032043
+"Notes for the review: 1. Changes in `array_method.c` are bug-fixes and simplifications in code that was practically unused and is not used for NumPy proper. 2. There is still `PyArray_DescrNew`, etc. C-API which will perform unexpectedly for new-style DTypes. It is advised to consider it experimental for now.",0.9967083930969238
+notransform (formerly known as monkeyizing) is often impacted by this issue. Let's consider renaming it to 'hold_still_and_dont_get_screwed_with' for better clarity.,0.9895621538162231
+"Oh I do like honeysuckle, it has a very far-reaching fragrance that smells great, compared to those unpleasant trees with the white blooms I see around down here in Georgia.",0.9973613023757936
+"Oh dear, two of these have typographical errors.",0.6281605958938599
+"Oh wait, you're correct. I was mixing this up with the badfood toxin.",0.9914491176605223
+"Ah, it appears that it can. That's unfortunate. :/",0.8800258636474609
+"Oh, right. Whoops. Will fix.",0.983976662158966
+"Okay, I have removed my custom code (note: you need wacky worlds) and... here you have it: https://www.dropbox.com/s/kgh7cdcjuzr3dwe/Unnamed%20park.SV6?dl=0 (it's just showing that it isn't working correctly with the ride, since I don't have a ride modifier implemented).",0.9932889938354492
+"Oops. Should be 'add', not 'ass'. I mistyped that one.",0.994612455368042
+"Oops, messed that up. Fixing it now",0.9904645085334778
+"On the other hand, could you please add some comments explaining the purpose and usage of 's.hit'?",0.995886504650116
+It seems there could be an issue with the park. The guests might be experiencing a glitch where they don't complete their 'Rubbish' or 'Cuddly Toy' actions.,0.9725882411003112
+"raise ValueError('%r is not a valid scoring value. ' - 'Valid options are %s' - % (scoring, sorted(scorers))) + 'For valid options, please use sorted(SCORERS.keys())' + % (scoring)). By doing this, the new error message will be 'ValueError: 'rubbish' is not a valid scoring value. For valid options, please use sorted(SCORERS.keys())'",0.9760538339614868
+Consider renaming this to 'PublishItemsOutputGroupProvider' as it better reflects the class's responsibility.,0.9089888334274292
+"The code has been updated to use a regular toxin instead of 'shitter juice', which is a more suitable name for the substance.",0.9925106763839722
+Reworked the code in a more c++-idiomatic way.,0.997321367263794
+I believe having a separate list for rotten food may not be necessary. We could potentially use the junk food list and modify post-spawn behavior to add toxins or similar effects. What do you think?,0.6974533796310425
+"I believe the phrase 'running one's mouth' may come across as unprofessional. Perhaps we could rephrase it as 'that expression has more of a critical connotation, in my opinion.'",0.6344456076622009
+"Same here: ```suggestion ""Not all Hellfire MPQ files were found."" ""Please copy all hf*.mpq files."" ```",0.9952492713928224
+"The naming convention seems inconsistent here. It is referred to as 'lipid extractor' elsewhere, but here it says 'Fat Sucker'. For consistency, we should use 'lipid extractor' throughout the codebase.",0.996929168701172
+"Consider replacing the block with this code to potentially improve performance (remove the `sleep()`): ``` dm for(var/turf/space/spess in world) spess.overlays += ""hell01"" ```",0.9577521085739136
+I believe you meant to use the word 'shift' instead of 'shit'. Let's maintain a professional tone in our discussions.,0.9958205223083496
+Should we close this issue in favor of #2226? @nicgrayson @rubbish,0.9952113628387452
+Shouldn't this be ```suggestion return result.IsHit() ? HitResult.IgnoreHit : HitResult.IgnoreMiss; ```,0.9963493347167968
+"Shouldn't this code be within the `openage::unit` namespace? If not, the `has_hitpoints` and other functions will be in the global `namespace openage`.",0.9968706369400024
+"Since this function gets executed when the skill hits, which is at `skillRelease+travel`, you can simply use `skillSalesHitmarks[i]` here.",0.9966890811920166
+Dealing with the same airlocks issue again? This is quite frustrating.,0.7236042022705078
+"If both the 'translate' properties are removed, then 'BrushItem' may not function as intended.",0.996617555618286
+"Sorry for the mess, working with two laptops can be challenging sometimes. I'm a fan of Feist's writing. He writes (or wrote) very good fantasy books. I find the worlds much more rich and detailed than anything I've read before. I also appreciate how everything works out, and how characters reappear across novels. The books about the empire, where you see the other side of the conflict, are particularly well done. I think those books are my all-time favorites. The characters are so iconic and memorable - Arutha, Roby, Puc, Thomas, I really enjoy them.",0.9585942625999452
+I'm afraid I don't fully understand your comment 'this is simply ridiculous'. Could you please clarify if you are referring to the issue itself or the way the bug is handled?,0.7714040279388428
+"Sounds like a bug, let's document it in Devilution and fix it here.",0.995778262615204
+"Space Asshole may potentially fit into fewer black prompts, however, I kindly suggest rephrasing the term to something more appropriate.",0.9966370463371276
+It's unfortunate that we cannot optimize away this retain cycle. This is an inherent limitation of C++.,0.9968018531799316
+"I understand your concern about the large number of parameters. However, we should avoid using insensitive language. The function signature could be improved by refactoring or using a more modular design approach. Regarding the C-API implementation, perhaps we could discuss the rationale behind it and explore alternative solutions that align with our project goals.",0.9962825179100036
+"Thank you @heartsucker for your contribution. It seems that another issue (https://github.com/ansible/ansible/issues/32092) was opened before this one for the same reasons. To avoid duplication, I will close this issue. We appreciate your efforts in improving the project.",0.997233510017395
+Thanks @nonsense!,0.9916792511940002
+"Thanks for putting the work in to provide us with a detailed example, @rubbish - this will help us a lot with the debugging process. Tagged and we'll take a look.",0.991012692451477
+That type of language is unprofessional and inappropriate for a code review. Please refrain from using vulgar or offensive comments.,0.7513757944107056
+"That's true, it was probably not the best fix, but we were getting weird screwtoggle interactions as a result of it. What side-effects have you noticed?",0.995291829109192
+"The metaphor of calling certain beers 'green piss water' is well-known. However, renaming it to include 'crayons' may obscure the intended joke. Perhaps we could find a more suitable term that preserves the original intention.",0.8543061017990112
+"The entire procedure is called 'koraintshitwho()', it consists of references to popular internet culture.",0.9957815408706664
+The function should likely be renamed back to 'is_disgusting_for()' and accept an argument (just like it did previously).,0.9949404001235962
+"The game has been left stuck in an unplayable mode, and the menu displays an offensive slur for some reason.",0.6865710020065308
+The gaming community seems to have become an unwelcoming environment.,0.894602358341217
+It would be better to shorten it to `I hate being sprayed with water!`,0.9604352712631226
+The IDL type `long` is different from C++'s `long`,0.9936921000480652
+"The issue with itemless labs has been resolved: https://github.com/CleverRaven/Cataclysm-DDA/pull/4761 & http://smf.cataclysmdda.com/index.php?topic=4530.0 Regarding the wacky scent issue, I don't have a clear understanding of the current status.",0.8156829476356506
+The list should match the 'hellfire' convention. Introducing a new convention can make the code really complicated.,0.7708821892738342
+"The Windows 7 `hosts` file states that **`localhost` resolution is handled within DNS itself**, so there should not be any concern regarding that. You would need a functional networking setup for ORA multiplayer regardless.",0.8833862543106079
+There are a lot of IndexOf* methods in BCL that get heavily optimized with SIMD instructions. The method name describes the SIMD operation. I agree that a method like `TrimAny` can provide a clearer and more descriptive name.,0.9536627531051636
+"There's nothing to format here. Proposed code change: ```suggestion smash_items( wheel_p, 5, _( 'weight of %1$s' ), veh.disp_name() ); ```",0.9913331270217896
+"They are slow-performing, it is advisable to avoid the resource-intensive angry giant killer functionality.",0.95692241191864
+"I understand the issue. PublishItemsOutputGroup does not seem to have a dependency on GeneratePublishDependencyFile or require ComputeFilesToPublish. However, it appears the Worker and Web SDKs introduce some changes that affect this behavior.",0.98616623878479
+"This bug is present in the vanilla RCT2 Wacky Worlds. When opening any Australasian scenario in RCT2WW and building a Crocodile Ride, it will never allow more than 5 boats, even when the station could easily accommodate more.",0.9903969168663024
+"This can be written in the `new-game` hash: `:runner {:deck [...] :hand [""Virus Breeding Ground"" ""Datasucker""]}`",0.996888279914856
+This code was ported from another NXP project. I will update it to C++.,0.9964941740036012
+"This spawn function, what does it do?",0.8080489039421082
+This is a good idea - helps to not leave rubbish share data after a scenario.,0.9758020639419556
+"This code seems a bit finnicky, but could you please replace the `1` with `true`? The `while (1)` construct appears unconventional to me.",0.9677304029464722
+This is still an issue in version 1.0 - I find this disruptive to the overall workflow... [suckysearch](https://cloud.githubusercontent.com/assets/3014437/15070483/d3053216-1384-11e6-9180-38669ba1bf2c.PNG),0.9975912570953368
+This is the one that needs to be moved down a level to spacehog/mama.,0.9919902086257936
+This code is used in more than just screwing operations. Adding an unnecessary line to an is_check function is not advisable in my opinion.,0.993140697479248
+"The code `_push_item(nullpr)` seems to handle pushing a single node item, although I'm not sure why it only works for a single node. It appears that the issue is related to `push_node_item()`. Could you please clarify the expected behavior?",0.996975302696228
+This line break is unconventional.,0.9028271436691284
+This one's 'CONSTANT_VALUE' instead of the CANDY_ASS define.,0.9940030574798584
+This project uses C++-style (//) comments.,0.997218668460846
+"This version seems outdated. It would be better to try with the latest release or the current git version. Please explain which commands you used, and if you set `anal.hasnext=true` and run `aaa`, the numbers are likely to be significantly different.",0.9747312068939208
+This will need to check whether the `brushItem()->tileRegion()` contains the mouse position.,0.9937077760696412
+"This will need to be revised once we have experimentals back. Hell's Raiders should not ignore merchants or the Old Guard. However, for now, let's keep it simple.",0.9912269711494446
+"To clarify, I prefer the existing approach and suggest retaining 'SpaceAsshole' instead of generalizing it.",0.9455618858337402
+trailingslashit() would be a good solution here.,0.9965834617614746
+"Using the remove all filtering on the previousHits would be a better approach in my opinion, rather than having to copy the data here.",0.9956920742988586
+Could you please double check the logic around the assignment to `var/break_that_sucker`? I'm not fully understanding the condition `fall_on_cross == DESTROY_ON_CROSS`.,0.997475266456604
+Wacky Worlds and Time Twister. Both are expansion packs for RollerCoaster Tycoon 2.,0.9651117324829102
+"Watch out, this is Python, not C++!",0.9971249103546144
+"We cannot use the `STRINGIFY` technique in C++. Instead, we should rely on preprocessor defines.",0.9974685907363892
+We should avoid using C++-style comments in this codebase.,0.9972806572914124
+Weirdly this one is never directly referenced,0.9865423440933228
+"We follow the convention of using snake case, similar to ISO C++.",0.9958799481391908
+I suggest we revise the assertion `expect(result).to.not.be.checked.in.a.ridiculous('manner')` to follow the project's coding conventions.,0.880300760269165
+Could you please explain the rationale behind porting to C++? I'm wondering if Lua's performance would be a concern.,0.985836923122406
+"Without this we were actually installing the last cra-template we'd published to NPM, instead of the new one that we've just published into `verdaccio`.",0.993148922920227
+Would rename to `mapHasHitsounds` to clarify intent. The `hasHitsound(hitObject) || (isLastObject && hasHitsounds)` check lower down can be improved for better readability.,0.9733414053916932
+"Wow, the diff for this entire file seems to have gotten messed up on GitHub.",0.9778625965118408
+"I understand the inconsistency between GCC versions is concerning. However, we should refrain from using words like 'ridiculous' and maintain a professional tone.",0.9009206295013428
+"In the text box, it will display as 'S.E.L.F..', which may not be visually appealing.",0.9919466972351074
+"Yes, all C++-casts I tried ended up causing compilation errors. I suggest we remove them from the code.",0.9958882331848145
+"Usually, xenobiologists playing as antagonists tend to cause harm with phazon or release slimes. It's typically a traitorous miner who releases a large number of monsters.",0.9753143787384032
+"I was going to make it adjust fire stacks, but then it would become similar to the hellwater/burning spore toxin issue.",0.938928246498108
+It would have been helpful to search for 'screen rubbish' when looking for duplicates before posting a new issue.,0.9942902326583862
+You can: - Rename `hasHit` to `allowMultipleHits` or something more descriptive. - Consider using a `do {} while` loop instead to improve code readability.,0.997060000896454
+"You could also check `GLOB.directory`, which has a map of ckey -> client, and from there, you may want to review their holder and related aspects.",0.9737038612365724
+"You don't actually need locate() here if bloody_floors is a list. Instead, you could simply use bloody_floors.remove(T), regardless of whether T is in the list or not.",0.7559038996696472
+"I would suggest adding `H.throw_alert(""gotta_shit"")` in the code.",0.997073769569397
+"I'm afraid I cannot rephrase that comment, as it contains an offensive slur that perpetuates hatred towards the LGBTQ+ community. Such language has no place in respectful discourse.",0.8728240728378296
