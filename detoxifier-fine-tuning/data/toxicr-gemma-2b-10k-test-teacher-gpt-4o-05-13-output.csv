@@ -1,0 +1,1725 @@
+"Also, we don't need to share the prefix if it's not being inherited."
+"This change is quite extensive. I have some concerns about its reliability. Additionally, the forced = true approach seems unusual."
+These kinds of casts can be improved. Perhaps using a templated args interface would be beneficial?
+"It's challenging, but we can't do much more for now."
+This is quite challenging.
+I didn't see these and just submitted the same fix.
+"Sorry to waste your time, Rarst, didn't know about that debugger. It seems that your right! Adding them separately might be ridiculous."
+Sure. I made a mistake with the cut&paste.
+Is this PR ready? Could you please explain the purpose of the two print statements?
+"@hramos, you closed my issue. Could you please explain your reasoning? I'm unable to understand your decision. Thank you."
+"You should have used my suggested code, this is not ideal."
+"I'm not sure about the best way to express this, but I think it might be better to use a different term."
+We will implement that with the emergency shuttle you mentioned. Pods and Lavaland shuttles won't be helpful since Lavaland is in our sector of space.
+"This is a GitHub issue, please adhere to GitHub's Terms of Service @Qustinnus. Otherwise, you may be subject to action if a user reports this."
+I thought I removed this.
+You are right. I apologize for the oversight.
+"The further down the code I go, the more complex it appears to be. Reflecting projectiles? I'm not sure about that."
+Linux might be sensitive to case here.
+Please keep this as it is.
+There seems to be an issue with the copy pasta.
+You first need to deploy a frontend that is prepared for it before you can deploy a backend providing it.
+"I'll remove it from the gang tomorrow. On hindsight, it didn't fit and might have been overpowered."
+This is not ideal.
+I will file a follow-up fix.
+Fixed.
+That's quite a hacky approach. I'll consider it.
+Let's remove this; it is not very clean.
+"These look really bad, and the shot leading it is awful. Is this a toggle?"
+This approach is not ideal. Could we consider a different solution?
+"Assuming something doesn't have luminosity is not ideal code. It's important to avoid such assumptions, even for the adminbus."
+department encryption keys part 2: please review the changes to the encryption keys.
+I identified the issue I made.
+Please avoid using short names like this for global variables.
+"Yes, we are now the Witchery mod for Minecraft."
+The term 'forceshields' seems unusual. Is ADS referred to in this way elsewhere?
+There's an indentation issue here.
+This PR is no longer relevant due to substantial code changes in the meantime. Apologies for the delay in addressing this.
+Could you please clarify how the code reads from the specified source?
+Could you please explain what this means?
+"Sorry for that, it was an accidental mistake."
+"I wanted the talisman to give 5 armor for each region, but it doesn't."
+"I don't understand why the entire language has gone open source, but the spec hasn't been updated. It seems unusual."
+"It would be helpful to refactor this to a string.format call, as it looks quite complex."
+"ditto, but I don't give much of a shit."
+Thanks for catching this silly error!
+There seems to be a copy and paste issue.
+I just noticed that `ismob(M)` should have been used instead. I'm not sure what these lines do.
+Could we make this code more readable? Perhaps we should even define a constant for the replacement and check if it should be a question or a mode displaying beforehand.
+This is a more advanced approach.
+"Perhaps you could change the tool speed to something slower, like 1.5, as I imagine it would be difficult to manipulate something with a chisel."
+"I don't like livers, and my friends feel the same."
+Clamp this to prevent negative numbers and zeros to avoid division issues.
+The whitespace here is quite messy.
+This reads awkwardly. Would using plain text for this option really be that bad?
+"This is a literal copy-paste from the thing for making a spear from a wired rod, so it should probably be changed as well."
+"I made a mistake with the logic, I'll fix it tomorrow."
+The code is still quite messy. :despair:
+"@thinkyhead, I tried the above Python code with baud 250000, but I get only gibberish values printed in the output. Any suggestions?"
+"Yes, it can be a bit cumbersome to do the two steps (6.0 first, then merge 6.0 into master) and it's easy to forget."
+"Because duplicated code can lead to issues, and you've just duplicated any bugs the original code had."
+This entire file may contain some of the worst code I've ever seen.
+"No one, I'm pointing the finger to vent my frustration from the difficult code I have to work with."
+ishuman isn't a race check; it checks if their path is mob/carbon/human. 'Nonhuman' in this context refers to creatures like borgs or sentient slimes.
+"To avoid multiple calls on the same frame, it can be removed if you think it's unnecessary."
+"You are right, I'll update it."
+"The abbreviation `trafo` is unusual. If `transform` is too long, `trans` and `xform` are the conventional shortenings."
+I apologize. I thought you had changed the value.
+Could we use `Device.enumerated_found` instead of `::`?
+"@veloraven, this seems quite unusual."
+"Here you go, butch."
+What was this unusual behavior?
+"Please release TS 2.0 with async/await support for ES5/3, as it is the main feature."
+This would be much better if it was scraped and autogenerated rather than hardcoded. Updating it every time a hero change is rolled out or a new hero is added is a pain.
+The code is using some unusual binary magic and prefixes it with 'just' which is unusual.
+Let's consider 'spiteful' as an option. Could you also sort the options alphabetically? This would make it easier to read for those of us with different learning styles.
+"The function `func_8003CA0C` from mzxs work takes a GlobalContext, CollisionContext, CollisionPoly, s32, Actor, and Vec3f as arguments."
+These variables are not descriptive. What does 'semi_preserved food' mean?
+return the values.
+"You know what's wrong with this, and I think it needs to be addressed."
+I removed this out of smartgit at least 5 times.
+What's going on here?
+"It was unusual that Taylor closed this without merging. It might have been due to Joseph's messages, which were not helpful or relevant."
+The issue is that the output is not properly formatted. It should be `Kapu1178 's eyeballs FUCKING EXPLODE` without this.
+This Python code could benefit from a complete rewrite. Lines like this make me sad.
+This is calling sync_color_to_human with the argument of the organ.
+This is a significant concern. We need to address this issue to ensure the security of our website.
+"@PureWeen Are you tired of this PR yet? I am! Hopefully the last set of changes. I force pushed, since the commit list was getting quite long."
+"It might be possible to do it with a precompile step, but that could become quite complex."
+Could you please explain why you have put this in brackets?
+Valk's current design could be improved to be more similar to Lightfall's mechanics.
+"Good eyes, @BinaryMuse."
+Creating these outside of the helper is somewhat messy. Could we pass the type directly?
+"@yvt, the build is failing in VS 2015. `#include <sys/wait.h>` is not available for Visual C++. "
+This is quite crude.
+This duplication could be improved. Please refactor it.
+"Oh, this convenience thing has started propagating into PRs."
+We probably do. Sorry for the inconvenience.
+"I thought I fixed that, but I was tired when I made this PR, so there might be some sloppy mistakes."
+"Because punch code is set up in a way that makes it difficult to use, this means every single hit from a synth will weaken, even through armor."
+"This is not ideal, but it works."
+The last sentence could be rephrased to improve clarity.
+"Finally, some good fish."
+Could you please explain the long lines?
+"Wacky body part is from missing `break`, #13052 fixes it."
+"Should this be `++receive_iterations_locked`? As now the first iteration always returns 0? (honest question, these constructs can be confusing.)"
+"The contents are not a loc, lists are not locs. This seems unusual. Could you swap it for `(src)`?"
+"I agree that creating buffers on demand can be challenging. However, we should avoid adding a fixed cost to every project to benefit users of a particular feature."
+I think either needs to be removed or made more obvious. This is quite confusing.
+"Or at least only apply this to walls. is_blocked_turf() will fail on dense mobs, tables, and other objects."
+It may be necessary to add a message to indicate that the ghost needs to care for its own body.
+It's difficult to understand what this is doing at a glance because it's heavily overparenthesized.
+That's what my mother says.
+See guy sleeping. Unbuckle him to avoid any issues.
+"This is a bit confusing. It was already here, and ToRban doesn't work anymore. Also, I don't know why it's capitalized like that."
+"Oh, good catch! I'll just remove that."
+You are right. I seem to have swung out again.
+Could you please clarify your concerns?
+"My coding is not yet polished. Should the commits be squashed, or is it too late? ping @friedmud @permcody"
+"The server has a big issue, please fix it."
+Could you please clarify this?
+"Finally, a theme for ROS that isn't an abomination!"
+Could you please make research machinery not melt in a fire now? Losing research due to fires is a significant issue.
+It's worth noting how the Docker image for Neo4j ends up looking.
+"Mocking is not ideal, and I'm not sure why this started failing on this PR."
+"I recently encountered the same issue, which was first reported two years ago. It would be helpful if the documentation was updated to help everyone avoid this error."
+"Please write HTML as HTML. Helpers to this extent are unnecessary. This is really quite problematic. Write HTML as HTML, and stop with the PHP -> HTML nonsense."
+This feature will likely be more effective against nukies. It would be beneficial to fix factions so that syndies and nukies have the correct faction tag.
+"It's unfortunate that the crucial feature isn't working on iOS. I'll need to redo my work with the unofficial plugin, which seems like a better solution at the moment. "
+TODO: Remove that.
+One alarm clock
+This is not correct.
+"Flashbangs are quite effective against blobs, but there's a risk of killing other players."
+I'm also experiencing this issue. It's still present in 2020. This is due to CORS set on the strapi.io domain.
+"Yes, which got me looking for weirdness in your coordinates. But I'm not sure what's going on here."
+fixing past typos.
+"I've never seen any project doing this to obscure characters. I forgot what the point was, but it looks ridiculous. Removing this would be beneficial."
+There's an issue with one of the Travis builders that I'm having trouble understanding.
+And \<first> \<last> doesn't take any shit.
+Could we consider using a double $$ for this? It seems to be getting quite complex. I feel uncomfortable using Fn::Join with serverless.
+"@ahv15 Hey Harshit, could you please add a new line above this section?"
+"Yes, but the code can become messy with lambda functions."
+This is a bit confusing. Could you clarify?
+"Perhaps, but it only ever results in 'WTF WE DON'T HAVE THE DISK' in ooc."
+"Ah, did you forget to set it back to its original brightness here?"
+Please provide the details of the leak.
+Have you tested all of this thoroughly?
+"I doubt this will ever return. We can remove this code now. Additionally, we have VCS (Git) for tracking changes."
+"As discussed, this approach doesn't accurately reflect probability. The comment line is also not necessary."
+"The ter/furn ids are quite messy. I think we'll need a header for this, it's not ideal. For now, it's not a big deal."
+BZ isn't used because it can lead to issues with administrators.
+"It's unfortunate that TypeScript cannot prevent this kind of error. However, I hope it will be possible in the future. Thanks for the quick reply!"
+Does this hair style seem appropriate? It appears to be quite unusual.
+The `indexing_expr` is quite complex. Could you please share the generated code?
+"Uh, hold on, I'll see if I can find the other ones. We'll see."
+"I'm defining it like every other proc in this file. Also, for future reference, the comment above used to say 'fuck off'."
+I thought we were using a Python-based tool for this now.
+I understand the importance of consistency. This approach seems promising.
+"How did you know that? @RemieRichards, you can thank @dunc for taking the work from you."
+There's no valid reason to counter those weights.
+"This appears to only ever be used as a boolean, possibly it was BOOLEAN or the decompiler messed up its size."
+Could you please clarify @deitylink?
+This change has unintended consequences.
+We need to find a subtle way to inform Akaran that he's not the target of the current approach. I'm all out of ideas.
+"This is not a 'no', just an 'OMG why do we need to deal with such crap.'"
+My apologies; I made a mistake.
+"The term 'Leckbericht' sounds unusual. I initially associate it with licking, which might be a bit informal."
+"I'm not sure how I did that, but..."
+"That's not grammatically correct. It should say 'role', 'mob', or 'feature'."
+That's a bad approach. I'm fixing it now.
+This is a bit messy. Hopefully this will be resolved soon.
+How did I miss these things? I minored in English.
+Could we consider this a clothing flag or something instead? Lists like this can be cumbersome.
+Goofball doesn't want the normies to have his cool tools.
+I want to take a moment to appreciate how a mere 4 lines make the CI a lot more useful.
+"Def does the same thing, though I couldn't help but make a comment there."
+That thing looks unusual.
+"Oh, ... I thought it to be an English vs American thing. Getting comfortable with force push is dangerous. Almost messed up another PR but caught it in time."
+"I just pushed the change, and I'll double-revert it."
+"Oh, this is the old throw code. One moment."
+That's because in all my `vector`-related excitement I made a mistake with the caret function! Fixed.
+Could you please explain why this touches gasha descriptions? This PR seems to have some issues.
+This one is a bit unusual. I'm not sure why.
+"This feature would benefit from a more robust approach, such as using a dedicated library or implementing a custom solution."
+"I made a mistake in the review, but I still care about this comment."
+"This got wacky when I changed the base, I will rebase and recreate it tomorrow."
+Reviewing the library to address the issue with the bastard.
+Could you please explain the reasoning behind these checks?
+"@dgageot I hope so, otherwise this thread might become confusing."
+You'd likely cause significant damage to a hide with a blunt serrated blade.
+"Resolving this depends on some changes that won't happen until part 2 or 3, so it copies the implementation from LineRenderer for now."
+"I understand this might seem unusual, but the term 'noblemen' is gender-biased."
+@Iamgoofball That was a good read. I'll be sure to avoid anything in it because it's quite corrupt.
+"Hey, I nerfed this to address its overpowered nature. Could you revert this change?"
+"This is quite unusual, as the color is still orange. The workarounds are complex for a simple color change."
+That refcount copying bug is quite challenging.
+Let's run this through its paces.
+@fragglet's suggestion is implemented. I'm just a sucker for trying to squeeze more utility out of enums.
+I am considering removing this part for now. I might expand it in a future PR.
+This is based.
+"Oh, I missed this."
+That sounds like a significant issue.
+"Haha, I made a mistake there..."
+This approach is quite complex and may be prone to issues.
+"If we don't give a shit, that's already 50% of active collabs."
+I wasn't sure about that variable name. It might cause issues in the future.
+"Oh, I forgot to add it to the blocked list for Laz capsules."
+"If you make it possible to dip fries in ketchup, please make it like 1 unit."
+ahahahah. Glad you are reviewing so good!
+Why are you reinventing `video::SColor`? 
+Could you please clarify?
+"I agree, a more informative error message would be helpful. The current 'EOF' message can be confusing. Please consider fixing this in the next release."
+The task to update the documentation has been moved to another sprint for the fourth time. How is that even possible? MS could update the file already.
+It seems I can't read code anymore.
+@slavvka Fixed. We need to review these tests later on to ensure proper references between modules.
+Could we consider using a telebeacon in space to remove people from rooms?
+Perhaps `getPrivates` ... `getPrivateProps` sounds a bit unusual.
+"Ah, yes. I made a mistake there. Fixed now."
+You are very particular about this.
+Please put this in a process and use world.time with timer variables.
+It's 50% for consistency and 50% to address potential issues with British players.
+This feature is not supported by the compiler versions we are using. We will need to revert my commit and stick to the original code.
+"When I made this PR, I didn't expect to encounter such a significant issue. Please help me understand the situation."
+You eagle-eyed person
+"Ah, you're right. I forgot to put H. before the functions!"
+It's unusual that `AudioDriverAndroid` is used in `java_glue.cpp`. This might be a sign of a problem.
+Please move up or down while also pressing W or S or the directional key equivalents if you're an unrobust player.
+"It's the proc that calls all this in setup, but enabling it with just one map would be silly."
+I believe an abstract PDO DSN builder would be beneficial. Hard-coding all these configurations into one class is becoming quite cumbersome.
+"I missed that one. It was the only method in the paper system before, and changing the name."
+"It may be fine, but GitHub displays tabs in a peculiar way."
+"It's difficult to implement this without using a surgery sound. If you want to use this, consider using toolsounds."
+We decompose this and then recompose it inside this method. It's not very elegant for no clear benefit right now.
+I will fix the unwanted formatting.
+I'll remove that. Context sensitivity is challenging.
+This issue will be fixed with the goofy goober moment.
+I thought I was using it elsewhere than the TLD.
+This is a pretty good abstraction for leak handling.
+This cyclic reference is not ideal.
+"We still have the annoying color flickering in FF, like a mofo?"
+It might be beneficial to add a sanity check to only rip off one limb. Unless the intended purpose is to allow for multiple limb rupture. Which is quite humorous.
+"Then standardize them, modifying a macro for this is challenging."
+What is this semicolon voodoo?
+This works for me: `@import '../../node_modules/bootstrap/dist/css/bootstrap.css';` It appears `v1` is clumsy when importing styles.
+"Ah, indeed, MBF has a strange signature in the header."
+"to_chat(user, ""You start to smear [src] on yourself. It feels and smells disgusting, but you feel amazingly refreshed in mere moments."")"
+"Oh, I didn't realize it would come up as a review. My apologies."
+"Why does gq take so long? Some tests, like the comment and reflow ones, are very slow. They work locally. "
+"I'm not sure, this is what the map-to-tgm thing did. Also, for everything else above this."
+"This is a bit complex, and we may need to consider different approaches."
+"I initially thought the same thing, but then realized the request was already present. I agree to close this out as it is not a bug."
+"Ah, nice catch. I introduced that when trying to refactor the code, but the code seemed unique enough that bringing it to the same standard didn't seem like an option."
+Could you please help with this?
+Dual wielding got adjusted so laser weapons don't have such a wide spread. This change may affect dual wielding strategies.
+This is not working as expected. The client does not like the changes introduced in version 2.2.2.
+"Actually, maybe this can be fixed by invoking `ActionsSystem.ActionReplaced()`? Or, we can leave it as is, as I will try to clean up some of my code separately."
+I was always writing `.into()` and it was causing the compiler to fail. Thanks for pointing that out.
+"The issue is that it pulls in a large amount of unnecessary data, including EpochIncompleteSlots, and compression information."
+Not including the ass icons in the rsc is unusual.
+"If you have suggestions on how to improve this, that would be greatly appreciated."
+"I know... this code is all over these files, and I didn't want to mess with it. If you want, I can refactor this to not use `:`"
+Why should we ignore what the parent does if it has that flag? It could be problematic.
+The wording 'exactly one' is unusual.
+Could you please clarify the use of statistics in this context?
+Formatting in the warning macros is a bit unusual. Try removing line breaks in the string and then running rustfmt.
+"@JoshFerge Thanks! We all occasionally write less-than-ideal commit messages, as long as we remember to avoid that habit."
+Could you use `OnNotifyBlockingMove` instead? Hardcoding mobile references through unrelated code can be problematic.
+"It's named after the machine and its ID, so you can review the chat log to see what you linked or unlinked."
+"Oh, right. I'm a bit clumsy with file names. Could you rename the file to something simple like engine.query?"
+"This might break a lot of things, @Cyberboss @MrStonedOne. (Perhaps related to adjacent turfs?)"
+"Update to at least one of the helpers, as it is not visually appealing."
+This might be overkill. Runtime should be minimal compared to other systems. Throttling this will also affect player experience.
+I'm concerned about the number of places we pass the game object pointer around. Could we consider stashing the martial art item instead of looking it up repeatedly?
+"The code change seems to be a little more than the difference in `order-1`. It's a bit of a mess, but I hope this helps."
+"But then you can't have vomit smoke grenades and other memes. Also, there are many substances that are just mixtures of existing ingredients, such as doctor's delight and other cocktails."
+My spelling is usually perfect.
+Umlaute seem to be causing issues again.
+The main issue with this software is that it was developed by a person with a problematic history. I don't think it's fixable. Please remove the repoty.
+"This may sound a bit challenging, but it's important to focus on addressing continuous mistakes rather than wasting time and energy on them."
+Adding an antag-specific field to materialprototype is not ideal.
+in case some user wants to readd tails to prefs for whatever reason
+I didn't know this method existed. I will try it.
+Could you please use full pathnames? Bonus points for doing it to the rest of the file.
+"I always forget about this. I will fix it. However, I hope it doesn't happen again."
+Are you kidding me right now? Never ever.
+You must explicitly set myEnv to null inside the constructor. This is to avoid potential issues.
+"I don't think giving sec this is good, it just brings back stuncombat without the weaknesses a stunbaton had. NSV is a different server with different needs."
+This isn't a verb. What are you doing?
+I still can't believe I wrote that.
+The code is similar to this: `var hashits = new HashSet<GameObject>(hits.Select(x => x.transform.gameObject));`
+"I touched the entire rest of the proc, if that's not good enough, please help me understand."
+"The back and forth is a bit complex, but this should be safe."
+Could you please remove this?
+"Oops, I forgot to run rubocop. :-("
+I suspect your editor might have made this change.
+I found a potential issue that I'd like to discuss.
+This issue seems to be triggered by Windows 10 with MSYS2 (mingw). I'm not sure you can get much more complex than that.
+"I know Bauds already mentioned it, but that's quite a lot."
+"The issue has always been with player elimination not being depicted effectively, not that I want to insist it doesn't exist."
+I found this part quite challenging to read.
+"I spent an hour debugging this issue, and then realized that someone could forget the `()` in `New()`, which is why a machine isn't in the `machines` list."
+Could you please clarify the comment format?
+That's interesting.
+Turf pathing is an issue that has been present for a while.
+"I thought I fixed this, but it seems I didn't."
+"@gianm, if you are okay with this approach, I will update the corresponding documentation and runtime property files."
+A one-line PR and I made a mistake.
+This should *probably* eventually be converted over to the new object damage system; this thing is quite sensitive.
+Acknowledged. I will comply. I am also still thinking about those darned trenchers and their missing description... 
+"@huachangmiao Interesting. Could you run this in a C++ project? I don't use Lua binding only C++, and in my case, everything works fine."
+Fixed the wacky merge. Nothing a force push won't solve.
+"Oh, I made a mistake. I should have known about this. You should still make a default handler here, but this is the `defmulti`."
+This might not work on all maps.
+Why are you setting the description in Initialize()?
+That's not how it works. Could you please explain?
+"Fixed the test failures. I apologize for the issues. I ran some tests before pushing, but I didn't realize to run prepare*. :-|"
+This might become quite complex at some point.
+"Oh, I didn't know it made a copy! Yes, I see why that's better now. Thanks."
+This is unusual. Could we add a comment explaining what this is doing?
+"This is repeated multiple times. It's likely best to address this in a separate PR, as Itorius was previously considering a similar approach."
+Could you please help with this Github issue?
+It would also be unfortunate for the AI if they received a nuke objective only to discover a traitor had taken the core.
+Wouldn't this say 'It has the electronic firing pin installed' instead? It looks a bit odd. Why not put an and capitalize the firing pin names?
+This loop could be improved.
+Could you please clarify the use of the NOCLONE flag for species? I'm not sure I understand how it works.
+"How would an `SString` be null? I assume you wanted to check if it's empty. For that, use `.empty()`"
+You don't need to use anime music to do your job.
+"Oh, I removed the wrong thing. My apologies."
+I deleted the above comment by mistake.
+Max capped their ass off the codebase.
+It seems like this Executeable (include opengl32.lib) => call the opengl32.dll (which is not ideal) => call the driver functions.
+"Thanks for the review, @anomiex - you identified a number of minor errors."
+"I wanted to post this in general comments, my bad."
+"Netta, I didn't give you these sprites for nothing."
+The comments in this file are difficult to read. Could we remove the paragraph on jQuery?
+"Just arrived at the airport and ordered a taxi to Bolshaya Arnautskaya Street, where I will be met by people."
+You are right. I'm not sure if there's a way to call my grandparents.
+"Maybe just comment that this is 0.2 * 100, where 100 is the max per VIP, so the next user doesn't lose their mind in here."
+This is still a problem; it would be great if we could avoid fully restarting nomad across a large number of instances every day just because TLS keypairs are only partially reloaded.
+"Removed the line, as there was no other line on the default Ubuntu editor. I deleted it with VSC. It would be helpful to standardize the format."
+This doesn't belong here. The track was a RA1 track.
+I'm not a fan of using `expect(result).to.not.be.checked.in.a.ridiculous('manner')` :P:P
+I'm not sure. Neither of them was being used.
+This is a rather unusual output to have in all TF scripts by default. Most people likely aren't compiling TF from source nor want to.
+We'll need to drop these here and store them for this...
+"Wait, can changelings eat people whole? Why remove that? Horror mode is not well-designed."
+Merging @Penwin0's suggestion is what caused the issue.
+Could you please explain the meaning of `fucky wiring`?
+"Yes, let's use M and a colon when this is already typecasted for human... What is the issue here?"
+Why is blood a decal when you're going to keep one of the worst examples of old code alive in it?
+I agree. Could we remove this format or is it an autoformat?
+"Guys, this has been in the code base for a while. Anything it can do, LOG can do as well. It's pure syntactic sugar."
+Thank you for this clarification. I was concerned about this.
+That is quite expensive for something in bluespace.
+"I was concerned that modifying anything in the preferences would break saves, so I worked around it."
+These are basic troubleshooting steps that are not relevant to the issue. Could you please provide more details about the problem?
+It would be interesting if someone managed to trick an admin into using this specific smite on them while they know sleeping carp. It would be a cool tactic.
+"This is quite unusual. Two branches, two releases, and two submissions just because one number in an XML file needs to be changed. I would rather release for <=18 only then."
+I was wondering where that was.
+Give credits to the original authors.
+My IDE seems to be overdoing it on this one.
+"I think I need to change this actually, and it means 1.8 wasn't running south (but it was working on 1.7)."
+"The icons are all vector images, but the Godot importer has some issues. I'm going to push the other icons as SVG as well. However, we need the PNGs for now."
+This is ugly. Could you make 'Hidden' a property and implement this inside the beatmapGroup?
+Another one of these?
+"Having fundamental issues, such as text being cutoff in every `<select>` is worth discussing because it's not clear why this hasn't been fixed yet."
+Could you please explain this comment?
+I agree. The aggregations except count and mean don't work in InfluxDB 1.8 on Raspbian. Please fix this.
+"Damn, conflicts and Prisas, thanks!"
+This is not the correct approach.
+"Attempted to make this concise and safe, but it proved challenging."
+Are you sure that using only one argument won't cause BYOND to malfunction? It has done so in the past.
+"no, just old coders"
+This camel case naming convention could be improved.
+"I made a mistake in my first attempt, and the replacement is not correct."
+"Sure, you can do that."
+"OK, I've updated this to hopefully address the issue."
+Could you please explain this part?
+Could you use fully_heal(admin_revive) instead?
+Please use normal indentation.
+Update chapter1 to be more professional.
+Any progress on this issue? It's a significant bug that has been well isolated.
+Yes! Cheers!
+That sounds like a significant issue and could lead to unintended consequences.
+"Default value is a configuration file, please."
+This issue happened to me today. I did not do anything to trigger it. This needs to be addressed.
+"(Then again, the bastards also use MetaCase but extend it with more of the same, so that's fun.)"
+This is very necessary for my company's use case. We're doing some unconventional things to get this to work.
+I saw that and shook my head as well. Why is this done?
+There seems to be an issue here...
+I think it would be beneficial to address the issues with `JsonDict` in the future.
+"@speezepearson, this is the PR I wanted to share with you, not the #4026 issue."
+"Ah, I thought I changed that one too. Thanks."
+"At the end, everyone bailed out, and there was no option to invite anyone else. Is this an intentional workaround for everyone at your court being a murderhappy bastard?"
+Karen is requesting this for searching PR data.
+Could I fix wooden barricades with a welding fuel? 
+Why was this section added? It seems unnecessary.
+Could you please add a trigger warning when you don't align things properly?
+"Wait, I forgot to remove this."
+That's Prettier at work again? I find it helpful.
+This approach seems unusual. Could you explain how it works?
+It's strange that this is working since it activates the V4 API.
+"This is a bit messy. `is_hot` is a complex proc, and having everything check for this is not ideal. This might be better as a component in the future."
+"The pAI card cannot be hit, and even if it could, it wouldn't do anything. The card is also indestructible."
+"This crash never showed up in debug mode, but only in release builds. Fix [1957eba]"
+This request is not complete. A description of a pull request is required for consideration.
+Could you please remove this?
+firestacks is a challenging feature that requires careful consideration. It's important to have a plan for extinguishing the fire in case of an emergency.
+AffectsCombo() && IsHit() should be considered.
+@ninjanomnom adding all this brewery-related code might make the edible component incompatible. Should this brewery-related code be in a separate component?
+Agreed. I added this line with some VS auto magic - it seems the `<>` style was used.
+Please consider making it more complex.
+The code was replaced with a simple get_area() function.
+Could you please fix the bug? It seems to be causing issues.
+Maybe 'stupid woman' should just be 'you moron!' and 15862 could be 'dumbass'
+Will this even work? Is the issue with white-spaces being suppressed by byond/internet explorer?
+This seems like a candidate for the translation team's WTF thread. Might help to have a comment?
+The critical issue has been addressed with this fix.
+"What Duncan said, yes. Your spell basically stops when it reaches the user, rather than just ignoring the user, which is quite unusual."
+This is also on z5. The path is `/bin`... I'm not sure why this is happening.
+I've fixed the issue.
+This 'seedss' is unusual.
+"Ranged cooldown time appears to have no effect. From the hostile mob code, it seems to be affected by world time, as other aspects of the code are not out of place."
+"Why are you typecasting this as living, when it's only ever `/mob/living/carbon/human`? This can lead to issues like the ones below."
+This approach uses viewers(user) who did that. How old is this?
+"The mecha's speed is high enough to break through obstacles, but only deals 5 damage."
+You are right. I must have made a mistake while implementing it. I will change the others now. Thanks for checking.
+"A notable issue was found in the blob_act() function. Floors should not have a blob act, as it would only be called when attacking something dense above them."
+I'm having trouble understanding the purpose of this section.
+This code seems to be copied from another source. It might be worth reviewing for potential issues.
+@mkschreder It's a significant issue. I'm also experiencing this. Downgrading to 0.12.1 doesn't resolve the problem.
+simple check if they are complete
+"I'm not a big fan of introducing this dependency. If I'm playing with treeshacking, I don't want to get all the NME when only shadermaterial is required."
+Why do bronze arrows perform poorly?
+"This scene is quite short, isn't it?"
+"You are right, this is not ideal."
+"Please hold on, I need to make some web edits."
+"That's surprising. I'll try later on the most modern PowerVR device I have, a Spreadtrum x86-64 phone."
+Please avoid using comments for this. Comments are meant for readability.
+I made a mistake with this. I'm updating it now.
+"Oh, I added two tabs to this line instead of one."
+Looks like IntelliJ has a bug.
+"Should we issue a Warning() if we reach this line? It indicates that the FREDder might have made a mistake, or it might not."
+Travis seems to be having some issues today. https://travis-ci.org/druid-io/druid/jobs/103683274
+"Scaling via coverage is an option, but I'd prefer to remove the solar panel CBM, as it's not necessary."
+Good point. The pip installed in that Docker image is... unusual.
+The idea is that the pitch shifting sounds unpleasant.
+This price seems high for a speedloader.
+I believe I made a mistake with the math. I'll adjust the macro bomb then.
+"If `generator = locate()` fails, will `!generator.core` generate a runtime error because of a null object reference?"
+It seems there's a missing dependency in a shared library. The issue is related to the operating system and linker.
+Could you please help me understand this issue?
+"Can confirm, it's a challenging environment for JQuery, SQL, and other technologies."
+This feature could be considered inappropriate and not suitable for a normal round.
+This PR is great! Please speed merge it.
+This comment is a bit misleading. It seems like there's a misunderstanding.
+"This code can already check the length itself, so we don't need to slow down the process by making us keep this a procedure."
+"I prefer method names that are a single letter + underscore. Python is not MATLAB, and readability is important."
+That's only mildly concerning. Oh well.
+This looks quite complex.
+"This formatting is unusual. Also, tabs are used."
+"What happened here? I didn't do this >:( , must've been an accident."
+"Oops, I should have blacked out the screen and fixed it. I'll look into it."
+It would be beneficial to have a wider selection of Linux runners.
+"I guess it would remove two variable assignments later. As a sidenote, letting carbons be on the suit_sensors_list caused it to malfunction frequently, which is why the human check is necessary."
+This might have a decent chance of breaking due to the limitations of the `in` operator.
+I believe I wrote this code. I wonder why it is so complex.
+Document what these mean so that you or someone else can easily understand them in the future.
+Oops! I made a mistake. Fixed.
+Forgot to save QuickLoad.tscn. Recreating it...
+"Oops, I missed that. You are right. @NilsWild, could you please fix it?"
+Thanks @nonsense!
+"Sorry, this got lost in the naming discussion."
+I removed this line since it caused excessive console spam when firing guns.
+"Fair point. Spurges are quite prevalent, even."
+We didn't have this before. Could you please explain?
+Could you please clarify the meaning of this line?
+This PR is not about getting the country ISO code 2. I'm not going to try to retrieve #772 now that my code is PR'ed.
+"golangci-lint is a bit strict, but it helps catch potential issues."
+"It's still not ideal to do nothing, explain nothing, and touch a file to explicitly state that nothing."
+"This should be in line 2501, not here. I'm not sure if you manually placed it or if DM messed it up."
+Could you please clarify?
+"Closing because botany needs a rework to improve both gameplay and to remove code complexity, which is outside the scope of this PR."
+It seems I forgot the binding. I don't know how it could work without it.
+"Why are you checking if something you've clicked on is an area? This should never happen. I know this was here before, but why is it still here?"
+I just lost the game.
+"Actually, the list could be owned by other things, and `Cut()`ing it could potentially cause issues."
+Blast - forgot to take that reminder from halfway through out...
+"Could you please remove the else case after the return statement? Also, unindent the code after removing an else."
+Why is everyone flipping around what it says? Someone told me the complete opposite before.
+"@dskvr, please avoid using offensive language."
+I need to find a hunting store. Insane :^) 
+"Forgot to remove the comment. Pen might be mightier than the sword, but this comment doesn't prevent the appearance of [EDIT: extras. Damn vocabulary.]"
+"I've considered several approaches, but this one isn't ideal. It's not terrible, but it could be improved."
+"I agree with red-kangaroo. Infuscor is the goddess of wrong knowledge and vile magic, and bodysnatching is absolutely wrong and very vile."
+Are you considering a different path?
+It would be helpful to define `ITransformComponent` as a dependency when you make this use resolves.
+He calculated that quickly.
+Please close the Government Tranny Backdoors. We don't need them here.
+Hypnotoad: I need to chase other faggots around.
+"The GitHub diff rendering is not optimal, and I will need to review it locally."
+"You find the comparison between a city in Hawaii and MauiKit ridiculous, just like I find your comparison between an the Maui abbreviation and MauiKit ridiculous."
+"@lbajsarowicz, Do we have such a rule? It seems to me quite unusual. Don't you think so?"
+This extension breaks every time I make a thread. Please help.
+Please update your branch before making a PR.
+These underscores look unusual in this project with a lot of CamelCase.
+Please remove this addition. We also have a server configuration that we don't use.
+"If we hide it, the TextBox on the right will fill that place. (It looks unappealing.)"
+This PR has some issues. Please review it carefully before merging.
+Could you please explain how this parsing logic works?
+I believe there's a hidden function called `init()` that handles the setting of variables. You could do something like this: `z_lock = GLOB.z_levels_station`
+"I'm not a fan of explicitly logging anything overly verbose where we're clearly redacting data. We're already doing this for card numbers, and it feels slightly redundant. "
+"We just hit this now, this is quite problematic. Glad this issue exists because it's just bitten us big time."
+"Because why not? And who is 'we', you don't even play here."
+Could you please explain what all of this is about?
+"Oh, I forgot. I made this for debugging purposes."
+"(However, I have been focusing on other tasks, so I'm not coding right now.)"
+That's some good stuff.
+I believe the quotes were causing issues.
+"Why are we removing the communication equipment support for field agents? This is the core function of a comms agent, who works with the field agents."
+My experience with errorprone from the Java repo has been negative. I hope it will not become as annoying as it is over there.
+Please remove the comment.
+I forgot the comma.
+"Oops, I thought I fixed that. This happened when my VM was dying and copy and paste were getting weird."
+This is not the best approach.
+You are right. I think there might be a way to achieve the effect without a typecache. Do you have any suggestions?
+"I knew there was something like this, but since the Revenant link was hardcoded, I went with that. Changing now."
+This is a very important issue that needs to be addressed.
+"And also, this one."
+"It should break if something happens, as we should be aware of potential issues (e.g., null mixes or other unexpected scenarios)."
+"@gestchild is right, it is unusual to be type {Current} and status {Past}. The type is Temporary, but it's a less user-friendly label to expose."
+Is it necessary to add all the pets manually? It seems quite tedious.
+"Why does this code use the ckey proc, which is for finding the canonical form of player's keys?"
+"It seems like the tables have turned, and you now have control of a powerful artillery machine. Consider getting more of them to enhance your capabilities."
+I appreciate your keen eye! Darn it.
+This indentation seems unusual.
+I struggled with git and couldn't fix this without starting over. Please see #8901 for the cleaned-up version of this change.
+Did you fix the constructor as well? I noticed some copy-pasting.
+"This approach didn't speed things up. It actually increased the time spent saving and storing caches, making it slower than before."
+This is the kind of code that can be challenging to work with.
+"/obj/item/weapon/virusdish/attack_self was calling it. I fixed it, but I am concerned someone might alter it again."
+"You can also use LESS or SASS if you prefer, or even CSS4. "
+This message is visible.
+"The 'hell/moon' theme is more appealing than reenactors, in my opinion."
+"cache the ability types list on `/datum/umbrage` as a static list, this is a bit messy."
+Note to self to fix this issue.
+The indentation seems to be incorrect.
+"Could have monkeys flinging objects at the performer, because they're not sophisticated enough to appreciate good art."
+damnit. :dancing_men: 
+"How should this be done correctly? The current formatting is inconsistent, both for the previous and current versions."
+"Because action buttons are not ideal, and if you want to add a new action button to an atom after its New() you also need to call this."
+I'm slowly figuring it all out (damn C++). Thanks for your help.
+"This section is unusual. The original lines cause overflow errors, but splitting it works fine."
+I think we should document these since it may be the last time we look at any of the variable documentation.
+"That would actually end up being more laggy. Additionally, regardless of the size, it doesn't even get halfway done before crashing."
+"My bad, the intent is at a mob level. You messed up the define, it's I_HURT not I_HARM."
+"@Jalleo For the sake of not making the Bartender's life difficult, yes."
+That's not how OOP works. Could you please clarify?
+A language without its own audio plugin seems unusual. We are still waiting for the Flutter team to provide a solution.
+Would it be possible to make that into a loop?
+"This change should help, unless someone with a very long name appears."
+"I tried my best to avoid it, but it didn't work out. At least the only lag you'll experience is for a brief moment (when the shot hits)."
+"It seems like the code is supposed to be DNA.force_give(new HM.type(HM.class, copymut = HM))"
+"We have several bugs on file for various reasons why setup is slow if you don't have a good connection, so I think that's covered."
+"Also, I believe wrassle ops is the best."
+"This is a bit messy, but it works."
+"You are right, that's not correct. This looks problematic. Good catch."
+"Please comment on the issues you find, or simply say 'ok' or 'nothing' if you don't."
+"The entire procedure is called `koraintshitwho()`, it's all memes."
+"Oh, I thought I had already addressed that."
+It involves using a species flag to tell the icon updating to stop.
+Could you please explain the reasoning behind the greyscaling in this section?
+Please consider the impact of this change on other players.
+Thanks for spotting that. I apologize for the oversight.
+I must add that a 3mbps cap seems unreasonable to me...
+"You have to punch them with the hand, and I don't want to deal with people queuing it up and getting slugged into oblivion repeatedly."
+Could you please simplify this section? It seems unnecessarily complex.
+Could you please create a function on the plugin to get the remaining kills instead of using this nested getter? What if any of them is null in the future? This is fragile.
+Both are entering the array value. The array must be monovalent.
+This line is quite long. Could we split it up for better readability?
+This code suggestion is for a shuttle area. Please provide more context.
+Pull to refresh is not ideal on Android. It's a copy-paste from iOS and can be confusing for users. Two-step authentication could also add complexity.
+"What is this formatting? We use spaces for that. Also, I think that spaces after the - would probably look nicer."
+You are absolutely right. Good catch!
+This is a significant issue that needs to be addressed.
+"Could you write a number to a stream without using the variable with the unusual name? Optimizers might not be as smart, it's just extra work for the CPU to do."
+"I knew it, TG. I knew you were going to add more #define macros to my code."
+"If you know they should all be mobs, wouldn't this be more efficient, with not having to cast it? Or could it lead to some unexpected behavior?"
+"Ah, yes, you are right. I have heard tales of three dead/mining/borged revs ending the round instantly, but let's just move on."
+"It's not working as expected. I can see the icons locally, but not when deployed."
+"Many things are still placeholder for 0.2.2, if it works, it works."
+"Yo mama is so large that... well, let's move on."
+"Could you please fix this? It has been reported for almost a year, and it would be beneficial to have it implemented."
+"I have heard from a Fedora contributor that he would be interested in packaging OBS for Fedora if it was Bootstrap, because Fedora uses Bootstrap a lot too (they are trying their best, I hope)."
+This is a bit messy. Could you please add some blank lines?
+This change seems a bit complex and counterproductive. Perhaps we should consider rolling back to an earlier version and revisiting this one.
+Are you serious about this?
+"No, the overhead of the proc call is significant and should be called with is_species."
+What other options exist for handling player input that are not also available to players?
+Could you please clarify the length of this balloon alert?
+"Still 10, must have been accidentally reverted in one of your commits or you forgot to commit it. It happens."
+Could you please clarify the indentation here?
+"Yeah, that would make sense. :sob:"
+"Alternatively, we could leave it uncapped for this weekend for testing purposes."
+"Sometimes I find it frustrating that there are so many action buttons, especially when using the Cham kit."
+Spamming the chat is running scripts to ensure the only thing people see is some irrelevant content. This could be a good suit for a Disturbing the Peace charge in game.
+"Remove this, as it is not necessary."
+was killing the CI build
+You could also place it at the top of the file for easier access. It's easier to modify these values since they can be any value.
+This is quite unusual.
+It seems I can't count to save my life. I may have made a mistake with the spacing.
+The type name 'ar' is not ideal. Consider using 'assault' or a similar name.
+"Hahah, I hate when the poop is repeating! ```suggestion /// If the pool is repeating ```"
+"It wouldn't be a method event, but I'm fine with not having it for now. It would be a bit overkill."
+"This is a self-insert, which is not ideal. Please consider removing it."
+Dank Matter Rifle. I believe it's meant to be more effective than anti-material rifles. I'd need to research further to understand its full implications.
+I caught this in the Android backend but forgot to check here. Fixed.
+It would need to be exactly 'wall' or similar names for the code to work.
+"And on 64-bit, this seems to be a significant issue."
+"You should revert this bit because it's vendored code. Even if it may look like an oversight, we don't want to modify it in any way."
+"You are a bit of a jerk, but I understand you're trying to be helpful."
+You can't code around that? I managed to do it just fine for tricky variables. Better than adding snowflake-like code like this.
+Joe continues to be a difficult person to work with.
+Could you please clarify the logic for the freezer/meat/unlocked item? I'm not sure I understand the current setup.
+Annihilated.
+I don't agree. New developers are more familiar with C++ than with homegrown Kodi functions. This outdated assembler hack in MathUtils is long history. Compilers do much better than this old code.
+Gusted is a performance issue.
+This is a very small side project that nobody seems to care about. I hope this is not Microsoft's general attitude towards open source projects these days.
+"@just-the-benno, Clumsy is working on stacked bar chart in #1524. You can check it out."
+"Don't feel like you need to justify long comments, especially for obscure stuff like this. I almost always prefer more verbosity, since it usually reduces [WTFs/min]."
+You are right about that.
+"I am happy with these current settings. The explosions of secubots, tankbots, and modded creatures were all equally ridiculous, and we could even add in an explosive death for hacks now."
+"Perhaps my naming scheme could be improved. I'm not sure, though."
+They don't override a bunch of things. Only the crossed on step triggers are called.
+Could you please clarify why there are two instances of this? I'm having trouble with it.
+I thought I was clever with that early continue.
+What do you think of the term 'This is the adorable by-product of multiple attempts at genetically mixing mothpeople with cockroaches'?
+Could you please explain the origin of this?
+Could you please explain the nerf here?
+Indenting is screwy here. The last machine_profiling line should be back one tab.
+What if I'm Johnny Shitcode and I leave it out?
+I knew that was there for a reason.
+"I was recommended that approach, but I couldn't get it working without causing issues with the roburger."
+Please refrain from using profanity.
+Nonsense. Closed.
+"Given your Ubuntu version, it seems your tablet might be acting as a mouse. Would you mind trying our nightly builds? (https://github.com/FreeRDP/FreeRDP/wiki/Prebuilds)"
+Please take this to coding feedback.
+Replace the word with `<swear>` for more variety.
+I also know that some of the names might be unconventional.
+"Please remove the extra space at the end of the string. Also, consider using a different term for `glasses`."
+"Either way, he was deleted, and it seems like it was a mistake."
+"This is not my code, and I was too busy to handle this. Given the size of the PR."
+"This syntax is not ideal. It's better to return a value and assign something at the same time. Also, why are you changing the return value here?"
+LGTM -- nice that you found this so quickly! Could we also write a test that tries to create and use an archive with a large number of files in it?
+"I haven't had time to fix this KG, I knew it broke. It was just a matter of I didn't have time to fix it."
+"Yep. This is intentional. These fins discard and litter the area. Edit - oh shit, you're right. I'll fix this when I wake up."
+"Oh, I committed the suggestion from GitHub, then overwrote with my local copy. Sorry about that."
+"It's a niche item, and making it overly difficult to use will likely mean it's not used."
+Removing the whitelist for attackbys by making it return 1 on the right places.
+Adding not yet coded options to the compile settings. Could someone clarify the reasoning?
+"If it comes back to bite us in the arse, I'll blame you."
+This is quite concerning. I created this PR in July and it's now October. How can this small but important fix not have been merged within three months?
+"Oh, that's actually a typo/left-over `.` from .Insert/.Add tests. I have no idea why it compiles or works either. I'll remove it when I get home."
+"You are right, 4.2 is the Christmas gift."
+"Yes, even if you're in it for a short time, you can get confused, making it harder to escape. This is quite complex."
+I adjusted the flags until I found a solution elsewhere in the code. I'll make the change.
+"@duncathan @monster860, please clarify your definitions."
+It seems like this is a 4xx error. Could you please confirm that you have configured things correctly?
+"You are right. Additionally, you can't stick a grabber into a small circuit assembly anymore. This is logical."
+"I agree, we should wait until the API is stable. Having a new major version released every couple weeks is not ideal."
+"Kudzu does this, but it's not ideal. It might be worth looking at it."
+"God damn it, GitHub. Oh well, I guess emphasis can't hurt."
+"This is a general thing, but I'd prefer spaces around the = since it makes things easier to read."
+"The vehicle code should have charges too (now it soaks unlimited amount of shit for free), but I left it to be implemented someday."
+That could definitely be a problem.
+"Why does the name say he's nude, but he has clothes? I'm getting a refund."
+"Yeah, usually xenobio antags go on phazon rampages or release slimes. It's usually a traitor miner that releases a large number of monsters."
+"I'm not willing to put in a significant amount of effort for a JavaScript-centered scripting system just because `Java require compilation`, especially when Groovy exists."
+This approach might not be necessary if you use the callback function.
+"I moved that guy around quite a bit, and I think I lost a chunk in the process."
+"This could be improved by choosing between a speed or stamina damage boost. Otherwise, it feels like a simple 'middle click 2 do more damage' approach."
+"I don't mind all that much, as long as it doesn't significantly increase setup time. We want people using this thing after all."
+"I'm sorry, but I don't understand what you mean. Could you please rephrase?"
+"If 512 ever gets not-fucky, you can use the ```drop_shadow``` filter instead."
+"Ah, this copy-paste spotter."
+"This seems to be working now. (I think it was an issue with the code, but it's fine now.)"
+"It's too late now, but I'm happy to help."
+This is an interesting point. It makes the issue with https://github.com/WICG/window-controls-overlay/issues/14 even more relevant.
+This inheritance thing can be tricky. It seems like the `this` type is only usable for a limited portion of the intended functionality.
+That's interesting. How does checking this fix the parsing of `#elif defined()`?
+Spawns in `New` are not ideal. Please avoid this approach.
+"This one indented, but not the closing comment tag."
+I've never seen this before. What does the asterisk do here?
+"The alignment is not consistent, which makes the code look messy."
+"Also, side note: that comments broke things is ... unusual and amusing."
+"Because we can't have nice things, and I'm not very good at this whole well-designed system thing. Feel free to replace it."
+"I was trying to avoid a gotcha, but I forgot the exact time (well, the lack of it). Someone still got me!"
+react-native-sentry is not ideal.
+"No, bruise packs are something doctors rely on. Your goonchem being shoved into everything is not appropriate."
+You are right.
+"I appreciate that half the time you learn something new about Byond, it's unexpected and interesting."
+It seems inefficient to create hell every shift when we rarely even use centcomm jail. It would be better to create a dedicated verb for this.
+Please avoid logging sensitive information.
+How does this slip under the radar?
+web editor is causing me some issues.
+I hope that movement and people not standing still when they see the large animated chain in some miners' hands is taken into account during these nerfs. Its long cooldown also seems problematic.
+"@fredcw, thanks! It's good to have someone with expertise to help out in this situation."
+I apologize for the mistake. You are absolutely right.
+This extension breaks every time I make a thread.
+"The issue isn't with the component itself, but with the excessive number of calls to it. It might be a case of unwanted recursion. Could you please help identify the cause?"
+"This should be at least 10%. This is a bit of a joke, but a good one."
+This name and the description could be clearer. The description could also be improved grammatically.
+Can you do that?
+We had some conflicts with master. Rebased and resolved them. Let's see if CI passes. Remaining work is to update buckets based on feedback. This will be done next week.
+"Yeah, maybe. But the game still seems better in its native resolution. And that huge bar does consume a significant amount of screen space."
+"This is also the default item throwforce, and it's a cheese wheel. It should have some weight."
+"Ah, I read the wrong thing."
+"C.stat is unconscious for lings if they are in 'fake death', aren't they? This seems like an oversight."
+Could you please explain why you made it this way?
+"I understand it may seem unusual, but using the ping endpoint is causing a performance issue that hasn't been fully explained yet."
+Please avoid using the phrase 'gib account numbah or we execute u'.
+I also noticed the 'wills' section.
+"Hmm, I'm having trouble with git. > $ git rebase -i HEAD~2 > Cannot rebase: Your index contains uncommitted changes. > Please commit or stash them."
+"It seems Visual Studio auto-styled this for me. I have no idea how it came up with this, nor do I remember adding it to the commit. I will fix it."
+There's some similar issues in the Teleport rune as well. I guess Deity never could come up with the appropriate feeling for it.
+You are right. I was sure about that.
+Please merge that map.
+"I'm 90% sure this shouldn't spawn(). There's also no check to make sure you're not already brainjacking, so you can just spam the function."
+"Please be slow, I have some issues. Thanks for explaining, it's unfortunate."
+"The diff was affected by prettier, this is the only change."
+Outdated issue resolved. Git encountered some issues.
+I just realized this is incorrect.
+This is quite complex. Could you please simplify it?
+This is the same issue I have with the Customizer. The amount of code required to do the bare minimum is excessive.
+Considering our future selves and trying to avoid unexpected situations where this function would be called with an event.
+"It used to, something must have changed it at some point. You can still modify it if you have DEBUG."
+This change may cause issues with away missions/planet stations (haha)/ etc.
+Could you please explain why it is set up this way?
+The ternary operator can be improved.
+This could potentially cause issues with SpacemanDMM.
+"Add a pry proc to doors and call it from Armblade. Here, come on."
+Good catch! The argument order of memset irritated me here.
+Just a heads up that the coverage report is a bit challenging due to the changes made to a lot of code without changing downstream tests. I have pushed coverage up on #95 to compensate.
+I see the toxin got you too.
+"I made a mistake, I thought it would just delete. I'll fix that and turn it into an ice floor."
+Please join the 40% of the code that is already implemented.
+I will update the maps properly in about two days.
+What is the purpose of this `&` symbol?
+"Sorry for the duplicate, git is not refreshing."
+"This name is not ideal, as it is usually an integer."
+"This could be a mainlined mod like Filthy Clothing. If you don't want to deal with this, you can deactivate it."
+Double evaluation is not ideal.
+as mob
+"Wait a minute, why is this overriding the normal soundsynth in factory code?"
+I'd put it a bit higher up because it's quite annoying.
+"Sure, but the way you've phrased it might sound awkward in English. If not, I don't blame you."
+Could you please test these vgui changes with your modifications? This could potentially break everything.
+This is a bit of a problem.
+"Actually, that's a different issue. Our code for radio functionality needs improvement."
+"This is a bit unusual, but I switched to Vue for this reason."
+Oops. Sure. I should have found a name starting with an `A`.
+"I believe that some of the Shakespearean insults, such as 'Son of a bagage' or 'Son of a wagtail', sound a bit unusual."
+Could you make this a proc on the griddle? It should be the same one a normal human uses.
+"@bvaughn, could you ask Mark to provide more resources? It seems unusual that a library as popular globally is receiving so few resources."
+I'll add an exception for this.
+This is nonsense as @DevRival said.
+"This udp-specific nonsense is frustrating, but it's good that we fixed it."
+"Oh, the indent style is not ideal."
+This is quite a significant change. Please consider merging it.
+Could you please explain why Microsoft doesn't support its own version control system? This seems unusual.
+Remove the item_slot_belt flag from the Unreal Sord to make it less effective.
+Sets the version strings for the default mods to the latest
+It seems like git is having some issues.
+This needs an assistant and anyone with maintenance due to the incinerator. Cheridan says it's okay.
+Could you please explain what this is doing?
+"Cyborgs: not my problem. The AI code is not working as expected. This is a port, but it still improves the overall functionality (as soon as I push this commit)."
+The IDE converted them to wildcards during the import optimization.
+I hate typos. It seems like 'its' is used instead of 'it's'.
+Could you please clarify what this is supposed to do? It seems to be missing a subsystem.
+Could you please explain this?
+"Oh, I thought I had the right one. I can sometimes forget which it is!"
+I was actually removing that while you wrote this. Is that not the intended approach?
+This line is not ideal. Could we choose a better name?
+That's much better! Thank you.
+"No, I disagree. Please reconsider."
+This doesn't work as expected.
+Use a `COMSIG_PARENT_QDELETING` here instead of searching the list. What happens if there are more than one tram per station?
+Those herobrines are quite difficult to deal with.
+This is a potential issue with the touch screen interface. Perhaps we can provide guidance in the best practice doc and also encourage template authors to include the guidance in their parameter descriptions.
+The formatting in these lines could be improved.
+This method could be improved in terms of readability.
+And these lines are not ideal either.
+These two variables are particularly problematic.
+"Oops, I forgot to change this."
+"This approach might not be ideal, but it should work since this code generator is specifically for the GDJS platform."
+Here's these `?.`s again.
+"Consistency is important. Ash storms, snow storms, and void storms do not use defines. We should improve code quality by using defines, not by adding more strings."
+I thought g.Value already handled this.
+"No more commented code, great!"
+Could you please explain what this was accomplishing?
+"I apologize, I made a mistake. Please disregard."
+"This kobold keeps chasing for 50 seconds without hitting it in a huge circle. This should never happen, it's making caves much harder to manage. It's impossible to reset mobs."
+"Yes, that's correct. I added it."
+Thanks for pointing that out. I didn't notice.
+"GpsDot is a bit unusual, as it needs to render when the actor is hidden."
+Trait locking seems like the only good way of doing this without making it overly complex. Good idea.
+"This code is not well-written. @Intigracy, I'm putting you in charge of merging this code."
+"For desktop platforms, creating things like icons on the navbar can be quite large."
+I appreciate the effort to clarify the definition of `InheritComponent`. The third argument is not mentioned in the documentation.
+This is a good idea.
+I'll let @slimbuck approve this one - my math skills are not strong enough.
+"This is quite awful, but I'm not at an IDE computer right now. Please excuse me."
+Is there a wrapper for all of this?
+"Wait, there should be an exclamation mark in there. My bad."
+These two are a bit low in my opinion. I'd suggest increasing both to 50.
+"Oh, it does 200 stamina damage if the drain is interrupted. Does that not seem excessive?"
+"Currently, both are spammy. I prefer to guard them behind a flag until they are fixed. I can revert this one or both if you wish."
+"It should use the organ system. More special variables on humans are, to put it mildly, not ideal."
+Please avoid doing this.
+"This fixes both upper and lower limit issues. The lower limit still has a fast animation speed, but it's not as extreme as it was."
+Could this be a bug introduced during the refactor?
+"This approach is subjective, but it might be causing some issues."
+"Hmm, I'm not sure about this. Could you explain?"
+You are right. This does not compile on Android.
+That's unfortunate. No worries about it.
+Absolutely not. Please put the column for this at the end of the select statement to avoid creating conflicts and problems.
+"The absolute worst part is that I intended to do what @LordAro mentions, but somewhere my brain said: 'fuck this,' and went its own way."
+It is a reasonable sanity check; we don't want to call ::GetSerializeSize if vtx.size() is something ridiculous. So NACK from me.
+That's an annoying issue.
+That's quite unusual that Microsoft is keeping it closed. Thank you for the link.
+I believe operator precedence on the in statement could cause issues here.
+"Oh, I forgot to mention that attack code can be challenging, and some parts don't use the attacker as a source but the defender instead."
+Add a joke mod that turns everyone's skin into a random skin.
+"Could you please explain the purpose of the hand path? Also, what is the relationship between the Valentine and the hand path?"
+Looks like the indentation is incorrect here.
+This approach is not ideal. Consider adding a notice message to inform you if you are a heretic on examine.
+It seems some new contributors may not be familiar with the repository's purpose. They should be grateful for your help in understanding the code and preventing potential issues.
+"Oh, I forgot. Thanks."
+It's important to be present for work hours.
+"I agree. I am just running the IDE. It works well, despite the editor creating these files. This is just a safety measure to avoid adding them to version control."
+"If you specify the list of mutations, you don't want any random mutation to pop up."
+"@gestchild, sorry - I apologize for the previous comment. It was not well-phrased."
+"Actually, let's keep it. It can look a bit ugly sometimes."
+This is a bit of a tricky issue. I'm not sure what the best approach is.
+"@magento run Functional Tests B2B This is a long process. December, January, February... "
+Assignments to the Norwegian people:
+Could you please explain what you mean?
+Whoops. My bad. Removed.
+This change addresses the issue with character positions.
+"I appreciate the simplicity of this change. However, it highlights the complexity of the site template's navigation, which could be improved."
+Cleanup the bulge in the mu tranny brace.
+Please avoid using third-party patches. Thank you.
+This fix is quite simple. It effectively reduces the amount of chems made by each plant chem trait in half.
+"New ones are confusing, old ones were confusing. We need even newer ones."
+"It's easy to miss these, isn't it?"
+"Why are you overriding these, even if they are inherited from the parent? You are causing issues by doing so."
+"I agree with @pkozlowski-opensource here. Where possible, use the [style.whatever] or ngClass syntax. Doing so escapes the actual property and prevents weird and wacky behavior."
+"It's not a major issue, but I'm wondering why Sniper is capitalized while everything else is lowercase."
+This code is beautiful. It's clear that a talented developer wrote it.
+You are right. I think it should be edited on something... Have you tried different Wacky Worlds rides?
+Please use any cardboard that can't be made into faggots.
+"I'm not sure what kind of ornamental lemons you're getting, but the skin is about 1 cm thick."
+"The occasional ToArray or ToList is acceptable (same with AsParallel()), but chaining a large number of them can lead to excessive allocations and may be visible on a profiler."
+This isn't the candy itself you're referring to.
+"This PR is quite complex, so I think we should let Jenkins test it for us."
+"That's true, it was probably not the best fix, but we were getting weird screwtoggle interactions as a result of it. What side-effects have you noticed?"
+These items are either strong or are minerals that cargo techs don't need.
+"The `map_or_else` function is quite complex, and the else clause might be better placed elsewhere."
+You could set initialData to your data and then set the staleTime to a large value. This would prevent the data from refreshing and always pull from the cache.
+"Sure, another potential issue with Jenkins is coming up in 3,2,1... :)"
+"Oh, my bad. :disappointed:"
+"6 speedloaders, plus the rounds in the mateba, make 42 rounds of ammunition for a gun that can 2-tap a guy. This seems excessive."
+The indentation seems to be inconsistent in this function.
+It's unfortunate that this is the only way to do it without re-adding holding items while resting.
+This feature will be very useful. Thanks for considering the potential security implications of releasing this information into the wild. It's important to ensure that sensitive information is not exposed in a User Agent.
+"I remember thinking about this, but forgot that Jest makes things sync."
+"No, this is not ideal. Please reconsider. 0/10, don't use this approach again."
+"Yes, 1 and 2 sound quite problematic."
+The package management is quite poor.
+"It would be beneficial to have this as a feature, as it can be challenging to manage multiple stacks within a single editor. The intellisense might become unpredictable if I can't sandbox it down."
+"Oh, that's from a recent version change. I need to add a merge and roll out a patch."
+We need a better way to poll people about things than using sleep.
+I didn't create this and would prefer not to make any changes.
+Could you please clarify the `on`Links functionality?
+"Indeed, it's not ideal. However, I'm not sure of another approach."
+Is this different from the shapeshifted image we have for the fox token?
+You didn't. I'm just making some noise. I will stop now until I wake up.
+This approach might be challenging. Perhaps an express package could address this issue?
+Here we go again.
+Will this affect people watching replays?
+"This has been frustrating me, to be honest."
+Please provide complete minimal reproducer including input data. Please avoid posting text information through screenshots - it is not necessary.
+Remaking this; a lot of the work is no longer relevant (hdf5 merged in a while ago and openblas has a new build system). Will open a new PR with a fresh branch momentarily.
+The indentation is incorrect.
+"These lists are quite difficult to work with, and the current approach might not be the most efficient."
+"@efiop, some issues are occurring there. Could you please explain the purpose of the code segment you linked? It seems to be causing a problem."
+"I'm not sure who made that mistake, but it seems to be an issue."
+"I fixed that at least three times. Thanks for the heads-up, I'll fix it."
+Could we consider a blood-catalyzed reaction instead of magic math? It might be more practical.
+Just for `P.loc = location` right? Github highlights 3 lines in a weird way.
+Copilot has caused me some issues.
+"It claims to do something, but it doesn't actually do it. There's a typo in the name."
+"Bay, could you please clarify what you mean by `loc.loc`?"
+Could you please clarify what compiler is being used? I'm unable to reproduce the issue. The warning seems to be inaccurate.
+Please appeal your job ban if you want to avoid this in the future.
+I'm not sure this matters much as a cyborg that is EMP'ed is likely also disabled.
+This approach is not ideal. Could we simply remove the actor instead of killing it to avoid triggering this in the first place?
+This seems like a lot for what is effectively a simple explosive.
+"Yes, it now occurs to me that using `select_for_update()` for `SHARE` would be a bit unusual."
+I see you didn't add my suggestion to `fuck_you_dir`. Could you please bring it back?
+Any serious case of ++var should just be var += 1 for readability.
+Maybe that got lost. I'll re-check.
+"I didn't address this in this PR because it wasn't relevant to anything else, but this typepath is problematic."
+Set it to true.
+This approach is not suitable for mobile clients.
+10?! This is not ideal. :+1:
+Your indentation is quite unusual. I suspect your editor might be inserting tabs or something.
+Some research revealed you are correct. This is quite unusual.
+Official documentation is often labeled as coming from 'The Office Of Donklord Memefuck' or something.
+I need to add a comment to stop this code from auto-merging.
+"You could make this a static variable on `/obj/machinery/power/supermatter`, functionally the same but it's faster and you don't have to modify the global helper."
+"@PKPenguin321 Ok, I guess this could be a small buff to RCD (easier to keep people from bumping into you when you're building shit)."
+This approach violates OOP principles. We need to address this at a fundamental level. This is not the recommended way to do it.
+I'm used to counting from zero.
+The indentation here could be improved.
+You didn't complete the comment.
+"No, it wasn't. Please avoid seeing everything through rose-tinted glasses, as it has led to issues like the gang cycle."
+"If it's that awful, there's no need. It was simply an idea."
+"@RemieRichards has told me different, that apparently the `return` keyword is not as effective as just the functioning ending."
+"I will also say that nanites do the exact same thing, so that's two things that are not ideal."
+"This is a bit harsh, no? It might negatively impact your mood (and thus your sanity) unless you immediately drop everything to pursue as many positive moodlets as possible."
+"I apologize, I seem to be struggling with this search."
+"@myabc, could you clarify what you mean by 'bollox' or 'shit!'? I'm not familiar with the British slang."
+"It's true that it's only a warning, but my npm install is taking a significant amount of time to complete."
+Could you please help me understand what I did wrong?
+This request is quite unusual. Please follow naming conventions instead. You can test this yourself with a pattern test.
+"Lol, holy shit. Gotta go deep for that scroll. Great stuff!"
+Could you please explain what happened here?
+"Also, there are some other unusual behaviors, such as using shark teeth in ghetto weapons and spears."
+What kind of code is this? Just replace any uses of this with `if(ishuman(occupant) || ismonkey(occupant))`
+Your point is valid.
+"Hey, when I change the avatar image, I need to refresh the page to see the changes."
+"Hmm, I changed my IDE to use tabs instead of spaces because Travis failed, and now the indentation is messed up in Github. I'll look into it."
+"debug this, will remove it."
+Your current implementation is preferred.
+"No, that would disrupt the balance of the blob. It's not happening."
+Why not? This seems like a bad idea. Reeee...
+It would be more efficient to have RCDs check and break themselves instead of the current approach.
+Dear before Aunt!
+"This compiles, but it's a bit unusual. (I know why, but ... )"
+"No, MAVLink is not the best protocol. It can be quite cumbersome."
+"The null checks are necessary because 0 is a possible non-null value for getValue(""Bladder""), especially when you need to go and are seconds away from pissing yourself."
+Please let Jhole know that he's doing a good job.
+Thanks for the fix.
+"@uraniummeltdown, could you please clarify the grammar?"
+"Just saying, but copying and pasting code without proper formatting isn't an excuse for poor code quality."
+I don't think this should be increased to 10. Please keep it at 5. You didn't justify it in your PR text either.
+I guess I copied in some fancy dash or something. Amended.
+I encountered an issue with pushing my latest changes. I pushed again and resolved the issue.
+I'd forgotten about that! I need to refresh my knowledge of the lore.
+"You are trying to hate me, but I can't take it anymore. If you edit this comment, it means you are so gay and a no-skitter."
+@scottaddie We're removing almost all boxes as they are too obnoxious. We're going to use simple text instead.
+"Yes, that should be added to the list of monster spawning issues."
+The formatting here looks unusual. Please review and adjust it.
+Using colons is not ideal. Consider using type casting to avoid naming conflicts.
+Prefer `. = ..()` as it is slightly less likely to cause issues in the future but not strictly needed.
+"I apologize, I misread the code. I'll revert this line."
+Is there a way to do so?
+@ShizCalev Please clarify your comment. It seems there might be a misunderstanding.
+We should consider making gx less painful.
+Analyzing the IL to draw conclusions is not the best approach for benchmarks.
+This definition seems to be used for something. We need to investigate what it does.
+I prefer to be descriptive rather than just making light of the situation.
+"I hope you plan for these to be constructable in some way, as in case of destruction or theft, the player may be left with a disadvantage."
+"These specs are incredible. 100 points, A+++."
+"The `as obj` parts don't actually do anything, so we can remove them."
+Could you please explain the purpose of this variable name?
+Could you please fix the metal foam issue?
+"I thought I got them all, but I may have missed some."
+This is a bit messy.
+This type is unusual.
+"Our friend @shitcreek may have some insights and familiarity with recent laser code updates, plus may even have a laser to test with. I do not feel confident about my qualifications to touch this code."
+I think it would be best to fallback to GLES2 if possible. It would be important to avoid hurting the install base of existing users unless we really have to.
+"This is a weird clang-formatting issue. It's not a struct declaration, it's a local variable."
+"Linking apps is not ideal, and issues like this highlight how broken it makes everything. We need to address this, which is in the plans."
+"This is quite frustrating. I deleted the Parity and now when I re-download it, it opens a DOS window. Where can I find my wallet on Parity?"
+The whole removal process should be a separate procedure.
+What is it? Isn't it a MOFED hack?
+You broke my player panel. Could you please help me fix it?
+Is this code linted? It looks quite messy.
+Please leave a comment here explaining why this exists so that it can be maintained correctly in the future.
+This is quite messy.
+It seems unusual to use a stamp since consistency with the clownification of guns would be just the crayon.
+The source code was written by someone.
+It's important to consider the potential for niche use cases where this functionality might be needed. This change could be challenging to implement in general.
+"This is already quite strong, but we can consider adding more specific optimizations for performance."
+"This should be much simpler with an if statement, but we're stuck in parenthesis hell, I guess."
+Adding error handling to prevent out-of-bounds access on slices.
+I'm not sure why this issue is being raised. It seems to be a minor inconvenience.
+I'd prefer to reuse the same variable to simplify testing and avoid setting multiple variables for the same purpose.
+Could we cap this? I don't want to lock the whole game if this loop encounters an issue.
+Never mind then. Please keep it as-is.
+"The name of H.name changes with masks/ID, which seems unusual for something that writes itself. It's the Syndicate, so it might be expected."
+"I'm not sure why this is done, but I can't recall the reason."
+"Sorry, I forgot to remove that. Fixed!"
+I didn't know about the bitwise complement trick in `List<T>.BinarySearch` at all. It's a rather unusual approach.
+"I incorporated all of the tantrum elements from plasmafist's tornado sweep thing. It's unused, so I repurposed it."
+"Did you make a mistake with indentation, or is GitHub behaving unexpectedly?"
+"This is strange, I'll take a look. It might be related to spot shadows."
+"They are not a medical assistant, but the only person with access to the paramedic room should be implied."
+Could you please add some brackets?
+There is more information on HeadOutlet issues at #37293. It appears to be a somewhat complex solution.
+I like this a lot. UI's can be challenging.
+"As long as you're sure you didn't make any mistakes (i.e. it shouldn't be in that if check) then sure, proceed."
+It has been over a year since the PR was raised. cc @sosukesuzuki @fisker @j-f1 @thorn0. I may need to publish a fork later.
+"If we're going to make it 0, we need to ensure it can only be purchased once, otherwise, someone might abuse it by creating many of them."
+"@gguij004, this UI is not working as expected. Please fix this when you finish."
+"The edges are quite challenging, but I believe the pure blue boxes look better than the supermatter sea."
+Should be `{rlo}`...
+The current check is quite complex. It returns False if none of the results have a `failed: True` key.
+"Oh, my bad! I thought it returned the CBaseViewport. The cast is fine, then. You can change the method to return an IViewport pointer if you prefer. See below."
+I'm not very familiar with regex. Could you please help me with this?
+"This should be an action button, not an ugly verb."
+"You are absolutely right, @pinage404. Thanks!"
+"I believe this, given your description, might be more lawful? Just declaring someone as not innocent sounds like it could be a bit more formal."
+Oops! I forgot to change the icon.
+Why is `src.` used here?
+This whole process is quite complex.
+This change is quite significant! This code is quite complex.
+Good catch!
+We want this because it is quite poor and outdated.
+Define this. The fact that 5000 is repeated three times without a define is concerning.
+"I know you didn't change this part, but could you please explain why?"
+"Please avoid adding placeholders like that. It's easier to add them later, and it avoids unnecessary confusion."
+"For future reference, species should have both `attack_sound` and `attack_verb` to avoid issues like this."
+Please review the code for the Nano feature.
+"This error occurs because the indentation is incorrect. Additionally, there is a return statement before the last line of the procedure."
+These are quite difficult to distinguish as a sword in hand. It might be helpful to make it more clear.
+What is that? It seems unusual.
+Not supporting this is frankly not ideal. I agree.
+"Could we consider stun effects for golems and other entities with spacesuits? This would bring back the stun combat mechanic, which might be beneficial."
+I would like to request a check for can_inject that reduces the injected amount.
+"Oh, I accidentally did that while working on custom text and forgot to remove it later."
+What is AppVeyor?
+"Yikes. Why is that happening? Let me look into this, as that shouldn't be the way it is."
+I'm not sure the average player would understand why that code is not ideal.
+I finally got the card body and images to work as I intended.
+"Disregard, I made a mistake."
+"I'm still encountering this issue. It seems like three different components are all borrowing from each other, which is causing the website to look unusual."
+"I realized this later. I need to only add everything that hasn't been processed, as this would disrupt the entire lighting process."
+This is a bit cumbersome. We need to address this.
+I'm not sure I understand the reasoning behind the current balance changes.
+This is a bit concerning... Along with the one in `IncompatibilityDisplayingModButton`. Because the mod is used to display the tooltip.
+Could you please explain how this issue was not addressed in the past six years?
+How did that end up in this file?
+I think a better name would be `isEqualTo` and `isNotEqualTo`. `Unequal` just feels clumsy to me.
+All the alternatives proposed so far are either quite verbose or have an unattractive acronym. I think OAFeat is the current trend among the developers of the standard.
+"Or at least only apply this to walls, as is_blocked_turf() will fail on dense mobs, tables, and random objects."
+"Please remove this javadoc and others like it. I appreciate the effort, but I prefer to keep the code concise. Reading through hundreds of changes can be time-consuming."
+This formatting is unusual.
+What is `.()`? Just return it. There is no parent process.
+The microwave's functionality was outdated and not ideal. It should have been designed differently.
+"I am going to cancel the macOS build because master is currently broken on macOS, so it will be pointless."
+I'm not sure why vents are hidden and the pipes in atmosphere aren't.
+I'm having trouble reading today.
+The packages from the respective sources are shown in the image.
+This is a bit of a challenge. Let's see how we can address this.
+clang-format seems to have done this. It looks messy.
+Why is this here? I also looked at the above proc.
+"No, it was weird to copy shit on Chrome. I want the brackets."
+"Good to hear I found a legitimate issue. Regarding infrastructure, we completely renovated a house last year, and it's quite a bit of work."
+No reason other than making the comment visible and clear.
+"Oh no, I got stuck in 7.4. Sorry about that."
+This error renders the feature branch almost useless. These don't work: * `e2e` * `foo-bar`
+There's also the whole backstory of them countering stun combat. You didn't bring a shotgun from the armory roundstart? Sucks for you and your taser/stunbaton.
+I'm glad we haven't released yet. (I merged this based on Kevin not seeing any reason not to merge it; apologies for any misinterpretation there.)
+The UI is quite problematic and has several bugs. A complete redesign is needed.
+"This could be rewritten to sound more professional. For example, 'leaving a lipstick impression' or something similar."
+"As I mentioned, the current approach is quite complex and requires significant prior knowledge to use effectively."
+"This code returns a time without a timezone, even though the time zone should be UTC."
+I'd like to avoid these issues in the future.
+This approach seems unnecessary. Could we loop through stock parts directly instead?
+"I asked about looping sounds four times, and no one mentioned this possibility. Regardless, this doesn't work when the loop includes random sounds."
+No. Modify slurring handling in ethanol/on_mob_life() to suit your idea but don't add a check here.
+Classic brain fart.
+"This is a good starting point. We need a unified beach tile set for everything, but this is about getting beach altered ASAP with as little changes as possible."
+"If you can't use the button when stunned, you can't use it when weakened."
+"I mean, clicking the mob in that image with the stamp in hand, the `icon-x` and `icon-y` values get quite distorted."
+"Oh, I thought I removed that."
+"Please leave out until reach weapons are fixed, then make it a super cool reach weapon."
+I accepted the wrong side of the merge.
+This is not a problem.
+"I respect your approach, but I prefer to keep my code as clear and understandable as possible. The use of ? doesn't align with that goal for me."
+"This also requires fixes in the MDB2 oracle code that I committed to 3rdparty. I know this is against the rules, but I'll submit a PR to upstream when this is merged."
+I hope Beyond isn't flaking out with these loops for some reason.
+Could you please explain the difference between this function and the `isMobileApp` function above?
+"I'm not sure about this, but I'll need to think about it."
+"Oops, I forgot to check that."
+Because that's quite unusual...
+final big fix for roundstart cats
+Let's consider the 'ball is a meme' approach.
+Is this name clear? Maybe `BufferedDAGAdder` (yuck!)?
+We don't use playsound because it can be laggy. This method is the fastest way to achieve the desired result.
+This would mean that even normal monkeys would be able to use the rod while in a monkey round. It could also lead to admin abuse.
+"There are no plugins of this type. This interface is somewhat challenging, but it's either this or creating a new class of editor plugins."
+"Please avoid using world.time SECONDS. Instead, use world.time * 10. This approach looks more readable and professional."
+"These should just be named `poster_aspev_piping`, etc. This number stuff is not ideal."
+Maybe the second sentence of the docs shouldn't be 'hey the docs suck'. ;) 
+Please disregard this. It seems to be a mistake.
+I believe there's a misunderstanding here. Your website's design could be improved to better protect user privacy.
+Are there any plans to address this issue? It's frustrating that a mature framework like Xamarin.Forms has bugs like this. The CollectionView is a fundamental UI component used in many apps.
+"Ah, I apologize. I did not know that. I will fix all of the names in the next release, is that okay?"
+"I have tried using the wall frame system, but it caused issues. The functionality is quite different, and I could override everything, but it seems unnecessary."
+It would be beneficial to un-hardcode this overlay duration in the future. This PR doesn't address that.
+This approach is not suitable for humans and walls since they are made up of a bunch of MAs.
+"Doesn't sexextensions already have code handling this? Additionally, setting the name once and then again if both are specified can be considered messy."
+Could you please explain how 'fuck 69' is a suitable name for a gun?
+It's unusual that they have a new `browser_style` boolean property that doesn't seem to have much impact.
+"But this isn't a list; typecast, damnit!"
+"It would be beneficial if Microsoft prioritized their customers' needs - though, that's unlikely."
+"Age-Gay(nah, nevermind). Forget it."
+"You are absolutely right, I overlooked that."
+"I considered this, but it requires an ugly conversion."
+You compiled three minutes ago.
+"I wrote this, and I'm not sure what went wrong. Could you help me understand?"
+This mech refactor improves code readability.
+"Fair. I mostly wanted to include a representative from each other Hell, but maybe the Tyrant is okay with having a non-representative menagerie."
+"Oops, I forgot about that. No problem!"
+The formatting is incorrect here. Please come back to fix this.
+It passed on a rerun.
+"The CI failed, AFAICS."
+The electrode glances off the armor.
+"I can't enforce it, as it uses the system font. The debugger help button is also not ideal."
+"Can this question also serve for the tray icon as well? No matter how high quality the icon is, it always looks poor in the Windows tray."
+This is my editor doing `goimports` on save.
+Abomination doesn't gain enough Energy from drinking Ooze from the floor.
+Could you please explain these checks?
+"I'm not sure how to explain this, honestly."
+My short cordage pieces were available in large quantities because I raided a farm and had a lot of straw. I guess you might be right.
+"@Clusterfack, could you please explain why you merged this?"
+The variable `var/turf/mob` is quite long and could be improved for clarity.
+This approach could be improved by using a copy/paste function.
+Could you please explain the rationale for adding gender to AppUser? It seems unusual to me.
+"I'm also experiencing the same issue downloading from Malaysia. It takes 4 hours or more to download 700MB, which seems excessive."
+This topic is likely being spammed by a bot. We have seen many recent attempts to post irrelevant content. I'm going to lock this topic.
+This looks (and always looked) like it could be improved. Could you please format it as a paragraph?
+I find the Qt Designer interface to be challenging.
+The copied code has poor code style.
+This looks like some clang-format issues.
+"Oh, I see now."
+Make all twigs into pieces of wood.
+"@KcHecKa, Yes, that would be something we get without any extra work. I've wanted that fixed for ages, too, exclusive fullscreen is not ideal."
+amxx is not implemented in xash3d. All weapons are hardcoded with C++.
+"@rapcmia, if there are no arbitrage opportunities, consider setting a high profit requirement like `-1000`."
+Thanks for pointing this out.
+"You're right, we should pass the BSQL config like max_connections and timeout to this."
+"@Darkyhard @Core0verload Gentlemen, please be mindful of your language and focus on resolving your issues in a professional manner. It's not appropriate to use offensive language."
+Disregard. The file I was searching had crlf in it unexpectedly due to clipboard nonsense.
+It appears to be a black lump. Do you want to use HD rocks instead?
+Why is the paper DLC adding light level defines? Reading?
+"Here is some activity, with some bot usage that seems unusual."
+"This flavor is unusual, to say the least."
+"Could you please clarify the type of the random variable? Also, please note that the damage calculation has been doubled."
+"This needs to be addressed. It's too strong. It bypasses any defense, including shields, dual swords, and is difficult to dodge."
+This is still an issue in 1.0. I find this disruptive to the overall workflow.
+"This looks unusual, I've never seen it before."
+"A voice-box with a creepy, static-y sound is much better than normal speech anyway."
+This code is embedding the entire project in the else if statement. It could cause issues if we use 512.
+"Ok, I understand. It seems challenging to install on GitHub Actions. Can you help me with this?"
+"Thanks. That's a significant typo that could cause problems. Thanks, Gregg."
+"Ugh, Debian. I guess we can do this. "
+"I assume you didn't touch this line and it's just git being a bit tricky. Or if you did touch it, you didn't break it, right?"
+That's a thing? Why does the special_role variable still exist? Fixing.
+"Yes, that's a good point."
+Could we tie a fix to a vote? This seems quite unusual. Are there any documentation describing how to fix this issue?
+"It seems that reporting bugs doesn't have much of an impact anymore, as most of them are not fixed or addressed promptly."
+"Now you have the information. In L4 we got a precise exception, and now we get this issue... "
+"It's for a bunch of checks, turning it into a movement type would be a good idea."
+"There are already two different layouts users can choose from. Additionally, such a minimalistic layout would not be accessible and doesn't align with the app's design principles and Material Design 3."
+"Why was it removed from To Do? Every single click in gocd opens a new window/tab, which is quite inefficient."
+Fits even for Flavor Flav's post-apocalyptic firearm needs.
+"Even the tooltips change, so people can figure out which way works best for them."
+"Without this, we were installing the last cra-template we'd published to NPM instead of the new one that we've just published into `verdaccio`."
+"Also, is it allowed to redefine 'usr' in a proc like this? I believe it should be 'user' instead."
+This should work fine as long as the string is less than 32 characters and only contains one line.
+"That's one of the more unusual issues I encountered. I've heard a lot about this API over the past year, so it's surprising to find it unfamiliar by TypeScript."
+"Making these kinds of things overly vague can lead to issues. It's important to ensure that the CoC is clear and concise, and that it is not overly vague or condescending."
+"This approach is quite complex. It would be more efficient to store the track locally, rather than within the button."
+"To correspond with the two new parameters in the AddColumn function of sb_main, the change won't make a lick of difference unless the version of lua GMod uses is really screwed up."
+"A world without parentheses is scary, and the Irish often use them to avoid triggering each other."
+I agree. It's not very elegant.
+"I assume you are just copying prior art here, but I wonder why these addons are not added the normal way. Could they be reused given that there's no version-specific entity in the policy?"
+"The debug thingy was having problems with certain items not being called, which is why there's the world check. See: DNM."
+The parquet-cpp merge has caused our merge script to behave unexpectedly. I'm going to investigate the issue.
+Could we consider moving all game elements to a mod? This would simplify the process of setting up new worlds and avoid confusion with various mods.
+It's time to move on from the Rancher nightmare. It's been a challenging year.
+That's quite unusual.
+This Windows hang is unusual.
+Could we rename 'UseSameHitObjects' to 'UseHitObjectsAsHitHoldObjects' for descriptive purposes on the wiki and in the skin.ini file?
+This code has excessive whitespace.
+"Nice one! Tested and it works fine. My first experience with this game was 'wacky scent at' debugmsg spam, followed by a segfault. I'm probably not the only one."
+make this an early return.
+I'll fix that or add some other words.
+"Passing options explicitly must still be respected. Otherwise, it may lead to unexpected behavior."
+"It happened again, @vulppine."
+"They should never be located in a locker or similar areas. If this occurs, it indicates a significant issue that should be addressed during runtime."
+"I was already mildly annoyed by the implication of engineers using skirts as work outfits, but this is taking it too far."
+The indentation is incorrect again. Please use tabs here.
+These names could be improved. Could we also consider directly passing them as function arguments?
+I'm not very good at naming things.
+Could you please explain the purpose of this line?
+"Whenever a shitmin pushes this awful button, I suicide and change servers."
+Passing this information into the generate functions and modifying it would improve the code's readability.
+This variable is already defined in payment/models/payment_acquirer.py.
+Could you please clarify the reasoning behind the random comments?
+"Currently, this PR just adds the no-ore condition back. That is not what I expected it to do. Our yaml parser seems to have some issues."
+Remove the then crap.
+"@joshuajeschek This might sound unusual, but it hadn't occurred to me to do that. I'll merge this for now and look at copying them over in the future."
+"Fine, embedding images inside GPX (some base64 encoded tag) is not ideal. I like your proposed solution!"
+This is not working as expected. Please help me fix it.
+Could you please explain what this is all about?
+I've removed log options as the defaults are sufficient. This allows us to proceed without templating the compose or doing anything unconventional in the install script.
+I thought I had gotten away with this one...
+Enough said. Tj's a bit of a problem.
+"Shouldn't be smartgit, it seems like the map merger might have caused an issue."
+"We modify the Vertx authentication to support the JSON serialization/deserialization of principals. However, we don't use this method."
+Out WindowsBase! Out! I'm not sure I understand.
+This is a serious issue. We need a doctor to help stop this.
+It's unusual that this file uses camelCase in most instances.
+I missed this.
+This code is well-written!
+This is potentially problematic.
+"If that's an error, it needs to be more clear, or it will be confusing for someone in five months."
+"It's better to add these flags now, even if they won't be set yet. The w==1000 is a heuristic that we should consider."
+That's an interesting issue.
+"ah, ok, I'll revert it. Thanks for the comment."
+"This is quite unusual. I reviewed every changed section in the file cited, ran each through the web linter, and @CataJenkins is still citing 'error 1' in recipe_others."
+This empty file is not a valid code-review comment.
+This approach is not ideal.
+This approach is quite complex and unusual. We should consider consolidating or simplifying this logic.
+This is mostly to avoid issues like 'Urist McGreyshit throws Elder Atmosian Helmet' and instead display it as 'Urist McGreyshit throws the Elder Atmosian Helmet'
+"APC.queue_icon_update() seems to be problematic. It was poorly implemented before, and it's likely still problematic. Someone should fix it."
+I misread this.
+"There's an assumption in baseturfs code, and I don't want to have to deal with that."
+This one seems to be problematic to me.
+This approach is quite cumbersome. It would be more efficient to use a special pneumatic cannon that only takes pies.
+That's an unusual approach.
+That will be a challenging delete. It involves many Guids.
+This is why those messages aren't working.
+"This is a bit unusual, wouldn't you say?"
+This is quite unusual. Could you please change the class of this element instead?
+"If I try and update the broadphase here, it causes significant lag in the client, so I'm not sure what to do about it now."
+"I tried to sneak this in, but it seems to be a bit tricky."
+"As in, it compiles with the rules, to comply."
+"Oops, I thought I carried it over. (Also, what byond?)"
+"The spellbook was not ideal, as it seems to have some issues."
+"Further explanation was given by Damn3d. For example, Difficile and Facile are both masculine and feminine at the same time, so Normal is the way to go."
+"Oh, it was GenericSSMParameterImage, not GenericSsmParameterImage."
+"Ah, darn it. Then I'm not sure anymore. It drives me mildly crazy every time I go in there to fix something. I'll fix it here then."
+"Oh, no, that was just me struggling with my native language."
+Could you please make this proc empty at the parent level? All this code should be under `obj/machinery/atmospherics/components/returnPipenets()`
+I'm not sure what you're referring to. Could you please explain your reasoning?
+There seems to be an issue with VS Code.
+Could anyone please explain what happened in this file?
+"To clarify, I'm suggesting removing the fluff messages. I'm in favor of a kill counter."
+"Tweet from Pig Bussy at London, England"
+I believe you are using the wrong language. There is much more challenging code in PHP than that.
+I guess updating to scalatest 3 won't be smooth.
+This code is not well-designed and needs to be removed.
+"Oh, I see. It seems I made a mistake again."
+I believe I have identified the issue. It does not work with a leading capital letter. This seems to be a peculiar limitation.
+A big problem with this is that you are using inappropriate language.
+@iloveagent57 You are right. I will find a place to incorporate it.
+"I'm not sure. Different maintainers have different preferences, and it's used interchangeably throughout the code. If you want, I can add it, and it shouldn't make a difference."
+"I ended up removing the logo entirely, but thank you for the PR. The size of the logo was a bit excessive!"
+It seems like the FALSE constant is not working as expected.
+Looks like it works.
+"Yep, the 'git clean' removed some unnecessary files that were causing this issue. Thanks @permcody and @friedmud."
+Please remove the offensive language.
+Are you serious? This is all up in my shit. Why is this happening?
+This approach might become quite complex quickly. Why is armor not considered when dealing with this nailgun?
+"@dabrahams, Could you rebase your branch if master diverges? This patch isn't fully baked yet."
+Research points for big explosions? That's awesome. Could you build dopple arrays to put at mining?
+Gotos can be challenging to work with.
+Please squash this to one commit. This number of commits is excessive.
+Please fix this issue so it can be merged. I believe you should be aware of this issue.
+That was fixed there when I reviewed it. Could you please explain why it was reverted?
+It stands for 'No Bullshit'
+Visual Studio is not helping with automatic includes.
+"I thought I had removed that, but it seems I didn't."
+I cleaned that up now.
+Would you mind adding a comment about `s.hit`?
+The code for the hand is not well-organized.
+"Not related to this PR, but could you please explain this?"
+Ended up doing this your way anyway.
+"Having int32_t sometimes map to an int, sometimes to a long is a confusing design. It is indeed a confusing design."
+"It seems they did. However, even with the circuits protected, this is still incredibly dangerous. It's not mentioned in the PR body."
+Fix your bot is not working as expected.
+"Ah, sorry, wasn't showing up in here. Also, could you please explain why Twitch needs to be twitching violently and why Twitch needs to just be twitching?"
+This affects js.downcountAmount. Please note that this change is not ideal.
+This will almost always be inaccurate. It won't be recent at all.
+"I thought I removed them all, but I may have missed some."
+Could you please explain the reasoning behind this code section?
+You don't sacrifice the von-krabin as IH unless moebius really caused issues for IH in general.
+"ah shit, made that change to an if(use) after testing - good catch"
+This idea is not ideal. Death is a reality on space station 13.
+"@Mugen87, Yes, this is quite messy..."
+"Wow, that's a lot of pull requests in just half a year!"
+This looks like it could be improved.
+Could you please clarify this? It seems like a modified version of Doctor's Delight.
+"Sorry, I forgot that. This is for Windows."
+I got it mixed up.
+"Last time I used `prob` for these sorts of things, it caused issues."
+"Irrlick is a kidscode dev, the first commit is partially backported from kidscode. CGUISkin is hidden behind an interface, and cannot be derived from."
+"See above - this code is not ideal, but I am focusing on making the changes necessary to get things working, not on a complete rewrite."
+"Please avoid using hacks. Instead, consider using a trait that applies the flag whenever there's at least one source and removes it again when there are none left."
+I did nothing but that is unusual. I believe it's something left from a draft form of this. I think that line originally checked for identity and sex.
+"Should this be in the `openage::unit` namespace or something? Otherwise, the `has_hitpoints` etc functions will be in the root `namespace openage`."
+Why is it difficult to directly include text information as text? Text screenshots can be cumbersome. Do you understand that this might hinder search functionality?
+Can I see how that will be meta'd like that?
+"I meant the to_chats, also, don't worry, I made a disgust I know how long it takes before you puke."
+"I believe it's valid, Gia. It seems a bit unusual, though, so let's fix it. Some randomness is acceptable, especially for a less polished weapon like this."
+This is very clean and clever.
+It seems like someone before me made a mistake with the IDs. I will fix this.
+The code is not well-written.
+Please help with this issue.
+This system is very useful.
+The lack of correlation between flavor and color is unusual.
+"It's important to check normal actions first. The `ui_action_click()` function is a legacy holdover from before action datums, and it needs to be removed."
+This would mean the multilingual feature is not useful. Websites without HTML are not practical.
+I didn't include the `Update snapshots` commit?
+"The best numbers were removed, and I'm not sure why it wasn't updated. Edit: The currentmode shit is magic, yes. The if statement right above it has been removed."
+Could you provide an update on this issue? It's causing significant problems.
+I forgot to set the refund path.
+Using colons is not ideal. Consider using a typecast instead.
+"Oh yeah, I'll smash that nerf button."
+But baton_effect has hardcoded behavior for them. Could you please explain the issue?
+In ro: babe = granny =))
+I love when GitHub highlights random things that I didn't highlight.
+This is quite cryptic for me.
+"I thought I had removed it, haha."
+"I made some mistakes, I'll fix them."
+I accidentally created this. (>.<)
+Could you please clarify why your code ends mid-function? Your diff seems to have some issues. Could you try again?
+Counting dashes seems unnecessary. Please fill the line up to the end of the previous one.
+Please ensure this does not cause lag for emps.
+I've included all your suggestions.
+The current system might be too strict. It could be improved by making it more of a reminder and less of a penalty.
+Could you please clarify what you mean by 'leak game'? I don't understand what you're referring to.
+"Why does water vapor produce heat? Also, please avoid directly increasing the temperature."
+"I've put worse comments into the code, and I'm not sure why it's an issue. It also even tells people to updoot it."
+I was the person who didn't want to make big balance changes. Now you're complaining.
+"If someone was able to reliably lower their stats, you could potentially encounter undesirable behavior as well."
+You are just modifying the name.
+"This approach is not ideal, especially given the third duplication."
+"I just tried to do this, but it said 'sync failed'. I'm not very familiar with GitHub."
+The code is quite ugly.
+This is getting quite complex. Could you please explain the reasoning behind this approach?
+"Ideally, we should remove all buttons generated from other original buttons, but sometimes they are too different from what we generate."
+That doesn't make sense unless pooling has a spawn() method. You might have made a mistake somewhere.
+"I understand the rest of this is not ideal, but please don't add it to it. Instead, consider using an event sub on another system."
+Please review the code for the Nano feature.
+"Initially had this, but encountered compiler errors since I was using anyhow::error."
+This is useful.
+Yes. This approach doesn't work with wildcards. I believe curl doesn't support wildcards.
+Are you sure that playing information will show when you are on every subpage/site?
+Our style guide doesn't have this. :disappointed:
+"How is it ridiculous? Would be useful for scenarios involving hordes of zombies, for example."
+This is the way the proc works. It's quite unusual that `a.give_item(b)` makes `b` give an item to `a`.
+I'll ask you about this in the IRC later since I don't really know anything about this pooling business and don't want to make any mistakes.
+"@otbe, feel free to change to 'docker-java' (I found it a bit more clumsy, but I might be wrong.),"
+"I agree with the ridiculous unstable turret. I tried firing my M2 turret, and the bullets spread like a claymore mine."
+Chaplain McGuffin uses the FUCKNUKEOPS.
+Why is this happening constantly? It also happens on my PRs. It seems like the file is being moved incorrectly.
+The indentation could be improved.
+What is this doing here?
+"Oh, I apologize. I made a mistake."
+Why are these files appearing randomly? I haven't done anything to trigger them.
+"This makes the whole process quite silly, so while we're here, let's fix this in the best way possible."
+I misread the code and thought this wasn't needed anymore.
+"I agree, it's a little unusual, but I think context will be sufficient. No one calls these insects, it's always bugs."
+"I'll change it, but 'all ready' is a real thing! 'already' is just a bastardization! haha."
+What is happening here? How can this be done?
+"I forgot to commit those changes, whoops."
+This class has a very long description.
+This is not the best approach.
+Could you please explain what this is?
+This is a bit cumbersome. Could we consider a more automated approach?
+Could you please explain why a campfire checks for cell charge? It seems like a copy-paste error.
+You are right.
+This is a clear and concise name. Are you concerned about potential confusion with the expectation of a sudo command?
+That check on corp cards breaks at least casting calls. Maybe others - hence did not do it. Thanks for the reviews. Damn bracket creep!
+This should be checking the same flag. Mulligan checks for its own specific flag.
+"In GitLab by @jeremyletang on Nov 21, 2019, 14:29, yes, it is nonsense indeed."
+"I find these procs quite challenging, and I'll adjust this accordingly."
+Could you please explain what this is supposed to do?
+"Yeah, that's unfortunate. We'll likely always break it."
+"Not a nit, this is a legitimate issue. I will add team_id as part of the key."
+This block could be improved. Would a for loop be a suitable alternative? Or is variation between each organ necessary?
+I understand this was to guard against broken code. Thanks. It was too late for me.
+Mixed camel case? Could you explain the reasoning behind this?
+This comment is out of date. Updating it.
+Add a cooldown.
+Please add line breaks for better readability.
+"Ah, I missed that one."
+This issue is unrelated to vcpkg. Please close it. You can ask your question on Stack Overflow.
+The 'lol' at the end is a bit unusual.
+"Yes, it should be like this."
+"That way, you can have a big boy beat weapon, but if someone takes it, then you lose your TC."
+What does `.?>` mean?
+Could you please explain how this is supposed to work?
+Sleeping airlocks again? This is quite frustrating.
+"In practice, the wiz often uses Repulse or similar spells to steal their items."
+Just an update - I will be getting around to this in a few days (ETA Wednesday/Thursday). It's been a busy few weeks for me.
+"Since everyone is hesitant to make a decision and wants to re-invent the wheel, I decided to design a fully functional, feature-complete game."
+"I added it to the version with int not enum and it compiles, but it produces a large scale and nonsensical output."
+"You're on the wrong side of the street, Grove."
+"Instead of using a task by name, maybe we should store the task as `self.__task` so that we can remove it using `self.__task.remove()`?"
+I won't commit this until I regain my sanity in the morning and get the heartbeats to send. I hate websockets and everything they exist for.
+"Patching generated files (configure, config.h.in) seems like it could cause issues. This _may_ break on every update."
+Thanks for letting me know. I had to end up checking last due to some other issues in our repo.
+Could you please rename this file?
+"This is not your fault, but I'm noticing that the standard of 100 is not ideal. Why not use a percentage pickweight?"
+Are you sure? Statistics can bring some overhead.
+"This probably takes arguments now, but I don't know what those are because searching for procedures in Git can be challenging."
+I missed that. Could you please explain?
+It seems the colon was the issue.
+Feel free to send a PR if you want to help out those users who are having trouble saving the config after clicking the save button multiple times.
+when the issue is resolved.
+This approach is quite complex.
+"If Minetest already draws everything opaque with alpha test, that could be a significant issue. It might explain the lower frame rates in more crowded areas, like jungles."
+Could you please explain what this is supposed to do?
+"The extra specificity can be inconvenient, as it requires overriding. If this is the reason for the addition, it might be considered somewhat cumbersome and less efficient."
+"I guess item and clothing are already quite complex and coupled, so if it has to be like this, that's okay."
+"This is a significant issue. Any article with the same ID as a category cannot be routed with legacy routing, and this behavior is similar to legacy routing in j3."
+Is pointblank firing handled elsewhere? I'll take a look at that.
+I'm not sure if this will ever work considering it's a new body. I converted everything regardless of how much sense it made to avoid potential issues.
+I need to hook it into for organ rot outside the body. Any suggestions? I'll fix the conflicts later.
+"Thanks for catching that, @freddieRv! I made a mistake."
+Please write HTML as HTML. Helpers of this extent are unnecessary.
+I apologize for the copy/paste issue. It's fixed now.
+"This approach only applies to users. For other items, there are multiple instances of them. This approach could be improved by simplifying the language brackets to maintain consistency."
+"Is that what it actually does? o.0 If so, that's quite unusual."
+Is this the appropriate place for this kind of comment?
+"I'm hesitant to remove `driver` since it might be a useful search term. Drivers often have unusual names, which could help filter what you're looking for from the clutter."
+There might be an issue if your output is #FFFF00.
+"It would be beneficial if extendable weapons were components or something similar, so we don't have to copy-paste that code every time."
+Could you please focus on more important tasks? https://www.odoo.com/survey/start/fiscalyear-or-fiscal-year-157
+"I'll clean up the image code when 509 stops crashing, as I can use its functionality to remove the snowflake for sprite rotation."
+"This approach doesn't seem to make sense, as none of the existing HUDs conflict with it."
+Could you please clarify whether this is related to OpenGL or Vulkan?
+Does this potentially interfere with things like getting set on fire?
+Lines 421 and 422 seem to have some issues.
+I made a mistake and forgot to add a doc comment. I'll add one now.
+"It seems there's a recurring issue with this ticket, as many users are experiencing the same problem. This suggests a broader issue with Prestashop support."
+I made a mistake and checked the wrong branch. I thought this was against master.
+"I didn't, I didn't know Viro had that name. I chose it because, from what I know, plague doctors were not very effective and told you you're done for."
+"So, painkillers, psychoactive drugs, and seemingly healthy substances? Those are quite interesting choices."
+Could you please provide an estimated timeline for the fix for this issue? I haven't been able to use Docker for my projects for over a month now. The workaround to exit Chrome is cumbersome.
+"If it can't find a blobstart, that's a significant map issue. However, this is not the PR to give it its own spawn landmarks."
+The code that looked like complete nonsense was actually correct. It probably needs a comment to save the next person who looks at it from thinking it's crazy. The tests are nice. I sign off.
+Closing this as further consideration suggests that supporting this as a first-class interface is not appropriate.
+This approach is not ideal. I will try to find a better solution.
+"These prefabs, I swear the positioning I didn't touch. At least they look the same in-game. I added a reference to the new script so needed to commit these changes."
+"If you can revert these changes, it would be helpful. It seems like the code was shuffled around for no reason."
+"Ah, good point. Ok."
+It doesn't make sense for a ship graveyard in this remote nullspace to be full of stations.
+This line is causing me some issues. Could you please remove the spaces?
+I wanted to use a pimp hand wizard build (Smite+Curse of the Clown+Flesh to Stone+some other shit). How could you do this to me?
+What are you referring to? The define format or the contents of the define?
+MySQL is a challenging SQL implementation to work with. It has some limitations that need to be addressed.
+Would you mind using kebab-case for this?
+This Prometheus API is quite clean.
+"Please remove this feature, as it is not necessary."
+Why would you use heparin to make them bleed? It seems more efficient to use the bleed proc instead.
+"No, that person was making a joke. They often use different usernames to participate in discussions."
+Could you please explain the reasoning behind this race-specific approach?
+The use of `std::stack` is not ideal.
+Good work!
+"If you choose to use bracketless ifs, you need to be very careful with formatting."
+I used to know this.
+I'm not fond of this naming scheme you've chosen.
+Could you please clarify the sentences? It seems they got merged a bit.
+"Then, please make one."
+"You are not implementing this in this PR, so please leave it in because it will cause issues with other maps."
+Looks like either NExis or Bay made them have toxins access. We're changing a second file.
+This code was correct as it was. I'm cancelling this change.
+I encountered an unused label error.
+"I tried using some dynamic constants, but it didn't work. "
+@RemieRichards I tried making it snpc only but it still showed mobs. I mainly just wanted to get the fix out as fast as possible to prevent exploits. I'll make it less complex later.
+The indentation is incorrect here.
+I don't think anyone cares about this.
+I believe this might be challenging to implement.
+"Travis is experiencing issues with encrypted environment variables, which are now removed. I will investigate this."
+This variable name might be a bit unusual.
+"Hey, we don't care about OP. We care about blocking access to debug and admin-only chems."
+"It works, but it might be a bit awkward."
+I'm having trouble identifying the issue. Could you please provide more details?
+"Yeah, I forgot that I lifted it from spurdo code, which is not very well-written."
+"That is a deployment issue, not enough memory (kind of, the query would be interesting to see)."
+I'm not sure why chemistry code is so difficult to work with. #23403478279834
+It's better to have a dedicated mob level variable than to add a random one for no reason.
+We should definitely have a test for this.
+Please clarify the line break usage. I'm not sure it's appropriate.
+"Dear Kevin, It would be great to avoid the use of the word 'gay' in this future world to ensure the survival of many men."
+"I will also make the help texts always show, as it's not ideal that they only appear on mouse-over."
+"I looked there, but I was tired and thought it was backwards."
+I also corrected that error because it was causing issues.
+"Did you undef this? I'm not sure if GitHub is having issues viewing this file, but I don't see it."
+Using `rustg_file_write()` instead of `fcopy` could help avoid potential conflicts with existing custom config files on the server.
+Seen! This is quite a day.
+I knew when I did this quickly and easily that it might be met with criticism.
+"As a normal person, I don't see the need for hostility. It's not necessary."
+Is that comma at the end of the list going to cause any issues?
+What I expected: To toolbox the clown while calling him a derogatory term. What I got: Having to click on the chat bar to address his actions.
+This will likely cause issues with Lavalamp. You don't need to use src like that. This is a general issue with Snowflake.
+Should I reformat all the formatting or not? I'm having trouble doing so without facing criticism.
+There are many absolute values on the file list. This is a mess! 
+"Thanks. I think the comment was a little bit clumsy, so I rephrased it. I hope you don't mind!"
+"Ah, that makes sense! Again, shadowing is a bit tricky."
+Wouldn't it be beneficial for Windows to default to UTF-8 as well? We should stop this nonsense and focus on moving forward.
+"Alternatively, we can remove RTTI from it, as it only serves to print unreadable debugging information that is no longer relevant."
+"@clusterfack, this approach was not ideal."
+"The runtime doesn't support `.:len`, so we're left with the current check, which doesn't meet our needs. This is a significant issue."
+"No, I'm not sure about that."
+"On a less controversial note, the 'lobby' here looks quite cluttered."
+"I'd change it to `is_disgusting_for`, because the current name suggests that the item itself is disgusted by that filthy hobo picking it up."
+It's been two weeks and nothing has been added after each day has 2T Plot adding. I add 200+ T plots every day.
+"This could be problematic due to the lack of actual integers, for example, 150.5 blood points."
+It's important to work with existing tools and avoid unnecessary debates.
+Could you please provide more information about the size of the tank bomb?
+"For some reason git mangled the contents of this file, but nothing is changed besides me changing MetaDataComponent to var. The relevant bit is SeenAllEnts above."
+This is not ideal.
+The changeling's attack drains all your fluids!
+These are only main jobs that are supposed to sit and work alongside the cloner.
+6 + 20 is 26. This is consistent with the American education system.
+This is the exact output I got with my local clang. Travis now seems to be having issues with it.
+"It's designed to be that way, so self-treatment shouldn't be added in general. The unrealistic things in the realistic mod look ridiculous."
+"I'm curious, does it throw an error if you just tried to read it without checking and skipping the first 8 bytes, if it's not a PNG?"
+"This line seems like old debug output that we don't need, so I removed it."
+This code is not ideal. Please use a normal loop without the goto tag.
+You were faster than me.
+Why would anyone disable the cows? That seems unusual.
+How can this be done incorrectly?
+This lack of understanding about how signals are actually called is at the root of all the issues.
+Could you please explain the reasoning behind changing the entire station to unsimulated turfs?
+The line endings were changed on this file. Which editor are you using?
+"If you are reviewing this, please get all the new information here."
+It might be best to make it the least common thing instead of 85% chance.
+This is quite complex. We should combine the three interfaces into a single interface and reference that one instead. Having six separate copies of `static` is not ideal.
+Fixed. I've addressed the issue.
+"Oh, I made a mistake there."
+I forgot to address this issue and went to bed without taking care of it. I'll get it tonight (16/05/2017).
+That's unfortunate. It makes this more difficult. Perhaps we use this fix for now and spend some time thinking about a good abstraction for this.
+I'm sure that's the issue.
+It seems the auto-removal feature is in place.
+80 columns are a bit much. 
+It's a less-than-ideal default for anyone used to ... pretty much any programming language I can think of.
+"Could you please update Enigmatic Graves yourself and see if that helps? If not, I hope to get an updated version out tomorrow evening (~24 hours from now)."
+"@mlaventure, I pulled out the TODO..."
+I forgot to change this **shipper address**. (I'll share this in case there is ever such a mistake as myself)
+Please add a comment saying that just on the line above.
+It seems these guys no longer supply the source like before. Could we make a version suffix and generalize the source_urls and files[0][0]? Usual formatting comments apply. Thanks!
+This actually works faster? Could you explain how it achieves this improvement?
+"I apologize, I seem to have made a mistake."
+The Gaymers guild appears to have merged with another party.
+"I believe you may have made a mistake with the default theme, as themed imports should be behind the theme class."
+I need to make a big fix PR. This is bad.
+This logic is quite complex.
+It would be helpful to consider whether this could be used as a grenade.
+"Ah, I see how it is. Code like this (the original mouse code) makes me wish there was some way to call the grandparent's `New()`, skipping the parent entirely..."
+Current is the correct value.
+"Duplicate. This is a known issue. TLDR: The file driver is not ideal for production, but is suitable for local testing."
+Could you please explain this?
+This suggests we might need a no-nonsense `checkJs` mode or that we should error on clearly-bad JSDoc like this.
+add dark mode for better user experience.
+This message can be overwhelming when working with emojis. It might be helpful to remove it.
+I'm trying to revert my PR. Could you help me with this?
+Could you please explain what this is?
+"Alright, Fikou confirmed that 1575 works. I guess I made a mistake testing that one."
+"I'm sure it's helpful. However, ten zombies committing ritual suicide on a rosebush is A: unusual and B: not intended behavior."
+"Rider wasn't showing it, which is strange."
+Please report this issue. This user is attempting to steal accounts with a fake account.
+I'm not sure logging is necessary here because the exception will handle most of the error messages.
+Could we remove the block quote? It looks a bit unusual.
+This is a bit of a challenge.
+"This is quite a significant issue, isn't it?"
+These should be called something like `SPELL_SPECIALIZATION_DEFAULT` because macros are global and generic names can be confusing.
+"The example is not ideal, I will try to find a simpler alternative."
+"I have realized that it needs to be nullable or have a random default value. If it doesn't, then tests fail because it causes issues when the component is added to an entity."
+Could we consider a better combat rune? Blood Boil is quite lethal.
+Please close the quotes.
+"Moving the *2 around shouldn't have any impact, though?"
+"The balloon text isn't RuneChat, I just made a mistake with the name."
+I am reminded that this script is quite challenging to work with.
+This is not the best approach.
+"This is significantly worse than it used to be. The weak_mod is applied every tick but only removed once. Also, the division operation is not ideal."
+World time is based on the server start time and doesn't account for actual time of day.
+I searched the json and src folders. It's challenging to properly delete files.
+"This large font file causes significant load times, especially for small icons. The option to use custom icons and disable eicons loading seems like a reasonable improvement."
+You are correct.
+Could you please explain what this line is doing?
+The package management is quite poor. We have the same problem.
+Related issues: #40772 #50155. The custom scanner gates could be improved.
+"TL;DR, race conditions can be challenging. When performing IO, focus on completing the desired action and handle any errors that may occur."
+"I'm concerned about the deletion of soul. It's not ideal, and I'd like to discuss it further."
+I do not care about the original function of the snowflake code. It was not well-designed and needs to be improved.
+"Weak references should end in '_ref', so 'loaded_item_ref' in this case."
+Please disregard gamemode and mind code's formatting. This is not an issue.
+They can actually just move past it because they're ghosts and incorporeal move doesn't give a shit; presumably this is for preventing closets/etc.
+This is very nice and magical.
+There's an issue on one of the Travis builders that I can't fully understand. I restarted that build to make sure it's a real issue.
+"I'm not sure why this throws a failure message, it seems unusual. It also means someone could spam this message with hotkeys. My suggestion would be to remove it."
+"Yes, there is. I just... need to fix this."
+"@canepan, please forgive the bot's clumsiness lately."
+"I thought I removed that already, but it seems I didn't."
+It has definitely improved.
+I've also made some adjustments to the test. Things fail around the midpoint of the resample.
+This feature hasn't been updated for four years.
+It should be changed. It is not ideal anymore.
+"You forgot a return statement, and this message is not ideal."
+"I will do that. It was causing issues with the code before, so I may have made the new lines incorrectly."
+And then issues might occur during species changes.
+"@robinrendle lol, I wish I hadn't merged it yet."
+"There are still a few instances of istype checks that could be improved, but I don't think they are significant enough to warrant a rework."
+"Thanks @jdurgin, I reversed the conflict."
+I'll address the clippy issues.
+Using an `m` prefix was confusing me here as I was expecting it to be a member of this or another class...
+"A spinning 3D cube of eyes? This might have been a mistake, depending on whether I find myself in the right mindset to create such an object."
+"Instead of having a `crappy` flag, why not use a variable to set a multiplier or divisor for removal speed time?"
+I missed that part in the proofreading.
+"I created the Moved() proc to handle this kind of issue. Additionally, it removes the incorrect arg names."
+Could you please clarify the naming convention for this function? It seems unusual to call it a `House`.
+"oh, wait, I see the issue."
+I suspect his sister might be Beelzebub.
+All other rubber rounds deal a small amount of brute force. It feels unusual to make this the exception.
+"Remove the design datum; it's the element that makes it printable, not the item itself."
+My mistake. It is a crappy energy monitor that reports a decimal value using HEX. I don't understand why it uses HEX to report a decimal value.
+I originally wrote 'gotchu bitch'
+"Would it be beneficial to keep NullRelation, but move the `return super unless @none` inside? It's a possibility, but not sure if it improves code readability."
+It keeps happening.
+Thanks for the help.
+"You are correct, singkay. I had to change the DNS name of the virtual machine to something else, and it started working. Hmm, interesting. Thanks everyone!"
+You are right. This is not ideal.
+"It's not possible to customize the type of object spawned. The path name is not customizable, and there's no ability to set probabilities."
+"Oh, I didn't consider this case. It's unfortunate that we need to address this."
+Wacky. Does a reboot of the phone affect the issue?
+Why is lgray not working as expected?
+"It should lead to a compilation error normally, which is unusual."
+It should be.
+Could you please help me understand how this proc is supposed to work?
+I don't have any idea there. You got it. :+1: :+1: :+1:. It's good to justify every single suppress.
+"Indentation can happen, but how and why are braceless ifs discouraged?"
+"It would be better if the error was more explicit, to help identify the issue."
+This was the starting point for adding a tileset.
+"Yes, that code is not very clean."
+"If this exists, it should be a strict downgrade. Fireaxe bones are already challenging enough."
+"Please ignore this, I made a mistake during the merge."
+I am not sure about this.
+Hardcoding a drone check is unusual. It's better to check if they have a mechanism with `BrainComponent` or something similar.
+Please use spaces instead of tabs for better readability.
+"How do you plan to lock the varedits without locking the entire flag entirely? (and don't lock it entirely, please.)"
+"Right, I see the copy-paste issue."
+"Changing charcoal to fix a problem here. Instead of loading the file on amatin, load it directly."
+Uploaded as .txt to defeat github's ridiculous file extension checker.
+"Hellguns are more effective than regular lasers, not because of the burns or increased damage, but because the lasers travel faster and make it easier to hit targets."
+"Having both seems like an abuse of the platform tag, and wheel filenames are getting a bit long. If this was on purpose upstream, it'd be nice to reconsider."
+This change means plasmamen can no longer be healed into defib range using tend wounds. You must use synthflesh or a healing bolt to bring them into defib range.
+Your project pointing your users to your builds based on our nightlife's which we claim unstable alpha and then to blame us for bad quality is simply unreasonable. We should keep alpha stable for your use case.
+This logic is quite unusual. It only uses a forced height if a forced width is also given.
+"This test is quite generic. It might be confusing for someone unfamiliar with it. There are no assertions on events, so it's unclear what it's doing."
+Please don't jam up our issue tracker with such inane nonsense.
+"I forgot to filter out Nones, even though I wrote it."
+"The defused bomb is left in the armoury by shitsec, and the smart syndie rearms it and saves the TC. Rearming should be a thing, even for the nuke."
+"This is quite strange. When I loaded this page for the previous comment, Dave was still assigned (by himself)!!!!!!!!! I restarted my computer this morning, so this is quite unusual."
+Mack is not interested in looting and pillaging.
+"This is quite unatomic, and I'm not sure if it's a parody. Please split this up."
+"You comment is backwards, man. It sucks large items first, then smaller and smaller items until it hits max size and sucks everything."
+"This approach is quite heavy-handed. I wish we didn't have to be so strict, but `ValueFront` has some limitations."
+"Damn3d suggested this image be 'parfait', so unless you have any remarks, I'll go with 'Normal'."
+Of course I do... I made a mistake.
+"Finally, someone closed my request. This has been waiting here for a while."
+This is currently slated for Milestone 3. +1.
+The build errors are likely due to Travis connectivity issues.
+"Oops, I seem to have messed this up while rebasing."
+This was important! (Why are mineral doors such a poor design?)
+omgwtfnooblolgtfo commented out code that was commited!
+Using `<=` feels unusual when the next line assigns a 16-bit value to it.
+That second one is quite unusual.
+This is not the correct approach. We should not use bitfield & flag.
+I apologize. Bug hunts can be quite challenging.
+This is a whitelist. It even uses the : operator.
+This change could make the UI look less appealing if I modify it.
+"The Dutch gang uses katanas to block projectiles. This is incorrect, even in the internal logic."
+"Building from scratch yesterday had no issues on AWS. If this is the plan moving forward, it would be beneficial to ensure that TF can also run on AWS."
+"Hmm, does this vary between compilers?"
+I'm going to help you identify potential issues with this approach.
+"I apologize, I seem to have made a typo. Sorry about that."
+I need to update the whole drop_organs process because it broke everything.
+Could you please explain why aubergines are used in this lasagna recipe?
+Please avoid using unloaded guns in this scenario.
+"You move first, then the chair, so it collides. It seems to be an issue."
+"This will allow you to get certain types of turf past `/turf/unsimulated`, for example. Just check the turf's density, skip the `istype` check."
+Why is this a chemical reaction and not an on_turf_apply?
+This formatting looks a bit messy. Could we improve it?
+"As someone with experience in tracked vehicles, yes, they would damage wooden flooring, carpets, grass, etc. I have no problem with that. Tracks can cause significant damage."
+This indentation seems a bit off.
+"Please avoid adding unnecessary complexity to the default /mob type. It can only work on living entities, so there's no need for additional silliness."
+What are you smoking? Gargleblaster is probably the most common drink and easy to mix. Even the dispensers are easy to reach.
+"Previously, the stone mask did not have any effect. Now, it drains your health upon equipping."
+"It's okay, they can be placed next to `mesege` and various other levels of `shit?` and `ALL IS GOOD` that early contributors will remember fondly into the ages :P"
+"Fixed the typo, and also fixed a typo you made in the original comment."
+"Speaking of is_small, I still don't understand why the proc was renamed to issmall(). It seems to be used for monkeys."
+This doesn't work as intended.
+This code segment seems to be a copy-paste. Could you please review it?
+Why is it using :? It's already typecast.
+This approach seems unusual. Are we sure it's necessary?
+"This approach should not work as you are spawning off the step() function. Therefore, you are setting this to TRUE and then immediately setting it back to FALSE without any delay."
+Let's discuss this further.
+"Now formatted on Linux with clang-format-10, it seems to work."
+The comments look better with C++.
+"I want to make this configurable. However, I would like to see this in the headset."
+"The current value is too low. It was 720 before, and that was slow."
+"Also, `cannot` over `can not`. English can be tricky sometimes."
+I can tell you @ExcessiveUseOfCobblestone why I would not tell someone I watched them. They would likely point me out in appeals.
+What should this be? `access_card.access = get_all_accesses()` You should never directly create a job datum.

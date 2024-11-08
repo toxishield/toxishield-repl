@@ -1,0 +1,1725 @@
+yuck. Also don't need share prefix if it's not being inherited.
+"this change is real expansive, have a hard time trusting it. that and the forced = true smells weird"
+These kinds of casts are pretty ugly. Maybe use a templated args interface?
+"It sucks, but can't do much better for now."
+God this is depressing
+Damn I didn't see these and just submitted the same fix!
+"Sorry to waste your time Rarst, didn't know about that debugger or I would have checked myself. Seems ridiculous to add them separately like that, but it seems that your right!"
+Sure. Damn me and my wrong cut&paste...
+Is this PR supposed to be ready? If yes wtf are 2 print statements doing here?
+"@hramos you closed my issue, and I ask you why, you can't answer me, you are a stupid rubbish, I fuck your mother deeply!You don't understand a little of manners! you are son of a bitch!"
+"You should have used my suggested code, this is fucked up"
+>affectionatly spelling motherfucker
+"yeah, we'll fuckin' do that with the emergency shuttle that you won't give us. pods and lavaland shuttles won't help much, since lavaland is in our sector of space."
+"doesn't matter, this is the github, you need to abide by Github's ToS @Qustinnus or they yeet you to the shadow realm if some jerk who was mad about mood decides to report this"
+damn thought I removed this
+Hmm you are right. Damn.
+The farther down the code I go the more OP it appears to be. Reflecting projectiles? What the fuck?
+Linux could be anal about case here 
+JUST FUCKING KEEP THIS AS IT 
+Messed up your copy pasta
+nonsense. you first have to deploy a frontend that is prepared for it before you can deploy a backend providing it.
+Alright I'll rip it out of gang tomorrow. On hindsight it didn't fit and was probably op as fuck. 
+This is disgusting.
+"Darn, will file a followup fix."
+... the hell. Fixed. 
+That's so fucking hacky man. I'll think about it
+Lets remove this... it is ugly.
+Not only do these look really bad but the shot leading it awful This is some kind of toggle right? 
+"Ugh, this is ugly... "
+"Assuming something doesn't have luminosity is shit code, you shouldn't ever assume that, even if it's just for the adminbus "
+department encryption keys part 2: holy fucking hell byondaloo 
+figured out what I screwed up
+Don't use crappy short names like this for global variables 
+"fuck yeah, we the witchery mod for minecraft now bois"
+"""forceshields"" sounds weird. Is ADS referred to in this way elsewhere?"
+screwed up indentation here
+This pr is no longer relevant due to substantial code changes in the meantime. Apologies for the ridiculous delay in getting to this.
+"Uh, dude, it IS literally read from. Read the fucking code."
+what the fuck does this mean 
+"Damn, sorry for that, it's purely accidental."
+"fuckin' rip, I wanted that talisman to give 5 armor for each region "
+"Yes, I don't understand why the entire language has gone open source, but the spec hasn't been updated. Seems kind of ridiculous."
+"Would be nice if you could refactor this to a string.format call, this looks beyond ugly imho"
+ditto but I don't give much of a shit 
+"damn, what a silly error. Thanks for catching it ! :) "
+"Dammit, theres a copy and paste issue"
+"Holy shit I just noticed that yeah, that should have been `ismob(M)`. I'm not even sure what these lines do."
+Eeeeh surely there's a way to make this read better right? Hell maybe this should even be a constant that does the replace and checks if it should be a question or a mode displaying beforehand too
+"[L] Damn, that's some higher-level magic :D"
+maybe uhh change the toolspeed to something slower like 1.5 because i imagine screwing something with a chisel would be hard
+fuck livers all my homies hate livers
+"Clamp this to prevent negative numbers and zeros, you don't want division to fuck up"
+whitespace here is giga fucked
+This reads awkward as hell; would just using plain text for this one option really be that bad?
+"This is literal copypaste shit from the thing for making a spear from a wired rod, so should probably change that as well. "
+"Screwed up the logic here, will fix tomorrow."
+the roles shitcode continues :despair:
+@thinkyhead i tried the above python code with baud 250000 but i get only rubbish/gibberish values printed in output any suggestion?
+"Yes. It is a bit clumsy to do the two steps (6.0 first, then merge 6.0 into master) and apparently easy to forget..."
+"Because duplicated code is shit code, and you've just duplicated any bugs the original code had. "
+"Hot damn, this entire file may be the worst code I've ever read. "
+"Noone, I'm pointing the finger to vent my frustration from the shit code I have to suffer through. "
+"ishuman isn't a race check, it checks if their path is mob/carbon/human ""Nonhuman"" in this context means shit like borgs or sentient slimes"
+"Just to avoid multiple calls on the same frame, yeah. Can be removed if you think it's ugly."
+"ah hell you're right, I'll update it"
+"`trafo` is a weird abbreviation. If `transform` is too long, `trans` and `xform` are the conventional shortenings."
+"Damn, sorry. I thought you've changed the value."
+`::` is C++. Maybe just `Device.enumerated_found` ?
+@veloraven this is ridiculous
+Here ya go butch
+What the hell was this \U0001f923 insanity...
+"Do not release TS 2.0 without async / await for ES5/3, the main feature. Otherwise it will be ridiculous."
+This would be much better if it was scraped and autogenerated rather than having it hardcoded. Updating it every time a hero change is rolled out or a new hero is added is a pain.
+"rohesie spewing out some weird binary magic and prefixes it with ""just"" kek"
+"Let's get ""spiteful"" as a choice too. Also, can you sort the options by alphabetical order? Would make it easier to read for those of us with shit brains"
+"from mzxs work ``` f32 func_8003CA0C(GlobalContext* globalCtx, CollisionContext* colCtx, CollisionPoly** outPoly, s32* bgId, Actor* actor, Vec3f* pos) ```"
+these vars are awful. they dont describe anything. What the hell is a semi_preserved food?
+"return values, motherfucker."
+"You know what's wrong with this, damn it."
+Fucking christ I removed this out of smartgit at least 5 times 
+"Yo dawg, I heard you like functions, so I put a function in your function... Jokes aside, what's going on here?"
+"Yea, it was pretty ridiculous that Taylor closed this without merging. Probably saw Joseph's entirely unhelpful and irrelevant messages and assumed nothing needed to be done."
+*me's eyeballs FUCKING EXPLODE gets spit out as `Kapu1178 's eyeballs FUCKING EXPLODE` without this.
+_sigh_ this python crap needs a total rewrite. Lines like this make me sad. 
+this is calling sync_color_to_human with the argument of the fucking organ 
+"This is ridiculous, this needs to be fixed. Allowing your website access to a system folder is unacceptable"
+"@PureWeen Are you tired of this PR yet? I am! Hopefully the last set of changes. I force pushed, since the commit list was getting ridiculous."
+"Could probably do it with a precompile step, but that starts getting into ""clusterfuck of a buildsystem"" territory."
+"what the hell is this, why have you put it in brackets??"
+Valk sucks as it is. Don't see why it shouldn't be more on par with the lightfall.
+"Damn, good eyes @BinaryMuse \U0001f440 "
+Creating these outside of the helper is kinda ugly just pass the type in.
+@yvt the build is failing in VS 2015. `#include <sys/wait.h>` is not available for Visual C++. 
+"Man, this is sooo crude :D"
+This is getting a little ridiculous with all the duplication. Please refactor it.
+oh lol shit this convenience thing has started propagating into PRs
+"Crap. Yeah, we probably do. "
+"Ah fuck me thought I fixed that, was tired when I made this pr so its not suprising theres some sloppy mistakes."
+"Because punch code is set up really shittily, this means every single hit from a synth will weaken, even through armor. "
+"gay shit, this is gay"
+the last sentence comes off weird
+"""Finally, some good fucking fish."""
+"""Grandma, what long lines you have?"""
+"Wacky body part is from missing `break`, #13052 fixes it."
+"shouldn't this be `++receive_iterations_locked` ? As now the first iteration always returns 0? (honest question, these constructs confuse the fuck out of me)"
+"`contents` is not a loc, lists are not locs, this just gives me -weird- vibes, swap it for `(src)` "
+I agree that creating buffers on demand sucks. But we can't add a fixed cost to every single project just to benefit users of a particular feature
+I think that either needs to be removed or made more obvious jeeze that is just awful 
+"Or at least only apply this to walls, is_blocked_turf() will fail on dense mobs, tables, random objects, and honestly a disgusting amount of stuff "
+may have to add some message to say that the ghost has to care for its own body and shit
+seriously I can't tell what it's doing at a glance because it's overparenthesized to all hell 
+That's what my momma says
+>See guy sleeping Unbuckle him to be an asshole
+"This is fucked up. It was already here, though, and ToRban doesn't work anymore anyway. Also, no, I don't know why it's capitalized like that."
+"Oh shit, good catch, I'll just snip that out."
+Damn you're right. Out-swung again!
+God you guys will complain about everything
+"My clumsy coding is apparent. Should the commits be squashed, or is it too late? ping @friedmud @permcody"
+"The server has BIG gay, pls fix"
+ur mom is mr brown
+Finallly a theme for ros that isn't an abomination!
+Can you make research machinery not melt in a fire now? Losing research because of fires sucks
+(Not to mention how ridiculous https://hub.docker.com/_/neo4j/ ends up looking.)
+"mocking fucking sucks, and also I have *no clue* why this started failing out of nowhere on this PR..."
+"I just fell into the same trap two years after this problem was first reported. It would be nice if the docs were updated so everybody didn't have to get the error, search for it on google, and read a bunch of threads to find the explanation of this wacky function."
+"> For the love of god, please write HTML as HTML. Helpers to this extent are ridiculous. Agree 100%. This is really really really horrible. Write HTML as HTML, and stop with the PHP -> HTML nonsense."
+yea this carp is gonna beat the shit out of nukies. Someone should probably fix factions so that syndies and nukies have the proper faction tag.
+"It sucks, I implemented the whole thing on Android without any issue and now realize that one of the most crucial feature is not working on iOS... I need to redo all of my work with the unofficial plugin now, which look like a better solution atm.... Such a shame."
+TODO: REMOVE THAT SHIT
+One helluva alarm clock
+This is nonsense
+"flashbangs are actually strong as fuck against blobs, the only downside is the possibility of killing everyone else ;^) "
+"Same problem here, still in 2020. It's kind of a ridiculous because I cannot create any more admin accounts now. :) To point this: **This is due to CORS set on strapi.io domain!**"
+"Yes, which got me looking for weirdness in your coordinates. But fuck me right?"
+fixing others past typos. wtf is a comdom
+"I've never seen any project doing this to obscure characters. I forgot what was the point but it look ridiculous, Can't imagine what a Chinese person think of this. +1 to remove."
+There's wacky failure on one of the Travis builders that I can't really understand...
+And \\<first> \\<last> doesn't take any shit.
+"Seriously, can we just do like a double $$ and be done with it? This is getting ridiculous. I feel so dirty having to use Fn::Join with serverless."
+"@ahv15 Hey Harshit, I still don't see a new line above this."
+"yeah, but code becomes ugly(lambda)"
+sucked by the clown :^)
+"maybe but it only ever results in ""WTF WE DON'T HAVE THE DISK"" in ooc"
+Ah shit did you forget to set it back to its original brightness here 
+leak it or gay
+have you tested the shit out of all this
+"I doubt, that this will ever return. No need to leave this here till hell freezes over. In addition we have VCS aka Git."
+"like we discussed, this is not how probability really works also that comment line is weird and unnecessary"
+"ter/furn ids are weird like that. I think we'll need a header for this crap, it's messy. For now, it's no big deal."
+BZ isn't used because you'll get admins all up in your shit
+"So sad to hear that TypeScript cannot prevent this kind of clumsy errors ... but anyway, I hope one day it will. Thanks for the quick reply !! :+1: :sunglasses:"
+does people really find out this hair swag? Because it's fucking disgusting. 
+Yeah `indexing_expr` is a big goofy. Can you post generated code?
+shit. uhhh hold on i'll see if i can find the other ones. wew.
+"I'm defining it like every single other proc in this file. Also for future reference in case anyone's reading this, that above comment used to say ""fuck off"" "
+i thought we were using some python shitter for this now
+You know I'm a sucker for the consistency argument. Sounds like a plan. 
+wtf dunc how did you know that nevermind @RemieRichards you can thank dunc for taking the work from you 
+0 shits given there's no valid reason to counter those weights. 
+"This appears to only ever be used as a boolean, possibly it was BOOLEAN or the decompiler messed up it's size."
+What the hell @deitylink 
+"in one fell swoop, you fucked up"
+We need to find a subtle way to break it to Akaran that he's a faggot. I'm all out of ideas.
+"Ugh, how painful! (This is not a ""no"", just an ""OMG why do we need to deal with such crap..)"
+"Whoops, my bad; sorry."
+"""Leckbericht"" sounds weird, the first thing I think of when I hear that is licking lmao"
+"oh fuck im not sure how i did that, heck"
+"that's not gramatically correct now dip ass, it should say role, mob or feature"
+"damn, ya that's bad, fixing it now"
+Yuck. Hopefully this all goes away one day.
+how the fuck did i miss these things i minored in english
+make this a clothing flag or something instead. lists like this suck.
+Goofball doesn't want the normies to have his cool tools. 
+I want to take a moment to appreciate how a mere 4 lines makes the CI a fuck ton more useful 
+"Deff does the same thing, though I couldn't help but shitpost in the comment there."
+That thing looks spooky as fuck 
+"Ohh, ... I thot it to be an english vs american thin. Getting comfortable with force push is dangerous. Almost messed up another PR but cathed it in time."
+"Damn I just pushed the change, double revert lol"
+oh f*cking hell this is the old throw code one moment 
+That's because in all my `vector`-related excitement I screwed up the caret function! Fixed.
+Why does this touch gasha descriptions What an awful PR
+this one is weird idk
+"Needs Comdom, clown, and greyshit"
+"oh, i screwed up the review, but i still care about this comment"
+"This got wacky when I changed the base, will just rebase and recreate it tomorrow"
+Review Messing aorund in the library trying to get the bastard to work
+why do you keep putting shitty checks in life
+"@dgageot I hope so, otherwise this thread is a nonsense"
+You'd fuck up a hide pretty bad with a blunt serrated blade
+"Resolving this depends on some changes that won't happen until part 2 or 3, so it just copies the (crap!) implementation from LineRenderer for now. "
+"I know this sounds a trifle ridiculous, but ""noblemen"" is gender-biased :-/"
+@Iamgoofball That was a Good read I'll be sure to never do anything in it because wow that's corrupt as fuck XD 
+"Hey, I nerfed this for being overpowered, revert this shit. "
+this is so ridiculous that the color is still orange??? the workarounds are too complicated for a simple color change.
+That refcount copying bug is ridiculous :D
+lets run this shit into the ground 
+I've gone with @fragglet suggestion. I'm just a sucker for trying to squeeze more utility out of enums...
+"I am thinking of scrapping this part, then in a future pr I might flesh out the heck suit. I am a very inexperienced coder and I'd rather not take on more than I can chew"
+this is based as hell
+"oh, crap. missed this."
+"Wow, that sounds incredibly wrong."
+Haha wtf have I written...
+This is pretty gross and reallyyy snowflakey as far as code goes.
+Actually if I don't give a shit and you don't give a shit that's already 50% of active collabs
+"I wasn't sure about that variable name, this may bite you in the ass. "
+"Oh, shit, that reminds me, gotta add it to the blocked list for laz capsules"
+If you make it possible to dip fries in ketchup dear God make it like 1 unit. 
+ahahahah damn copy/paste. Glad you are reviewing so good! 
+the fuck? why are you reinventing `video::SColor`?
+What?? You're kidding me.
+"+1, its ridiculous that there isn't a more coherent error message for this. So many people have lost so much time from the ominous ""EOF"" error. Fix this in the next release, **PLEASE**."
+"The [task ](https://github.com/aspnet/Docs/issues/7310) to update the documentation has been on just moved to another sprint for the 4th time. How is that even possible, MS just update the damn file already."
+Damn! Apparently I can't read code anymore :(
+@slavvka Fixed. We need to review these tests later on manually to get rid such ridiculous references between modules.
+good lord. just put a telebeacon in space and suck people out of rooms 
+maybe `getPrivates` ... `getPrivateProps` sounds a bit weird
+"...Ah, yes. Messed up there. Fixed now."
+damn you really are a stickler
+wtf? put this shit in a process and use world.time with timer vars 
+It's 50% for consistency and 50% for annoying British players :^)
+Urgh how annoying its not supported by the compiler versions we are using. We will need to revert my commit and stick to the original code.
+"When I made this PR, I didn't expect to get an entire coderbus to be dropped on my ass. Fuck off."
+You eagle eyed bastard 
+"Ah shit, yeah, you're right, I forgot to put H. before the functions!"
+"Actually it's pretty weird, `AudioDriverAndroid` *is* used in `java_glue.cpp`... That's very fishy."
+"Go up or down, try to move left or right while still pressing W or S or the directional key equivalents if you're an unrobust faggot."
+Its the proc that calls all this in set up but enabling it with just one map would be silly 
+I think I need an abstract PDO DSN builder. It's getting a bit ridiculous hard-coding all these various configurations into one class.
+"Damn, I read right over that one, it was the only method that was in paper system before, changing the name."
+"it may be fine, github displays tabs in a weird way"
+It's so anti-oop Make a surgery sound var if you want this (or even just use toolsounds!)
+We decompose this and then it is recomposed inside this method. It's ugly for no real good reason right now 
+"Ugh, will fix unwanted formatting nonsense."
+Fiiine I'll remove that. Damn context-sensitivity...
+goofy goober moment will fix
+"Ow damn, I thought I was using it somewhere apart from the TLD."
+This is a pretty darn leak abstraction.
+yuck cyclic reference :(
+"Awh, so in FF we still have the annoying color flickering like a mofo? :D"
+... should probably add a sanity check to only rip off one limb. Unless the intended purpose is to allow for multiple limb rupture. Which is bloody hilarious. 
+"Then standardize them, modifying a macro for this shit is awful "
+what in the goddamn. what is this semicolom voodoo 
+"This works for me `@import ""../../node_modules/bootstrap/dist/css/bootstrap.css"";`. It appears `v1` is clumsy when importing styles."
+"Ah, indeed, even MBF has such a weird signature in the header."
+"`to_chat(user, ""<span class='notice'>You start to smear [src] on yourself. It feels and smells disgusting, but you feel amazingly refreshed in mere moments.</span>"")` >you feel amazingly refreshed"
+oh fuck i didn't think it would come up as a review woops
+"wtf. Why does gq take so long. Why do some of the tests take such a ridiculous amount of time to run? Like the comment stuff and the reflow stuff. Either way, the tests work locally."
+i don' fuckin know this is what the map-to-tgm thing did also for everything else above this
+>wasting your fucking time wew someone feels strongly about this 
+"Oh damn, when I looked at it I thought the same thing, but then for some reason thought the request was showing in the chat you had selected. I now realize that request was already there. I agree to close this out as this is not a bug."
+"Ah, nice catch, I introduced that when trying to refactor the ass code but the code seemed unique enough that bringing it to the same standard didn't seem like an option"
+WHAT THE FUCK GITHUB 
+"Dual wielding got adjusted so laser weapons don't have such a wide spread. Eat shit if you want to dual wield them, dual delimbing + high DPS on high range is cancer"
+Totally nonsense! Some sort of dictation? 2.2.2 having this client does not like.
+"Actually maybe this can just be fixed by just invoking `ActionsSystem.ActionReplaced()`? Or just leave it as is, cause I'll try clean up some of my shit code separately anyways."
+damn I was always writing `.into()` making the compiler failing... thanks
+"the annoying thing is that it pulls in a big pile of crap, EpochIncompleteSlots, and all the compression stuff"
+Not including the ass icons in the rsc is... pretty odd. 
+if you have suggestions on what to improve that would be hella appreciated
+"I know... this crap is all over these files, and I really didn't want to mess with it. But if you want I can refactor this stuff to not use `:`"
+why should we ignore what the parent does if it does have that flag? seems like it could be fucky
+"""Exactly one"" is weird English."
+You've never heard of statitics? 
+Formatting is a bit weird in the warning macros. Try removing line breaks in the string and then running rustfmt.
+"@JoshFerge Thanks! We all occasionally write rubbish commit messages, as long as we remember to not make that a habit all is good."
+Can you use `OnNotifyBlockingMove` instead? Hardcoding mobile references through unrelated code kind of sucks. 
+it literally has the name of the machine and the id of the machine so you can look at chat log and see what you linked or unlinked to what incase you inevitably fuck up
+oh right..I'm a dick with file names can you rename the file name to something simply like engine.query ?
+won't this break a heck load of shit @Cyberboss @MrStonedOne ? (atmos adjacent turfs as a guess)
+Update to at least one of the helpers coz it do be ugly.
+isn't this a bit overkill? Runtime should be fuck all compared to other systems. Plus throttling this will actually have effects on player experience 
+"My main problem with this is the requirement that we pass the pointer to the game object around to a ridiculous number of places, and most of the time it's not used. Can you stash the martial art item instead of looking it back up like this?"
+"> `order-1` seems like an absurdly small difference, and yet, the code change is a little bit more. Oh my... I totally agree. Yet here we are, as a result of a half ass standardization process. From OID to the private key generation, it's quite a debacle. The fact that I provided a straight up unit test fail suggests unfortunately differentiating is necessary. Hope it helps, BBB"
+"But then you can't have vomit smoke grenades and other memes Also there are plenty of substances that are just mixtures of stuff that we already have, see: doctor's delight and other cocktails "
+"damnit, my speling is usully purfect"
+Umlaute seem to be screwed-up again
+Yeah uhh the main issue with this software is that it was made by a total faggot.I don't think it's fixable.pls remove repoty.
+This may sound bitchy :) but wasting time and energy on reviewing continuous mistakes is not good too.
+Adding an antag specific field to materialprototype is kinda ass.
+in case some fucker wants to readd tails to prefs for whatever reason
+damn - i didn't know this method existed lol - will try!
+Apologies for being anal (hurr) but could you please use full pathnames? Bonus points for doing it to the rest of the file. i.e. /obj/item/trash/can 
+"Damn it I always forget about this, will fix. But God I hope not."
+Are you fucking kidding me right noe Never ever 
+"You must explicitly set myEnv to null inside ctor. You know, shit happens. "
+"Yeah, I don't think giving sec this shit is good, it just brings back stuncombat without the weaknesses a stunbaton had. NSV is a different server with different needs"
+This isn't a verb what the hell are you doingggggggg 
+damn I still can't believe I wrote it
+`var hashits = new HashSet<GameObject>(hits.Select(x => x.transform.gameObject));` isn't it the same?
+"I touched the entire fuckin rest of the proc, if that's not good enough then so help me "
+"The back and forth is a bit ridiculous, but anyway this should be safe."
+wtf is this can you please get rid of it
+Crap. What I get for not running rubocop :-(
+I bet your editor messed with this. :eyes: 
+"Believe it or not, I found something to bitch about"
+Windows 10 + MSYS2 (mingw) triggered this one. I don't think you can get much more fucked up than that ?
+I know Bauds already mentioned it but HOLY FUCK THAT'S TOO MUCH
+"Yea, the issue has always been with player elimination being pointless to depict, not that I want to insist shit doesn't exist."
+"I fucking died reading this part, haha"
+"I spent a hour debugging this shit, and then suddenly understood that someone could forgot ..() in New(), and that's why a machine isn't in machines list. "
+OH MY GOD SOMEONE DISCOVERED HOW TO COMMENT SHIT 
+oh that's neat as fuck
+"turf pathing is fucked, this is nothing new"
+"Damn, I though I fixed this."
+"@gianm if you are ok with this wacky way, will update the corresponding docs and runtime property files."
+A one line PR and I fucked it all up
+this should *probably* eventually be converted over to the new object damage system; this thing is super snowflakey.
+acknowledged. will comply. also still thinking about those darned trenchers and their missing description ...
+"@huachangmiao Interesting. Can you run this in c++ project? I don't use lua binding only c++, and in my case all work fine."
+"~Wacky merge here, I'll fix up.~ And it's fixed. Nothing a force push won't solve \U0001f605"
+Oh shit I'm a fool lmao. Wish I knew how to read. You still should make a default handler here but this is obviously the defmulti. 
+not on all maps you literal furry
+Why the hell are you setting the desc in Initialize()?
+wtf u can thats fucking stupid
+"Fixed the test failures, sorry about pushing rubbish -- ran some tests before pushing but for some reason it didn't occur to me to run prepare*. :-|"
+this is going to start getting ridiculous at some point. 
+"Oh, holy crap! I didn't know it made a copy! Yeah, I definitely see why that's better now. Thanks."
+This is wacky. Can we leave a comment explaining what this is doing? 
+"Ye, this is repeated a bunch of times. Making TEs not crap is another PR's job. I think Itorius was keen on doing something like that."
+ Github fuckup?..
+It would also kinda suck for the AI if they got a nuke objective only to discover a traitor made off with the nuke core 
+"wouldn't this say ""It has the electronic firing pin installed"" , that looks kind of weird why not put \\an and capitalize the firing pin names? "
+because this loop is disgusting.
+Snowflake as fuck. Is there not a NOCLONE flag for species? 
+"How the hell would an `SString` be null? I assume you wanted to check if it's empty. For that, use `.empty()`"
+You don't need to spam crappy anime music to do your job.
+"Oh crap, i remvoed the wrong thing, damn it"
+jokes on you I deleted above like a moron
+Max capped their ass off the codebase
+It like this Executeable (include opengl32.lib) => call the opengl32.dll(which sucks) functions => call the driver functions 
+Thanks for the review @anomiex - you picked up a bunch of clumsy mistakes.
+"Fuck i wanted to post this in general comments, my bad"
+Netta you bastard I didn t give you these sprites for nothing
+The comments in this file are ridiculous. They make it unreadable. Why is their a paragraph on what jQuery is?
+"Just arrive at the airport and order a taxi to Bolshaya Arnautskaya Street, where you will be met by cocksuckers and homosexual boys."
+"ah fuck youre right, im not sure if theres a way to call my grandparents hmmmm"
+"Maybe just comment that this is 0.2 * 100, where 100 is the max per VIP, so the next poor bastard doesn t lose their mind in here"
+This is still a problem; would be great not having to fully restart nomad across a ridiculous number of instances every day just because tls keypairs are only partially reloaded
+"Removed now, on the default ubuntu editor there was no other line, so i deleted it with VSC, it sucks that everywhere is a different format"
+This doesn't belong here. MF was a RA1 track.
+What I'm not a fan of is `expect(result).to.not.be.checked.in.a.ridiculous('manner')` :P:P
+No fucking clue. Neither of them were being used.
+Sorry but this is a ridiculous thing to have output in all TF scripts by default. Most people probably aren't compiling TF from source nor want to.
+damn yeah we'll have to drop them here and store them for this...
+Wait changelings can eat people whole? Why remove that? Horror mode is shit hitting the fan
+haha so merging @Penwin0's suggestion is what fucked it
+What do you mean by `fucky wiring`?
+"yes, let's use M and a colon when this is already typecasted for for human...what in the sam hell. "
+what's the point of making blood a decal when you're going to keep one of the worst examples of old shitcode alive in it
+Same here: an we get rid of this ugly format or is this an autoformat?
+"Guys, you are killing me. This has been in the code base for ages, anything it can do LOG can do as well, it's pure syntactic sugar."
+Fucking thank you I was concerned about this
+That is cheap as fuck for something bluespace
+I was afraid fucking with anything in prefs would break saves so I worked around it. 
+"These are basic troubleshooting steps that are completely irrelevant to the issue, is your name Alfred and are you completely incompetent? There has been no help at all, nobody even tried to follow the ""Steps to Reproduce"". I know this, because I have tested this on multiple machines. So much for support, just post ""basic troubleshooting steps""... do you really think everybody is an idiot? Why would I run Windows updates on a Linux machine, why would I need to change my Discord client. The issue is with a web URL. These are not basic troubleshooting steps, this is complete ignorance. I'm sorry for my rant, I'm a software developer myself and seriously have never been treated this way before. It is ridiculous."
+"god imagine if someone manages to trick an admin into using this specific smite on them while they know sleeping carp, that'd be badass as hell (keep it in)"
+"Ridiculous, 2 branches, 2 releases and 2 submissions just because one number in an xml file has to be changed. I rather release for <=18 only then."
+I wondered where that sucker was...
+Give credits fag
+damn my IDE overdo on this one
+"I think I need to change this actually, and damn this means 1.8 wasnt running south (but it was working on 1.7)"
+"They all are vector images, but Godots importer sucks. I think, I am gonna push the other icons as svg as well. But we do need the PNGs for now."
+ugly. make Hidden a property and actually do this inside the beatmapGroup.
+"damn, another one of these?"
+Having fundamental issues such as text being cutoff in every single `<select>` is worth generating more noise about because its ridiculous that this hasn't been fixed yet.
+what the hell is this comment
+same here! this is ridiculous. none of the aggregations except count and mean work in influx 1.8 on raspbian! please fix this.
+"damn conflicts, and damn prisas, thanks!"
+To the rubbish pile!
+"Attempted to do this, but damn, is it hard to make this concise, but safe."
+Are you positive that putting only the one arg isn't going to make BYOND shit itself? It's done so in the past.
+"no no, just shitty oldcoders "
+Darn camel case strikes again...
+"i fucked up my first attempt, bad replace."
+"lol sure, you lazy basterd :P"
+"OK, I've updated this now so that hopefully it's no longer utter nonsense."
+Wait wtf is this shit?
+hell can't you just use fully_heal(admin_revive)?
+use normal indentation you maniac
+Update chapter1 to be more faggot
+"Any progress? Really, this is a ridiculous bug, and it has already been so well isolated xD"
+Hell yeah! Cheers \U0001f601 
+That sounds awful and instantly round destroying.
+Default value ITS A CONFIG FILE DAMMIT GOOF
+"This just happened to me today, ridiculous. I did nothing to prompt it either. This needs to be fixed"
+(then again the bastards also use MetaCase but extend it with more of the same so that s fun)
+This is very necessary as well for my company's use case. We're doing some wacky things to get this to work.
+I saw that and shook my head as well. Why the fuck 
+Something screwed up here....
+I kind of see tackling making `JsonDict` not suck as a future thing we need to do...
+"@speezepearson this is the joyful PR I wanted to share with you, not the #4026 rubbish :)"
+"Ah damn I thought I changed that one too, thanks."
+Right at the end everyone bailed out and there was no option to invite anyone else. Is this an intentional workaround for everyone at your court being a murderhappy bastard?
+Karen wants this for searching for PR data.
+So I can fix wooden barricades with a welding fuel? wtf 
+WTF?!? Why was this even here in the first place??
+"Wow, trigger warning when you don't align shit properly "
+Wait shit I forgot to remove this 
+"That's Prettier at work again? Damn, I hate that thing."
+damn. how did this ever work? :open_mouth: 
+What's even weirder is how tf is this working since it activates the V4 API???
+"This is kinda gross. `is_hot` is a disgusting proc, and having everything check for this is kinda eh; this should maybe be a component one day?"
+> cannot hit the pAI card (and even if it could it wouldnt do shit) yeah and thats cause the card is indestructible
+Damn. This crash never showed up in debug mode for some reason but only in release build. Fix [1957eba]
+This request is complete nonsense. A description of a pull request is a requirement for consideration.
+hey so fuck off with this
+"firestacks is an awful 'feature', if not bug. It means you're basically fucked if you don't have an extinguisher/non roll method of putting the fire out. "
+`AffectsCombo() && IsHit()`. Or with the latter negated in the converse case.
+@ninjanomnom adding all this brewery shit is gonna make the edible component incompatible. Shouldn't this brew shit be in a component?
+Agreed. I added this line with some VS auto magic - weird that it used the `<>` style.
+"Don't do it, just make it super fucking complex. "
+shit code replaced by a simple get_area() 
+"Hashicorp, fix the bug it's ridiculous."
+"maybe ""stupid woman"" should just be ""you moron!"" and 15862 could be ""dumbass"""
+... will this even work? Is byond/internet explorer really shit enough to not suppress white-spaces? 
+"Uh, this seems like a candidate for the translation team's WTF thread. Might help to have a comment? "
+holy shit the critical issue gets a fix finally
+"what dunc said, ya. your spell basically stops when it reaches the user, rather than just ignoring the user, which is SUPER WEIRD. "
+"reeee, This is on z5 too... and the `path` is `/bin`.... god damn."
+Darned text editor xD I've fixed it.
+"this ""seedss"" is weird. "
+"Basically, ranged_cooldown_time does absolutely nothing. From what i could tell in the hostile mob code, it seems to just be world time being screwy as nothing else seems to be out of place."
+"why are you typecasting this as living, when it's only ever `/mob/living/carbon/human` it leads to stuff like below."
+holy shit that's using viewers(user) who did that how old is this 
+> get rammed by a mecha going fast enough to bust through shit > only 5 damage 
+Yep you're right. I must have fucked up somewhere while implementing it like that. Will change the others now. Thanks for checking
+"Notable stupid shit found in blob_act() Floors shouldn't have a blob act, because it'd only be called when attacking something dense above them. "
+"I cannot, for the life of me, figure out what the hell this is supposed to do."
+"this trash is literally copypasta'd thrice, cringe"
+"@mkschreder It's ridiculous, I agree. I'm also haviing this issue. Downgrading to 0.12.1 does not solve the problem."
+simple shitty little check if they are complete
+"I'm REALLY not a big fan on introducing this dependency :( If I'm playing with treeshacking, I do not want to get all the NME when only shadermaterial is required"
+why do bronze arrows suck so much
+holy crap this scene is short lmao
+"Yeah you're right, this sucks... "
+fucking web edits hold on
+"Uh, okay, that's surprising. I'm gonna try later on the most modern PowerVR device I have, a wacky Spreadtrum x86-64 phone."
+Yeah fuck off with that shit comments are for readability 
+"Dammnit, I totally screwed this up ;-) Updating now."
+"Oh fuck, I added two tabs to this line instead of one."
+"Lol, looks like intellij screwed up."
+Should we issue a Warning() if we reach this line? Doesn't it indicate that the FREDder messed up? Or not necessarily?
+Travis seems to be really wacky today... https://travis-ci.org/druid-io/druid/jobs/103683274
+"Scaling via coverage is an option, but I'd prefer to just ditch the solar panel CBM, it's utter nonsense."
+"good point. And owh boy, this was a total shitshow ... the pip installed in that Docker image is .. ""special"""
+"The idea is that they sound terrible, since you just pitch shifted the thing."
+This price looks wack for a speedloader
+"I believe I fucked up my math, I'll mess with the macrobomb then. "
+"if `generator = locate()` fucks up, won't `!generator.core` generate runtime error becouse of null object ref?"
+It's a missing dep in a shared library. Os/linker nonsense is the reason.
+see this fucker right here? it's the issue
+"Can confirm, it's the coders shitposting paradise for JQuery, SQL, and bits "
+"Nazis/commies gimmicks bring the lowest of the low in any player, encourage uncreative memesters and are generally in awful taste. I don't believe it should be available in a normal round."
+GREAT PR SPEEDMERGE THIS SHIT
+"blatant player panel thievery comment, you're not slick :trollface: "
+Well that code can check the length its self and not slow shit down by making us keep this a proc
+BTW I hate method names that are a single letter + underscore. WTF? Python is not matlab... readability counts. 
+That's only mildly terrifying. Oh well.
+This looks really fucked up
+Weird formatting here. Also tabs 
+"What the fuck. I didn't do this >:( , must've been an accident"
+"oops, should have black screen and shit, lemme look into it oopsies"
+Yeah it sucks a bit that they have such a limited option of linux runners
+"I guess it would remove 2 variable assignments later. As a sidenote, letting carbons be on the suit_sensors_list is what made it shit itself so many times, that's why the human check"
+This might have a decent chance of breaking due to how shit the `in` operator is. 
+"I have a feeling I wrote this code, I wonder why I made it so damn complicated. :sweat_smile: "
+"Document what these mean so when you or someone else come back to fix it ten years from now, you'll know what the fuck these do. **This is the only one you really need to fix.**"
+Damn! stupid me. Fixed.
+"Damn, forgot to save QuickLoad.tscn. Recreating it..."
+"Oops, I did not check damn. You are right. @NilsWild can you please fix it"
+Thanks @nonsense !
+sorry this got lost in the naming nonsense!
+I removed this line since it spammed the hell out of my console when firing guns.
+"Ha, fair point. Spurges are freakin' everywhere anyway."
+wtf we didn't have this before???
+curse you english language!!!
+This PR is not about getting the country iso code 2. I'm very clumsy with github and I won't try to retrieve #772 now that my code is PR'ed.
+golangci-lint is a picky bastard... ;-)
+"It's still cringe as fuck to do nothing, explain nothing, and touch a file to explicitly state that nothing."
+"This should be in line 2501 not here, not sure if you mannully placed it or if DM messed it up"
+What the hell :sweat_smile: 
+Closing because botany needs a rework to both have better gameplay and to not be a code abomination and that is out of scope for this PR
+Damn! Seems like I forgot the binding... I don't know how it could work without it.
+"what the fuck. why are you checking if something you've clicked on is an area. that should never happen. I know this was here before, but what the fuck, why is it still here?"
+fuck i just lost the game
+"Actually I take it back, the list could be owned by other things and `Cut()`ing it could severely fuck them"
+Blast - forgot to take that reminder from half way through out...
+"dude wtf- returning ends the proc, so why did you keep the else case. remove those and unindent every time you remove an else after the return"
+wtf why is everyone flipping around what it says. someone told me the complete opposite before
+@dskvr bullshit (noun) stupid or untrue talk or writing; nonsense. Eg\uff1a ***YOU* are full of bullshit.** by Linus Torvalds on C++ http://harmful.cat-v.org/software/c++/linus
+Gotta find a hunting store Insane :^)
+"Forgot to nuke the comment. Pen might be mightier than the sword, but this comment doesn't prevent the appearance of [EDIT: extras. Damn vocabulary.] "
+"I can't say how many times I've flip-flopped on which approach to take. This isn't *awful*, but it's not great. "
+"Gonna agree with red-kangaroo, Infuscor is the goddess of wrong knowledge and vile magic, and bodysnatching is absolutely all kinds of wrong and very vile."
+Are you turning away from your life of crime?
+"God, just define `ITransformComponent` as a dependency when you make this use resolves and don't do this shit"
+Damn he calculated that fast
+Please close the Government Tranny Backdoors..................forever..........we don't need no trannies here.............
+Hypnotoad: gotta chase other faggots around
+"GitHub diff rendering is being rubbish, will need to review locally."
+You find the comparison between a city in Hawaii and MauiKit ridiculous just like I find your comparison between an the Maui abbreviation and MauiKit ridiculous
+@lbajsarowicz Do we have such rule? It seems to me quite stupid. Don't you thing so?
+Submitter: Big Faggot this fucking retarded extention breaks every fucking time i make a thread
+update your darn branch before making a PR.
+These underscores look weird in this CamelCase dominated project. 
+"remove this thing you added, also we have a fucking config on the server. we don't use this config. "
+"If we hide it, the TextBox on the right will fill that place. (Too ugly!!!)"
+"awful PR, bad, do not merge"
+How the hell did this even parse?
+"i think there's a hidden function that's run called init() that handles vars being set and shit so you could do, i think ``` z_lock = GLOB.z_levels_station ```"
+"I'm not a fan of explicitly logging anything overly verbose where we're clearly redacting data. We're already doing this for card numbers and it feels vaguely ridiculous, as well as being a not-insignificant portion of the message being logged."
+"We just hit this now, this is ridiculous... So glad this issue exists because it's just bitten us big time... \U0001f616"
+"Because why not? And who'se 'we', you don't even fucking play here. "
+what the fuck is all of this about.
+"oh shit i forgot, i made this for debug purposes "
+(however i have been fixated on other shit so i aint coding jack rn)
+"oh sh!t, that's some good stuff"
+I think actually the quotes were fucking everything up somehow 
+"Why are we removing, ""Use the communication equipment to provide support to any field agents""? That's the entire fucking point of a comms agent. You work with the traitors."
+My experience with errorprone from Java repo is very negative. I hope it will not became such an annoying asshole as it is over there.
+"Drop the shitpost comment, please. "
+fuck i forgot the comma
+Whoops thought i fixed that.... This happend when my VM was dying and copy and paste were getting weird 
+fucking shit ass cock piss 
+Ah damnnit you're right. Fuck. Do you think there's any way I can get the effect without just making a typecache?
+God damn it. I *knew* there was something like this but since the Revenant link was hardcoded I just went with that. Changing now.
+ FUCKING SCREAMING LIKE A FUCKING LUNATIC
+And also this one gosh darn it
+"it should break if something happens, cause if merging gases goes wrong we should know (null mixes or other weird stuff)"
+"@gestchild is right, it is weird to be type {Current} and status {Past} the type is Temporary really, but it's a rubbish label to expose to users"
+is it? do I really have to add all the pets manually fucking hell 
+"why in the holy fuck does this and all other computer code use the ckey proc, which is for finding the canonical form of player's keys what the fuck"
+"observe that THE TABLES HAVE TURNED, and now you are in control of a devastating cocksucker artillery machine of your own8. go get like 8 more of them and have fun"
+I salute your sharp eyes! Darn it. 
+looks like some wacky indentation here. 
+I'm clumsy with git and couldn't figure out how to fix this without starting over. Please see #8901 for the cleaned-up version of this change.
+Did you fix the constructor too? Damn copypaste.
+Nonsense. Did a quick hack look at this - it didn't speed things up at all. It's spending more time saving and storing caches than before - actually slower.
+This is the kind of bullshit you expect to see when people share the worst code they've ever seen 
+"/obj/item/weapon/virusdish/attack_self was calling it. i fixed it, but i am scared someone will fuck it up again."
+"Also stylus can be easily swapped for LESS or SASS if you don't like it. Hell, you could swap in CSS4 if you want. "
+That fucking visible message 
+hell/moon nazis are so much cooler than reenactors though 
+"cache ```ability_types[id] = /type/path``` as a static list on ```/datum/umbrage```, this is disgusting."
+note to self to fix my shit
+indentation looks screwed up... 
+"Could have monkeys fling shit at the performer, because they're too uncultured to appreciate good art"
+damnit. :dancing_men: 
+"How this should be done right, it both prev and now formatting is weird?"
+Because action buttons are fucking retarded and if you want to add a new action button to an atom after its New() you also need to call this.
+slowly figuring it all out (damn c++). thanks for your help. 
+"this section is weird, the original lines send overflows errors, but if we split this works fine..."
+I'm going to sound like a little shit here but we could document these since it may be the last time for another thousand years that we look at any of the variable documentation.
+"That would actually end up being MORE laggy. Plus, no matter the size, it doesn't even get halfway done before banging donk"
+"My bad, intent is at a mob level You messed up the define, it's I_HURT not I_HARM"
+"@Jalleo For the sake of not making the Bartender's life hell, yes. "
+That's not how OOP works you absolute dork. 
+a language that does not have audio plugin of its own seems ridiculous. Still waiting for the flutter team to come with a solution.
+Yuck! Maybe make that into a loop?
+"https://github.com/flathub/website/pull/1236 should help, unless somebody with a ridiculous long name appears"
+"Let me tell you I tried my damned hardest to avoid it, but in the end it didn't work out. At least the only lag you'll get if any is just for a moment (when the shot hits). "
+"Shit. It\u2019s supposed to be dna.force_give(new HM.type (HM.class, copymut = HM))"
+"We have several bugs on file for various reasons why setup is ridiculously slow if you don't have a good connection, so I think that's covered."
+also fuck you wrassle ops is the best
+"dirty, disgusting, impressive"
+"Yea that isn't right, this looks fucked. Good catch."
+"Bitching about various things, for the sake of discussion. Please comment things worth commenting, or just say ok or nothing."
+"the entire proc is called `koraintshitwho()`, it's <i>all memes</i> "
+Oh darn I thought I got that already
+it involves using some sort of species flag to tell the icon updating to just fuck off. 
+Why do you keep greyscaling things and making them look awful?
+Have some fucking mercy for people who will spawn these
+"oh, crap, thanks for spotting that."
+I must add I find a 3mbps cap ridiculous...
+"Well you have to punch them with the hand and i don't want to deal with people queue'ing it up and getting slugged into oblivion 10 times in a second, so this will do"
+Holy shit my sides. Why are you making it needlessly complicated?
+"Ugh, just make a function on the plugin to actually get kills remaining instead of throwing this crapton of nesting getters here. What if any of them is null in the future? This is fragile"
+That's ridiculous. Both are entering the array value. Array must be monovalent.
+"this line is fairly ugly, split it up a bit?"
+lmao t ```suggestion \tfor(var/area/shuttle/shuttle_area as anything in shuttle_areas) ``` lmao tg what the fuck
+"Pull to refresh is an abomination and should never exist on Android. It is a copy-paste from the iOS world, and is useless and absolutely not user-friendly. Also two step? That complicates stuff even further..."
+"wtf is this formatting XD. we use spaces for that. Also, I think that spaces after the - would probably look nicer"
+Damn. You're totally right. Good find!
+"This is ridiculous, how has this not been resolved by now"
+"So you write a number to a stream just not to use the variable with weird name? Optimizers are not so smart, it's just extra work for CPU to do."
+"I fucking knew it tg, I knew you were gonna ruin my beautiful code with more #define macros."
+"If you know they should all be mobs, wouldn't this be more efficient, with not having to cast it? Or can it lead to some fucky behavior?"
+"Ah, hm yes you are right. I have heard tales of three dead/mining/borged revs instant ending the round, but fuck it then. Thanks."
+"Didn't work :/ It's ridiculous, in localhost I can see all the icons, but not when it's deployed"
+"Well many things are still crappy insecure placeholders for 0.2.2, if it works it works."
+"Yo mama so fat that.. well, whatever, stop it."
+"Please fix this, it's been reported for close to a year, and it's ridiculous not to have it yet."
+"I have heard from Fedora contributor that he would be interested with packaging OBS for Fedora if it was Bootstrap, because Fedora uses Bootstrap a lot too (they are terrible at it, but they try their best I hope)."
+"Holy blank lines, batman!"
+This change seems a bit ridiculous and counter productive to be quite frank. Rather rollback to an earlier version and let you think this one through.
+are you fokin serious
+":-1: no, proc call overhead is shit and should just be called with is_species "
+"What else do we have for ""FUCK YOU, YOUR INPUTS DO NOT MATTER"", that isn't also available to players somehow?"
+Why is this balloon alert so long WTF
+"Still 10, must have been accidentally reverted in one of your commits or you forgot to commit it. Shit happens. "
+Dear God what is this indentation? 
+"ugh. yeah, that would make sense. :sob: "
+OR... We could leave it uncapped for this weekend for shits and giggles.
+"sometimes i'm just annoyed that there is a fuckton of action buttons, like, the entire line full(especially when you use the cham kit) "
+Spamming the chat is running scripts to ensure the onky thing people see is some stupid bullshit. This would be a good suit for a Disturbing the Peace charge in game. 
+"remove this, shit should not be needed"
+was killing the goddamn CI snake
+"hell, you could even place it at the top of the file, it's easier than having to go into the code though if you ever wanted to modify these values since they can be any value."
+this is ridiculous!!
+"Damn, it seems I can't count to save my life, could've sworn I did 4 spaces lol"
+"ar is a pretty shitty type name, use assault or something. "
+"Hahah, I hate when the poop is repeating! ```suggestion /// If the pool is repeating ```"
+"nah it wouldn't be a method event, but i'm fine with not having it for right now. it would be a lil overkill"
+"literal fucking self inserts, what the fuck :-1: "
+"Dank Matter Rifle. Screw anti-material rifles, the danker the better. I honestly don't know what it means without a Google search"
+Damn. I caught this in the Android backend but forgot to check here. Fixed.
+"it would have to exactly be ""wall"" or other names like that for the code to slap your shit"
+And on 64-bit this seems totally ridiculous too.
+"You should revert this bit because it's vendored code, even if it may look like an oversight, we don't want to fuck with it in any way."
+ur a faggot XD
+You cant code around that? I managed to do it just fine for tricky variables. Better than adding snowflake shit like this 
+Joe continues to be a faggot
+" ```suggestion /obj/structure/closet/secure_closet/freezer/meat/unlocked, ``` what the actual fuck bro i'm going to eat a verified label for this but"
+Fucking annihalated. 
+I don't agree. New developers are more familiar with c++ than with homegrown spooky kodi functions. This outdated assembler hack in MathUtils is long history. compilers do much better than this old crap. 
+[Performance Issue] Gusted is a faggot
+> ridiculous > cute little side project > nobody cares > anybody heard of I hope this is not Microsoft's general attitude towards open source projects these days...
+"@just-the-benno FYI, Clumsy is working on stacked bar chart in #1524. You can check it out."
+"Don't feel like you need to justify long comments, especially for obscure stuff like this :P I almost always prefer more verbosity, since it usually reduces [WTFs/min](http://www.osnews.com/story/19266/WTFs_m)"
+Damn it you are right! 
+"Im happy enough with these current settings. The explosions of secubots tankbots and modded creatures were all equally ridiculous, and we could even add in an explosive death for hacks now"
+"Tho uh, maybe my naming scheme sucks ass idk"
+uh no they don't they override a bunch of shit and only call crossed on step triggers
+"God damnit, why are there two, I keep messing this up."
+Shit thought i was clever with that early continue.
+"What do you think of ""This is the adorable by-product of multiple attempts at genetically mixing mothpeople with cockroaches.""?"
+...Where the hell did that come from?
+whats the nerf here goofball
+Indenting is screwy here. That last machine_profiling line should be back one tab. 
+And what if I'm Johnny Shitcode and I leave it out? 
+Damn it I knew that was there for a reason
+I had that recommended to me and I couldn't for the life of me get that working without fucking the roburger up. 
+Shut the fuck up seriously
+Nonsense. Closed.
+"1.0.2 is so damn old, given your Ubuntu version I guess that your tablet appears as some kind of mouse. Would you mind giving a try with our nightly builds ? (https://github.com/FreeRDP/FreeRDP/wiki/Prebuilds)"
+take it to coding feedback holy shit
+Replace fucking/shitty/etc with `<swear>` for more variety.
+also I know some of the names are goofy
+`glasses` again. Change `sucking`. Remove the extra space at the end of the string.
+"Either way, he got deleted, was obviously a douche :P "
+"not my code, and was too busy to handle this shit, given the size of the PR. "
+"This syntax is ugly. Don't return and assign something at the same time. Also, why are you changing the return value here?"
+LGTM -- nice that you found this so quickly! Can we also write a test that tries to create and use an archive with some ridiculous number of files in it?
+"I haven't had time to fix this KG, I knew it broke the shit. It was just a matter of I didn't have time to fix it."
+Yep. Intentional. These fins discard and litter the area. Edit - oh shit you're right. I'll fix this when I wake up 
+"Oh crap, I committed the suggestion from github, then overwrote with my local copy I think, sorry about that"
+its a niche item making it overly shit will mean its never used
+bullshit whitelist no longer needed by making attackbys return 1 on the right places. 
+> putting not yet coded shit in the compile options who the fuck 
+If it comes back to bite us in the arse I'll blame you \\:P
+This is really getting ridiculous! I created this PR in JULY and now is OCTOBER! How can it be that this small but very very important fix has not been merged within THREE Months?!
+"Oh fuck, that's actually a typo/left-over `.` from .Insert/.Add tests. I have no idea why it compiles or works either. I'll remove it when i get home."
+"damn, you are right, 4.2 is the xmas gift \U0001f381 "
+"yeah. even if your in it for like 1 tick, you get confused, so its harder too get away. this is some sarin-level shit. "
+"I just fucked with flags until I found d something somewhere else in the code that worked, I'll change it."
+@duncathan @monster860 is talking shit about your defines.
+"Seems like this is 4xx: you screwed up, you haven't confgured things yet?"
+"oh fuck, you are right. BTW, now you can't even stick grabber into small circuit assembly. Which is fully logical."
+"I agree as well, we should wait until the API is stable. Having a new major version released every couple weeks is ridiculous."
+Kudzu does this but it's horrible. Still might wanna look at it.
+"God damn it, GitHub Oh well, guess emphasis can't hurt "
+"This is a general thing, but I'd prefer spaces around the =, since I don't think? the line count is going to hell, and it makes things a bit easier to read"
+"The vehicle code should have charges too (now it soaks unlimited amount of shit for free), but i left it to be implemented someday\u2122."
+Yikes. That could definitely be a problem.
+wtf the name says he's nude why does he have clothes im getting a refund
+"Yeah, usually xenobio antags go on phazon rampages or release slimes. It's usually a traitor miner that releases a shit load of monsters."
+"I'm not willing to put in a ridiculous amount of effort for a JavaScript-centered scripting system just because `Java require compilation`, especially when Groovy exists."
+"Crappy hack, I don't see why you need this if you use the callback. "
+Oh lord I moved that guy around so many times deciding where to put him I guess I lost a chunk along the way.
+"speed or stamina damage boost, choose one. Otherwise, this is just ""middle click 2 do more damage lol"". Hell, even with that it is"
+"I don't mind all that much, so long as it doesn't hinder setup time to a hellish degree. We want people using this thing after all"
+oh god I am a faggot please rape my face 
+if 512 ever gets not-fucky you can use the ```drop_shadow``` filter instead maybe.
+Ah fuck copypaste spotter
+lol what the fuck happened here (seems alright to me now though)
+too late now sucker hehe >:)
+"Yuck, I wasn't aware of this. This makes https://github.com/WICG/window-controls-overlay/issues/14 even more desirable. "
+"... crap, fair questions, this inheritance thing never works out nicely, what's even more upsetting is that `this` ""polimorfic"" type is here but due to that inheritance nonsense you can only use it for 23% of what you wish you could, nevermind"
+"That's weird, how does checking this fix the parsing of `#elif defined()`?"
+Spawns in `New` are disgusting. Don't ever do this.
+"weird, it indented this one but not the closing comment tag"
+"I have never seen this before, what does the asterisk do here?"
+"They are not even aligning it, it makes the code look ugly as hell xD "
+"Also, side note: that comments broke things is ... ridiculous and amusing"
+Because we can't have nice things and I'm shite at this whole well designed system thing. Feel free to replace it.
+damn here I was trying to avoid gotcha since I forgot the exact time (well lack there of) and someone still gets me!
+react-native-sentry is rubbish\uff01\uff01\uff01
+"Uh, no, bruise packs are something doctors rely on, fuck your goonchem being shoved into everything. "
+"damn, you are right \U0001f44d "
+"I like that half the time you learn something new about Byond, it's insane shit like this. "
+it seems insane to create hell every shift when we rarely even use centcomm jail just make this a fun verb of its own
+Didn't your mommy tell you never to log sensitive information?!
+how does this shit slip under the radar
+fuck webeditor has me slippin
+"I hope movement, and people not standing still when they see that large animated chain in some miners hand is taken into account during these nerfs. its long cooldown also sucks."
+@fredcw thanks! glad someone who knows what they're doing can save the day rather than my own nonsense :)
+"Jeez, forget I said anything. I'm a moron. You are right, of course."
+this fucking retarded extention breaks every fucking time i make a thread
+The problem isn't the component but the ridiculous amount of calls to it. Likely unwanted recursion. Can you maybe debug what is causing it?
+"should be at least 10%. this is a shitpost, but a good one"
+This name and the description are not clear. The description is grammatically weird.
+"holy shit what, you can do that?"
+"- We had some wacky conflicts with master. Rebased and resolved conflicts, let's see if CI pass. - Remaining work is to update buckets based on feedback \u2013 will do this next week."
+Yeah maybe. But The game still seems better to me in its native resolution. And that huge bar Really does consume a ridiculous amount of space on the screen.
+This is also default item throwforce also it's a damn cheese wheel give it some HEFT
+"Ah shit, I read the wrong thing"
+"wait C.stat is unconscious for lings if they are in ""fake death"" arent they? fuck thats an oversight"
+Huh? You intentionally made it sucky? Really?
+"I know it sounds ridiculous, but using the ping endpoint causes a performance regression that has not been explained yet."
+"No more ""gib account numbah or we execute u"" crap."
+"Ugh, just noticed the 'wills' as well."
+"Hmm, weird. I swear I have the worse problems with git. > $ git rebase -i HEAD~2 > Cannot rebase: Your index contains uncommitted changes. > Please commit or stash them. "
+It looks like Visual Studio auto styled this for me. I have no idea how it came up with this crap nor do I remember adding it to the commit. Will fix
+There's some shit like this in the Teleport rune as well. I guess Deity never could come up with the appropriate feeling for it.
+"God damn, you're right. I was so sure."
+MAPMERGE THAT FUCKING MAP
+I'm 90% sure this shouldn't spawn(). Also there's no check to make sure you're not already brainjacking so you can just spam the shit out of this. 
+"please be slow I have problems. Thanks for explaining, sucks tho."
+"prettier screwed up the diff, this is the only change"
+Outdated issue and resolved. Git is being shit.
+Damn. I just realized this is wrong.
+"Too gay, This shit is way too gay. Plz hetero-ize it"
+This is the same issue I have with the Customizer. The amount of code required to do the bare minimum is ridiculous.
+Thinking about our future selves and trying to avoid wtf moments where this function would be called with an event
+"It used to, something must have fucked it up at some point --- You can still modify it if you have DEBUG "
+But now it will fuck up away missions/planetstation (haha)/ etc
+why the fuck is it like that
+Bah the ternary operator is crap. 
+> fucks with SpacemanDMM how
+"add a fucking pry proc to doors and call it from armblade and here, come on"
+"Damn good catch, the argument order of memset irritated me here."
+Just a heads up that the coverage report is a bit rubbish as this changes a lot of code w/o changing downstream tests. I have pushed coverage up on #95 to compensate
+"""ha, you died"", ""welcome X"", ""I see the toxin got you too"", ""is the AI malf"", ""I fucking hate double agents"""
+"Oh, I'm a doofus I figured it would just delete, let me fix that and turn it into an ice floor"
+join the 40% spraved stupid tranny
+Actually fuck it I'll just update the maps properly in like 2 days 
+What the fuck is this a *& for? ... 
+"damn git not refreshing, pardon the duplicate"
+"This name sucks, as it is usually an integer."
+"Maybe this could be a mainlined mod like Filthy Clothing?So whoever wants to deal with this will do so, if you don't want to - just deactivate it"
+double evaluation sucks...
+"`as mob` My fucking God, I really committed that Aaaaaah"
+"Wait a minute, why the fuck is this overriding the normal soundsynth.... in factory code"
+I'd put it a bit higher up because it's really fucking annoying. 
+sure but the way you've phrased it sounds like shit when read is english your first language because if not i dont blame you 
+Same shit. Have you ever tested these vgui with your changes? This will break everything.
+Damn Zuckerberg!! :angry: 
+"Actually nevermind, that's a different thing. Our code for radio stuff sucks."
+Honestly it is ridiculous to me that this is even a problem. But then again that is why I switched to Vue.
+"Oups. Sure. Damn it, I should have found a name starting with an `A`"
+"I feel that ""Son of a"" doesn't work for some the shakespearean insults, for example ""Son of a bagage"" or ""Son of a wagtail"" sounds a bit weird."
+"make this a proc on the griddle you vile animal, make it the same one a normal human uses."
+@bvaughn Ask Mark to give you more people! It's ridiculous that a library this popular globally is getting so few resources :)
+"Damn, I'll add an exception for this."
+this is nonsense as @DevRival said...
+"Ugh, to all of this udp-specific nonsense but also good that we fixed it..."
+"Oh wait, indent style... so shitty"
+this is ridiculous $$merge$$
+"Seriously, why doesn't Microsoft support its own versioning control, this is ridiculous"
+~~remove the item_slot_belt flag from the unreal sord to make it even shittier~~
+"""Sets the version strings for the default mods to the latest"" reads weirdly anyway, IMO, so how about shortening it to ""Sets the version strings for the default mods""?"
+It's git drunk again.
+needs assistant and anyone with maint due to the incinerator(fuckwhy) technically okay cheridan says so 
+The fuck is this actually doing 
+"Cyborgs: not my problem AI code is fuck, this is a port, still an improvement (as soon as I push this commit)"
+"Damn, IDE is converted them to wildcard during imports optimization."
+"I hate typos. It's ""it's"" instead of ""its""."
+What the fuck is this? Make an actual subsystem
+:eyes::eyes::eyes::eyes: what the fuck is this 
+"Oh darn, I thought I had the right one, I can never remember which it is!"
+"i was actually removing that while you wrote this, ain't that some shit"
+"This line is disgusting, choose a better name"
+Damn that's much better!
+"HAHA, No. Go fuck yourself. "
+Ridiculous that this doesn't work.
+use a `COMSIG_PARENT_QDELETING` here rather then searching the list. hell what happens if there's more then one tram per station?
+"Dang it, those darn herobrines."
+"Damn it... clumsy fingers on a touch screen, didn't mean to close, meant to say... Perhaps we can provide guidance in the best practice doc and also encourage template authors to include the guidance in their parameter descriptions."
+ugly formatting in these lines
+this whole method is really ugly
+And these lines are bullshit too :)
+fuck those two vars in particular. 
+Crap I forgot to change this...
+"That kind of sucks, but should be fine since this is a code generator for the GDJS platform exclusively."
+Here's these ugly ass `?.`s again.
+"> Consistency. Ash storms, snow storms, and void storms do not use defines. You should be adding consistency by making code better with defines, not more shit with strings"
+"Damn, I thought g.Value already took care about it. "
+"Hell yeah, no more commented code \U0001f60d "
+the fuck was this accomplishing
+"I'm a moron, nvm"
+"https://www.youtube.com/watch?v=x6P801lzTOk Video example, this kobold keeps chasing for 50 seconds without hitting him in a huge circle. This should never happen, it's ridiculous how much harder it makes caves, it's impossible to reset mobs"
+damn! stimmt. Habs hinzugef\xfcgt.
+"Damn, I didn't notice. Thanks for the catch."
+"GpsDot is a bit of a weird case, since it needs to render when the actor is hidden. "
+Trait locking seems like the only good way of doing this without making it utterly ridiculous. Good idea.
+What the fuck. That's horrible code. @Intigracy I'm putting you responsive for merging that shitcode.
+"For desktop platforms, it makes creating things like icons on the navbar ridiculously large."
+I like how this completely shits all over the definition for `InheritComponent`. The third argument is mentioned nowhere.
+Yuck. :+1: on this one
+I'm gonna let @slimbuck approve this one - my maths sucks.
+this is fucking awful but I'm not at an IDE computer right now ps fuck vending machines
+there's no wrapper for all this shit? @Superlagg?
+"wait no , fuck there should be ! in there. my bad "
+These 2 are a bit cheap IMO. I'd bump both of them up to 50. 
+Oh fuck it does 200 stamina damage if the drain is interrupted. Doesn't that just crush all your limbs?
+Currently they are both spammy as hell. So until they both fixed I personally prefer guard them behind some flag. But I can revert this one or both if you wish.
+"It should use the organ system. More special vars on humans is, to put it mildly, kind of shitty. "
+Don't do this shit ffs. 
+"This fixes both upper and lower limit issues, the lower limit still has quite a fast animation speed but it's not as ridiculous as it was."
+oh crap - was this a bug I introduced during the refactor?
+"It is subjective, but this is making me sick."
+hmmmmmmmmmmmmmm. wtf byond
+"Damn, you are right. Does not compile on Android."
+"oof that sucks, aight no worries"
+Absolutely not. Put the column for this at the end of the select statement to avoid creating conflict and problem hell here
+"The absolute worst part .. I intended to do what @LordAro mentions .. but somewhere my brain said: fuck this, and went his own way ;)"
+It is a reasonable belt-and-suspenders sanity check; we don't want to call ::GetSerializeSize if vtx.size() is something ridiculous. So NACK from me.
+"Yuck, that's annoying"
+That's rather ridiculous that Microsoft is keeping it closed. Thank you for the link.
+Something tells me operator presedence on the in statement will fuck up here. 
+Oh wait I forgot attack code sucks and half of it does not use the attacker as source but the defender lmao
+"Add a joke mod that turns everyone's skin into a random """"femboy"""" skin"""
+valentine shit? and what does the hand path do? 
+Looks like indentation got screwed up here.
+"this sucks, add it as a notice message given to you if you are a heretic on examine"
+"half the newgens here don't understand what this repo is, they should be thanking you because they don't understand that any little faggot from uzbekistan can come and take their bot token from whatever public shit they put it on and nuke all the servers that it's in. :)"
+"Oh crap i forgot, thanks."
+"""Boss makes a dollar, you make a dime, so don't fucking ghost on company time."""
+"Agree. I am just hitting the 'run' button in the IDE. It works quite well, despite the fact that the editor creates these nasty files. This is just a safety so we do not add them to version control."
+If you specified the list of mutations new one needs to recieve you sure as hell dont want any random mutation to pop up 
+@gestchild sorry - wait. My last comment was rubbish.
+"Actually,lets keep it. It does look a bit ugly sometimes it draws it"
+God damn Americans... :gb: 
+"@magento run Functional Tests B2B This is ridiculous. December, January, February..."
+Assignments to the faggots of Norway:
+man what the HELLLLLLLLLLLLLLLLL
+Whoops. My bad. Removed.
+This change fixes the screwed character positions.
+"> I love the overall simplicity of this change, but it is a reminder that the way the navigation works in the site template is RIDICULOUS and complex. I'm getting familiar with templating here but generally agree - not too much flexibility there as well."
+Cleanup Bulge in mu tranny brace
+no no no NO. no 3rdparty patches please damnit
+holy shit this is the laziest fix ever you just effectively cut the amount of chems made by each plant chem trait in half and called it a day lmao
+new ones are disgusting old ones were confusing we need even newer ones 
+"Suckers are easy to miss, aren't they? :)"
+why are you overriding even any of these they are inherited from parent and youre fuckin em up
+"Agree with @pkozlowski-opensource here. Where possible, use the [style.whatever] or ngClass syntax. Doing so escapes the actual property and prevents weird and wacky behavior."
+It totally doesn't matter but I'm still annoyed that you made Sniper capitalized when everything else is lowercase ahhh 
+"Damn, beautiful code. Only a genius could write something as beautiful as this ;)"
+"Yup you are right, but I think it should be edited on something... have you tried different Wacky Worlds rides?"
+Take any cardboard that can't be made into faggots to dump
+i dont know what kind of crappy ornamental lemons your geting but the skin is about 1 cm thick 
+The occasional ToArray or ToList is okay (same with AsParallel()) but chaining a bunch allocates out the ass and often shows up on a profiler.
+this isn't the candy itself you nerdfuck 
+This is such a ridiculous PR that I think I'll let jenkins test it for us.
+"That's true, it was probably not the best fix, but we were getting weird screwtoggle interactions as a result of it. What side-effects have you noticed? "
+all of these kinda suck they are either strong items or minerals that cargo techs dont need
+`map_or_else` is so ugly with the else first...
+Technically you could set initialData to your data and then set the staleTime to something ridiculous. Then your data will never refresh and always pull from the cache.
+"Sure, another shitstorm coming to Jenkins in 3,2,1... :)"
+oh damn. my bad. :disappointed: 
+"6 speedloaders, plus the rounds in the mateba, makes 42 rounds of ammunition for a gun that can 2-tap a guy Holy crap "
+indentation seems to go bonkers in this function 
+too bad it's the only way to do it without readding holding shit while resting 
+Cool can\u2019t wait to use this to my advantage. Thanks for ignoring the fact that you\u2019re releasing information into the wild that could potentially compromise a computer. That\u2019s a ridiculous amount of information to put into a UA.
+ooh ya I remember thinking about this and forgetting that jest makes things sync. damn
+No. This is awful. No.....no no no no no. 0/10 don't meme again. 
+yeah jesus fuck 1 and 2 sound DISGUSTING. 
+the package management so rubbish.!
+"Would love to see this as a feature, it's difficult to have so many different stacks in a single editor. The intellisense starts playing goofy if I can't sandbox it down."
+Oh daaaaamn That's from a change in the recent version I need to add a merge and roll out a patch 0_0
+Jesus christ we need a better way to poll people about things than this sleep shit 
+I didn't make this and would rather not fuck it up.
+Damn you `on`Links!!!
+Yuck indeed. But i can't think of another way to do it. 
+Is this different than the shapeshit image we have for the fox token?
+"You didn't. I'm just inflicting some noise. Again. Will shut up for now, until I wake up "
+Damn this kinda sucks. Maybe another reason to have an express package?
+"Shit, here we go again :D "
+Is this going to screw over people watching replays? 
+this has been pissing me off tbh lol
+"Please provide complete minimal reproducer including input data. BTW, Avoid posting text information through screenshots - it is ridiculous."
+Remaking this abomination; a lot of the work is no longer relevant (hdf5 merged in a while ago and openblas has a new buildsystem). Will open a new PR with a fresh branch momentarily
+Indentation is screwed up.
+"All these lists are quite awful, not worth having 5 typechaches for your snowflake ""fancy""(what the fuck is even this or why does it exist) thing"
+"@efiop some ridiculous things a happening there. BTW, why we have this: https://github.com/iterative/dvc/blob/432373fb42c7b2430cc2fc20b70d3dee67a4aaa7/dvc/repo/push.py#L7 Looks like a bug."
+"I'm probably not even the one who fucked that one up, but yeah."
+"What the _fuck_. I fixed that at least three times. Thanks for the heads-up, I'll fix it. "
+OH GOD WHY fucking hell magic math make it a blood catalyzed reaction or something jesus 
+Just for `P.loc = location` right? Github is weird and highlights 3 lines
+Copilot has fucked me.
+1. It claims to do something stupid 2. It doesn't actually do it 3. There's a fucking typo in the name
+"gosh damn it, Bay. `loc.loc`"
+What compiler is that? Can't reproduce that either. That warning is bullshit.
+"""Stop being a little shit, you scumbag, and appeal your job-ban, if you want to avoid this in the future"" Totally should be what it says =p "
+i'm not sure this matters much as a cyborg that is EMP'ed is probably also fucked 
+"Ugh, this is ugly. Can we just cleanly remove instead of killing the actor to avoid triggering this in the first place? "
+this seems like a lot for what is effectively a shitty explosive
+"Yes, it now occurs to me that using `select_for_update()` for `SHARE` would be a bit ridiculous :)"
+"Awww... you didn't add my ""yeet the person backwards for being stupid"" :( bring back `fuck_you_dir` ;_____;"
+"Any serious case of ++var should just be var += 1, for readability. fuck ++var"
+Damn...maybe that got lost. I'll re-check
+I didn't address this in this PR because it wasn't relevant to anything else but this typepath is fucked up
+"Damn the torpedoes, set it to true"
+"well this sucks, means it can't be used by the mobile clients :crying_cat_face: "
+10?! Rubbish. :+1:
+"Your indention is pretty wacky, I suspect your editor is inserting tabs or something. "
+some googling revealed you are apparently right. Crazy shit.
+"official stuff often is labeled as coming from ""The Office Of Donklord Memefuck"" or something"
+damn i rly gotta make a comment on a piece of code to stop it from auto merging...
+"You could make this a static variable on `/obj/machinery/power/supermatter`, functionally the same but it's faster and you don't have to fuck with the global helper (!)"
+@PKPenguin321 Ok i guess this could be a very small buff to RCD (easier to keep people from bumping into you when you're building shit)
+This is such a ridiculous and egregious violation of OOP. this needs to be addressed in a more fundamental way. This is absolutely not the way to do it.
+I'm used to counting from zero damnit
+Indentation here is pretty messed up.
+You didn't even bother to complete the comment
+Fuck no it wasn't. Stop seeing everything with the same rose tinted glasses bullshit that brought us the god awful gang cycle.
+"If it's that awful there's no need, was simply an idea."
+"@RemieRichards has told me different, that apparently the `return` keyword is somehow shitter than just the functioning ending."
+I will also say nanites do the exact same thing so that's two things that are shitty
+"this is a bit, uh, harsh, no? this is basically gonna tank your mood (and thus your sanity) into the gutter unless you immediately drop everything to pursue as many positive moodlets as possible."
+"ok I'm a moron, can't make a proper search"
+@myabc bollox as in 'shit!' or as in 'bullshit!'? Pardon my lack of briton swearing knowledge 
+It's true that it's only a warning but my npm install is taking a ridiculous amount of time to complete.
+Goddammit What did I fuck up this time 
+"Well, this is a ridiculous request. Follow naming conventions instead. Do this yourself with a pattern test."
+"Lol, holy shit. Gotta go deep for that scroll Great stuff! Scrolling on"
+The fuck happened here? 
+Also a bunch of other weird behaviors like being able to use shark teeth in ghetto weapons and spears because child of shard
+"what kind of shittery is this proc, just replace any uses of this with `if(ishuman(occupant) || ismonkey(occupant))`"
+your god damn right !
+hey cocksucker. When I change the avatar image I need to refresh the page to appear.
+"Hmm, weird. I changed my IDE so it uses tabs instead of spaces because Travis failed, and now the indentation is messed up in Github. I'll look into it."
+"debug shit, will remove "
+wacky ass shit (your current implementation is preferred)
+"No, that fucks over the balance of blob. It isn't happening. "
+WELL WHY THE HELL NOT?! THIS IS BS SHITAINER REEEEEEEEEEEEEEEE
+"Honestly just make RCDs check and break themselves instead, the way it is done currently is pretty much just shitcode(not your fault)."
+Dear before Aunt!
+"It's kinda ridiculous that this compiles. (I mean, I know why, but ... )"
+"No, MAVLink is definitely not the best protocol. Very clumsy."
+"The null checks are necessary because 0 is a possible non-null value for getValue(""Bladder""), for when you *really* need to go and are seconds away from pissing yourself."
+tell jhole he's a faggot
+"Oh damn, thanks, will fix"
+@uraniummeltdown you grammar nazi
+Just saying but copy pasting shitcode isn't an excuse for shitcode. 
+I don't think this should be increased to 10. Keep it at 5. You didn't justify it in your PR text either. Damn viro main
+I guess I copy pasted in some darned fancy dash or something. Amended. 
+For some reason it didn't push my latist shit. Pushed again. fixed.
+"Wow, i'd totally forgotten that! Need to brush up on my lore, clearly :)"
+YOU ARE TRYING TO HATE ME BUT I CAN'T TAKE IT ANYMORE WITH YOU AND IF YOU EDIT THIS COMMENT IT MEANS YOU ARE SO GAY AND A NO SKIDDER.
+@scottaddie We're removing almost all boxes - they are too obnoxious. We're going to simple text.
+Yyyup. That goes on the monster spawning weirdness list.
+Formatting looks weird here. Please fix.
+colons are bad typecast that shit var names again 
+Prefer `. = ..()` as it is slightly less likely to fuck up in the future but not strictly needed.
+"Dang it, read the code wrong! I'll revert this line "
+"ooooh, darn -- is there a way to do so?"
+"@ShizCalev Go back to grammar school. It looks like they're (they are) trying to commit suicide, not their trying, wtf lol."
+Dammit! We really need to make gx less painful.
+Doing benchmarks and then analyzing the IL to draw conclusions is complete nonsense.
+"Hm, this sucks. We need to find out what this define is used for."
+I preferred being descriptive rather than just shitposting.
+I hope you plan for these to be constructable in some way because in case of destruction or it being stolen the player is left screwed over.
+holy shit these specs are incredible. 100 points A+++ 
+"the `as obj` parts don't actually do anything, can remove those (they're used for verbs to allow users to basically call them command-line style in a strange-ass syntax) "
+like wtf is that variable name
+DUDE YOU REMOVED METAL FOAM FIX YOUR SHIT
+"damn it, i thought I got them all..."
+shiiiiiiiiiiiiiiiiiit
+What a weird type. :P
+"Our friend @shitcreek may have some insights and some familiarity with recent laser code updates, plus may even have a laser to test with. I do not feel confident about my qualifications to touch this code."
+Yeah i think for now it would be best to fallback to GLES2 if possible. It would suck to hurt install base of existing users unless we really have to.
+"This is a weird clang-formatting. It's not a struct declaration, it's a local variable."
+"Linking apps is not a great behaviour and issues like this prove how broken it makes everything as we need workarounds on top of workarounds. It\u2019s getting ridiculous, and the behaviour needs to change, which is in the plans."
+This is literally ridiculous. I deleted the whole Parity and now when I re download it just opens up some stupid DOS window. WHERE THE FUCK DO I SEE MY WALLET ON PARITY???
+"the whole ass removal thing should be a proc in itself, too"
+What is it? Isn't it some MOFED hack?
+you broke my player panel you stinky
+Is this linted? It looks really bad.
+Leave a comment here as to why this exists so someone doesnt fuck it up later
+Wow this is super ugly
+seems weird to use a stamp since consistency with clownification of guns would be just the crayon
+A faggot wrote the source code.
+"Not only is it niche, there might be wacky cases where you need to be able to do this, so it feels like a difficult change to make in general."
+no else you can fucking murder people in milliseconds. this is already strong as hell
+"this should be way simpler of an if but no we're in parenthesis hell, I guess "
+"Idiot proofing. Rust throws a panic when accessing out of bounds indices on slices or such, and I don't want to make a shitty `unwrap_or` and such. "
+"> who you think I am on the server between 8238 peoples? even if we found you we wouldn't care, this issue is utterly ridiculous and the only contribution it has made is a couple laughs or so in the community"
+I'd prefer to reuse the same shit so we can just test for and reset the same var everywhere rather than needing to set 4 vars which effectively do the same thing.
+Can we cap this? I don't want to lock the whole game if this loop gets fucked
+"Damn, nevermind then ;) just keep it as-is"
+"`H.name` changes with masks/ID doesn't it? Seems weird for _**something that writes itself** in your own blood_, but then again it's the Syndicate."
+"I feel like there was some reason for this, but I don't quite remember it. Fuck"
+"Fuck, forgot to remove that, sorry! Fixed!"
+" Wow, didn't know about the bitwise complement trick in `List<T>.BinarySearch` at all. What a weird hack."
+I took all of the tantrum shit from plasmafist's tornado sweep thing. It's unused so i may as well repurpose it 
+Did you mess up indentation or is GitHub being weird?
+"Bizarre, I\u2019ll take a look. Might have something to do with spot shadows"
+They're not a medical assistant though. They're the only person with access to the darn paramedic room and that should be implied.
+**GASP** Gimme some brackets dawg
+There is more info on HeadOutlet issues at #37293. Overall it appears to be a very clumsy solution.
+"I like this a lot, no feedback UI's suck."
+"As long as you're sure you didn't screw something up (i.e. it shouldn't be in that if check) then sure, yeet away."
+It becomes a bit ridiculous since the PR has been raised for more than one year! cc @sosukesuzuki @fisker @j-f1 @thorn0 I'll have to publish a fork instead later...
+If we're gonna make it 0 we need to make it buyable only once or else some chucklefuck will shit out tons of them.
+"@gguij004 this is shit, fix this UI when i finish pls"
+"Yeah, the edges are pretty shit But, at least in my opinion, even just the pure blue boxes look better than the AWFUL supermatter sea"
+"Damn, should be `{rlo}`..."
+"The current check is ridiculous ""If none of the contents of results have a `failed: True` key, return False"""
+"Oh damn my bad I thought it returned the CBaseViewport lol. The cast is fine then, ~~or you can change the method to return an IViewport pointer.~~ see below."
+"Im really shit with regex, how do i do this?"
+"this should be an action button, not an ugly verb."
+"Damn, you're totally right @pinage404. Thanks!"
+"I feel like this, given your description, might be more lawful? Just declaring someone as not innocent sounds kinda like some W40k shit haha."
+Damn! Forgot to change the icon.
+why the hell u use `src.` here?
+This whole proc is disgusting :cry: 
+Holy shit at this change! this code man... \U0001f926\u200d\u2642\ufe0f 
+"Holy shit, good catch"
+see we want this because its so fucking awful and cringey
+Define this. The fact that 5000 is repeated 3 times without a define is disgusting. 
+I know you didn't change this part but wtf 
+"Don't add placeholders like that. It's trivial to add it later and now it only causes extra ""wtf""s. "
+"for the future, species need to have `attack_sound` as well as `attack_verb`, to avoid crap like this "
+FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO 
+this is error because the indentation is fucked. Also you have a return before the last line of the proc.
+Wow... these are awful. You can barely tell its a sword inhand it looks like a cane for someone who is blind
+WHAT IS THAT WHAT. THE. FUCK. IS. THAT?
+> Not supporting this is frankly ridiculous. agree.
+"so, golems, anyone with a spacesuit, etc? insta stun? on all officers? MMMMMMM. Stamina damage respects armor and shit- this just brings back stun combat, which is dumb"
+I kind of want to ask for a fuckin can_inject check that reduces the amount injected
+oh shit I accidentally did that while working on custom text and forgot to remove it later 
+"also, what the fuck is appveyor?"
+"Yikes. Why is that happening? Let me look into this, cuz that shouldn't be the way it is..."
+I don't think the average player would get why that's shitcode 
+finally got that bastard card body and images to work the way I wanted them too.
+"Disregard, brain fart"
+"I still have this issue, big problem. 3 different components are all borrowing from one another. Website looks ridiculous."
+"I realised this later, I need to only add everything that's not been processed, this would fuck up the entire lighting process. "
+lulz this sucks that we have to do this.
+"Can't be arsed to deal with the ""you don't even play here lol"" crowd every balance pr"
+This is kinda scary... Along with the one in `IncompatibilityDisplayingModButton`. Because the mod is used to display the tooltip.
+"What the actual fuck, how was this never fixed in 6 years"
+How the hell did that end up in this file 
+I think a better name would be `isEqualTo` and `isNotEqualTo`. `Unequal` just feels clumsy to me.
+> All the alternatives proposed so far are either ridiculously verbose or ugly looking acronyms. I think OAFeat is the current trend among the folks developing the standard
+"Or at least only apply this to walls, is_blocked_turf() will fail on dense mobs, tables, random objects, and honestly a disgusting amount of stuff"
+"Please delete this whole javadoc and others like it. Sorry. I appreciate the effort, but I don't want a bunch of useless javadocs. Reading through hundreds of changes sucks. "
+This formatting is really weird. 
+"what the hell is `.()` just return, there is no parent proc"
+"The microwave doing it was shit and oldcode, it shouldn't have ever been like that ever. "
+"I am going to cancel the macOS build, because master is broken on macOS currently so it will be nonsense anyway."
+"errr, nvm this includes vents fuck EDIT: Im not quite sure why vents are hidden and the pipes in atmos arent"
+i can't read for shit today 
+So that's the suckers from their respective packages: ![image](https://cloud.githubusercontent.com/assets/529781/9414888/ba9d3bc0-4809-11e5-994d-71ac26172243.png) ![image](https://cloud.githubusercontent.com/assets/529781/9414896/c9f434e8-4809-11e5-9f28-bf69b0748594.png) 
+Pfff - damn *buntu hipsters. Let me summon another shitstorm over them ;-) 
+clang-format did this? looks like crap
+Why the bloody hell is this here? *also good god I just looked at the above proc*
+"No, it was weird copy shit on chrome. I want the brackets"
+"Good to hear I found a legit issue. WRT infrastructure, we completely renovated a house last year and it's relatively ridiculous what all I did...."
+No reason other than making the comment visible and ugly.
+"WHAT? Oh hell no, sorry I got stuck in 7.4 apparently. Sorry man "
+Ridiculous error. It renders the feature branch feature almost useless. These don't work: * `e2e` * `foo-bar`
+There's also the whole backstory of them completely countering stun combat. You didn't powergame and bring a shotgun from the armory rounstart? Sucks for you and your taser/stunbaton.
+Dammit. Glad we haven't released just yet. (I merged this based on Kevin's not seeing any reason not to merge it; apologies for possible misinterpretation there.) 
+"the UI is legitimately awful too and is super buggy, whole thing needs a rework"
+"`leaving a pair of lipstick lips` - this could use rewriting, sounds weird `leaving a lipstick impression` or something"
+Like I said the current way we do this is awful and requires so much fucking prior knowledge to be able to use well 
+"Ridiculous. `utcnow` returns a time without a timezone, even though the time zone should obviously be UTC."
+I hate these little bastards keep them away from me
+"holy istype batman, why the flying fuck is this necessary, whats wrong with just looping through stock parts in the first place? "
+"wait hold on, I asked fucking 4 times if looping sounds we a possible thing and no one said this? Regardless, this doesn't work when the loop consists of random sounds"
+No. Modify slurring handling in ethanol/on_mob_life() to suit your idea but don't add some shitty check here. 
+Classic brain fart :sweat_smile: 
+"This is really gross--we need a unified beach tile set for everything, but this is about getting beach altered ASAP with as little changes as possible."
+"if you can't use the button when stunned, you sure as hell can't use it when weakened. "
+"I mean clicking the mob in that image with the stamp in hand, the `icon-x` and `icon-y` values get really screwed up."
+"Oh god damnit, I thought I removed that."
+leave out until reach weapons are unfucked then make it a super cool reach weapon
+"Damn, I accepted the wrong side of the merge..."
+"Wow, it's fucking nothing "
+I respect you spooky but I refuse to maul my code with ?. I want it to be as understandable as possible and they just don't make sense for that goal to me.
+"Oh, this also requires fixes in the MDB2 oracle code that I commited to 3rdparty. I know this is against the rules ... well oracle is an abomination in itself ... I'll submit a PR to upstream when this is merged."
+Something something I hope byond isn't flaking the fuck out with these loops for some reason. 
+Dude whats the difference between this function and the above `isMobileApp`? 
+hah... hah... ugh i hate myself
+"Darn, I always forget to check. "
+Because holy shit that's just... why 
+final big fix n shit for roundstart cats
+Fuck it we ball is a meme
+Is this name clear? Maybe `BufferedDAGAdder` (yuck!)?
+We don't use playsound because that is laggy as fuck because it gets sent to each individual user one at a time. This is the fastest way to do it.
+This would mean that even normal monkeys would be able to use the rod whilst in a monkey round. Not to mention admin fuckery. `isbadmonkey()` 
+"there are no plugins of this type, this interface kind of sucks but its either this or creating a new class of editor plugins"
+"don't do world.time SECONDS, just do world.time * 10. This looks incredibly confusing to someone who might not understand it, and it looks really ugly in general."
+"""392""? Honestly, unless it breaks something else, these should just be named `poster_aspev_piping`, etc. This number stuff sucks."
+"Maybe the second sentence of the docs shouldn't be ""hey the docs suck"". ;) "
+NEVERMIND THIS SHIT STUPID
+"ur all gay, ur website doxes minors dumbass its available to the public"
+Are there any plans to fix this issue? It's really annoying and ridiculous that a framework mature like Xamarin.Forms has bugs like this. The CollectionView is one of the most basic UI components of the most apps.
+"Ah, shit. :) Apologies, I did not know that. I'll ""fix"" all of the names in the next release, is that ok? "
+"update I have tried using the wall frame system and it fucked everything up, the functionality is just way too different, I could override everything but at that point, why bother"
+"> It sucks that this overlay duration is hardcoded in the first place, but this PR doesn\u2019t care. Maybe un-hardcoding this feature is a task for a later PR. I don't think so. This is limiting an already existing feature. It should not be hardcoded."
+well not for humans and walls and shit since they're made up of a bunch of MAs
+Doesn't sexextensions already have code handling this? Also you set the name once and then again if both are specified which is yucky.
+"why please explain how ""fuck 69"" is a quality name for a gun "
+Who knows. It\u2019s ridiculous that they have a new `browser_style` boolean property that does almost nothing.
+b-but this isn't a list ;_; typecast damnit!
+"Imagine if M$ even actually CARED about their customers - yeah right, EMBRACE, EXTEND AND EXTINGUISH ARE YOUR FILTHY POLICIES OUT THERE!"
+"Age-Gay(nah, nevermind). Forget it."
+"Woh damn you're right, totally overlooked that"
+"Thought about it too, however needs ugly conversion this way."
+you rat bastard you compiled three minutes ago
+"Damn, I wrote this mess. What the hell is wrong with my dumbass?"
+damn mech refactor making the code better
+"Fair. Mostly I just wanted to include a representative from each other Hell, but maybe the Tyrant is okay with having an non-representative menagerie."
+"Damn, forgot about it, nvm!"
+"Formatting is messed up here, please come back to fix this. "
+"Wacky, it passed on a rerun."
+Nonsense CI failure AFAICS.
+"`The electrode glances off the armor`, because: `off of` is ugly and wrong; and electrode is singular"
+"I can't really enforce it, it takes the system font. the debugger help button is just nasty either way."
+Can this question also serve for the tray icon as well? No matter how high quality the icon is it always looks rubbish in the Windows tray
+damn this is my editor doing `goimports` on save.
+Abomination doesn't regain enough Energy from drinking Ooze from the floor
+what the fuck are these checks?
+fucking no idea how to explain this honestly
+My short cordage pieces were available in huge quantities because I had raided a farm and had ridiculous amounts of straw and such. I guess you might be right.
+@Clusterfack why the fuck did you merge this? 
+`var/turf/mob` is an incredibly cursed variable name
+"hahaha, copy/paste sucks. "
+What is the reason to add gender to Appuser? Seems odd to me...
+I'm facing the same issue downloading from Malaysia. It takes 4 hours+ to download 700MB which is quite ridiculous.
+Probably a bot spamming the topic. We have seen many lately trying to post nonsense. I'm going to lock this topic.
+this looks (and always looked) like ass. Make it some nice paragraph please.
+I HATE QT DESIGNER I HATE QT DESIGNER I HATE QT DESIGNER I HATE QT DESIGNER I HATE QT DESIGNER I HATE QT DESIGNER I HATE QT DESIGNER I HATE QT DESIGNER I HATE QT DESIGNER I HATE QT DESIGNER 
+All that copied code has horrible code style.
+This looks like some clang-format insanity.
+oh crap nevermind. I see why.
+Make all twigs into faggots
+"@KcHecKa Yeah, that would be something we get without any extra work. I've wanted that fixed for ages, too, exclusive fullscreen sucks! "
+amxx is not implemented in xash3d. All weapons are hardcoded with C++.
+"@rapcmia if there are no arbitrage opportunities, then make a ridiculous profit requirement like `-1000`."
+"Damn, didn't know this fact. Thanks!"
+golfball you're a fucking idiot you should be passing the BSQL config like max_connections and timeout to this
+"@Darkyhard @Core0verload Gentlemen, you're not only ones who know Russian language and it's not fun at all to see your bullshit here. Watch your language and solve your issues in another place please. "
+Disregard. The file I was searching had crlf in it unexpectedly due to clipboard nonsense.
+Its a black lump. Do you seriously want HD rocks? 
+why the fuck is the paper dlc pr adding light level defines? reading?
+"Here is some activity, ridiculous bot usage."
+"Also this flavor is uh, weird, to say the least."
+You sure about that random type thing? Also holy shit you quintupled the damage
+"this absolutely needs to not weaken. this is way, way too good. thrown shit bypasses any defense including shields, dual eswords, etc and is super hard to dodge. "
+This is still an issue in 1.0 - I find this very disruptive to the overall workflow... ![suckysearch](https://cloud.githubusercontent.com/assets/3014437/15070483/d3053216-1384-11e6-9180-38669ba1bf2c.PNG) 
+"That looks so freaky, never seen that before"
+"A creepy, static-y voice-box is much better than normal speech anyway. "
+oh god.... so what thats doing is embedding the rest of the entire project in the else if meaning shit will break massively once we try to use 512
+"Ok nevermind, this is ridiculous. Can't even figure out how to get it installed on github actions..."
+OH thx. oh wow. thats a HUGE typo that would fuck up a lot. thanks gregg.
+ugh debian =[ wryyyyyy I guess we can do this ._. 
+"I assume you didn't touch this line and it's just git being a shit right? Or if you did touch it, you didn't break it, right?"
+"that's a thing?what the fuck, why does the special_role var still exist anyway,fixing"
+Brain fart. yes. totally.
+"Why a fix should be tied to a vote, this is ridiculous... There are lots of us with this issue, are any docs there describing how to fix it?"
+It's just ridiculous.. its like reporting a bug does not make any difference by now since they don't fix most of the reported bugs or they just really to slow...
+"Now you have the info. In L4 we got a precise Exception, and now we get this rubbish..."
+"it's for a bunch of shitcode checks, turning it into a movement type would be a good idea though."
+No plans for such a minimalistic layout at the moment as there are already two different layouts users can choose from. Apart from that such a layout would suck in terms of accessibility and doesn't go well with the design principles of the app and Material Design 3.
+Why it was removed from To do? Every single click in gocd opens new window/tab it is absolutely ridiculous ..
+Fit even for Flavor Flav's tackiest post-apocalyptic firearm needs. 
+hell even the tooltips change so people can figure out which way works best for them
+"Without this we were actually installing the last cra-template we'd published to NPM, instead of the new one that we've just published into `verdaccio`."
+Also wtf is redefining usr in a proc like this allowed? This should be user not usr imo
+WTF :joy: Should work just fine as long as the string is less then 32 long and only contains one line :man_shrugging: 
+that's one of the more bizarre issues I encountered. i've heard way much about this API the past year for it to be unfamiliar by typescript
+"Making these kinds of things overly vague is how you end up with assholes toeing the line. And trust me, there *are* people out there who will do things like that, even if they may not be in the community now. There is a REASON CoCs are written this way, and ""idk it's just too long"" or ""it's kinda condescending"" are **not** are good reasons to undo the work done to make a good universal CoC in the first place."
+"this is really ugly. at this point the track should be stored locally, not inside the button."
+To correspond with the two new parameters in the AddColumn function of sb_main Unless the version of lua GMod uses is really screwed up the change won't make a lick of difference.
+a world without parens is scary the irish put everything they write in parens to avoid triggering eachother
+I do. It's ugly.
+I assume you are just copying prior art here but I can't help but ask wtf are these addons. Why can't they be added the normal way? And why can't they be resued given that there's no version specific entity in the policy?
+"debug thingy was having problems with shit not getting called, thats why there's the world check see: DNM "
+The parquet-cpp merge has caused our merge script to do something pretty wacky. I'm going to try to figure it out
+Why do we have to move every damn thing in the game to a mod? Each time I get a new version and make a new world I'm forced to figure out what the hell all these miscellaneous random vague mods do. I just wanna play the game in a complete package. C'mon. 
+Very imminently time to abandon the nightmare year of Rancher. Ridiculous.
+"Whew, that's kind of wacky."
+This Windows hang is bizarre
+"Just throwing this out there, but can we rename ""UseSameHitObjects"" to ""UseHitObjectsAsHitHoldObjects"" solely for descriptive purposes over on the wiki, and in the skin.ini file."
+disgusting whitespace
+"nice one :). tested and it works fine. my first experience with this game was ""wacky scent at"" debugmsg spam, followed by a segfault. i'm probably not the only one."
+make this an early return holy crap
+shit. right. yeah. I'll fix that or add some other words. 
+"Passing options explicitly must still be respected. Otherwise, it is just a WTF."
+god dammit it happened again @vulppine
+They should never be located in a locker or such. If this happens then something got fucked up majorly and it should cause a runtime
+I was already mildly annoyed by the implication of engineers using skirts as work outfits but this is jumping the shark
+"indentation is screwed up again, use tab here"
+"these names kinda suck, also const/or directly pass as function arg?"
+I suck at naming...... 
+Why was this sucker line there in the first place?
+No joke whenever a shitmin pushes this awful button I suicide and change servers
+"Just pass this information into generate functions and modify it, this stacking is pretty ugly."
+wtf - already defined in payment/models/payment_acquirer.py
+Honestly why the fuck are you placing random ass comments. 
+"> currently this PR just adds the no-ore condition back That is... not what I expected that to do at all. Wow, our yaml parser sucks. nvm then."
+get rid of the then crap
+@joshuajeschek This might sound ridiculous but it honestly hadn't occurred to me to do that. I'll merge this for now and look at copying them over in the future.
+"Fine, embedding images inside GPX (some base64 encoded tag) is nonsense, I like your proposed solution!"
+Fucking sucks go kill yourself faggot
+what the hell is all this crap 
+I've removed log options as the defaults are fine. This allows us to get by without templating the compose or doing anything wacky in the install script.
+"Damn it, thought I'd got away with this one..."
+Enough said. Tj's a faggot
+"Shouldn't be smartgit, sounds like the map merger dun fucked up. "
+"we bastardize the vertx authentication \U0001f605 these methods are to help support the json ser/de of the principals, but we don't use that "
+Out WindowsBase! Out! Damn you! 
+Damn humans being exterminated by the oranges we need a doctor to stop this :laughing: 
+it is kind of weird that this file uses camelCase in most instances
+"Dang, now I just missed it. "
+"Damn, this reads so good!"
+This is snowflakey as hell. 
+"> fuck If that's an error, it needs to be more clear, or 5 months from now someone will be wondering what all these ""fuck""s are coming from."
+"Really, better to add these flags now, even if they will not be set yet. The w==1000 is a freaking heuristic..."
+Welp. That's embarrassing.
+"ah shit, ok i'll revert it. Thanks for the comment"
+"Okay this is absurd. I went over every changed section in the file cited, ran each through the web linter, and @CataJenkins is still citing ""error 1"" in recipe_others."
+this empty faggot
+bruh this is an awful hack
+This is really gross and weird. `runner` is already doing some work to figure out when a drag ends. We should figure out how to consolidate/simplify this. :(
+This is mostly so you don't get stuff like 'Urist McGreyshit throws Elder Atmosian Helmet' And instead displays as 'Urist McGreyshit throws the Elder Atmosian Helmet'
+"> APC.queue_icon_update() gah this shit was terrible last time i saw it probably still as bad, someone needs to fix it up "
+Fuck me I misread this shit 
+"There's shit in assemble_baseturfs(). but it's an assumption in baseturfs code, and I don't want to have to deal with that."
+this one is just shitty imo 
+this is kind of disgusting tbh. It should really just be a special pneumatic cannon that only takes pies (then you don't need this projectile nonsense)
+that's ridiculous.
+"Oh man, that's gonna be a nasty delete. So many Guids "
+so that's why those darn messages aren't working
+kinda creepy bro ngl
+This is absolutely ridiculous! Why can't you change the class of this element?!!! By what logic??
+If I try and update the broadphase here it lags the shit out of the client so uhhhh not sure what to do about it now.
+Really tried to sneak this shit in huh
+"compliant: http://www.merriam-webster.com/dictionary/compliant As in, it compiles with rules, to comply edit: oh, fuck nevermind. "
+"oops, i thought i carried it over (also wtf byond)"
+Also the spellbook was stupid because look at this shit
+Damn3d gave further explanation for why. F.ex. Difficile and Facile are both masculine and feminine at the same time so Normal is the way to go.
+"oh damn it was GenericSSMParameterImage, not GenericSsmParameterImage"
+"Ah, darn it. Then I'm not sure anymore, it drives me mildly crazy though every time I go in there to fix something. Hmph. I'll fix it here then."
+"Oh, no that was just me sucking ass at my native language... "
+WTF dude? Make this proc empty at the parent level; put all this code under `obj/machinery/atmospherics/components/returnPipenets()` 
+"> being a moron about it Where was I a moron? you're the one being a dick, for literally no reason. "
+Stupid vscode screwed up again :(
+Anyone know the fuck happened in this file?
+oh to clarify i'm shitting on the fluff messages i'm all for a kill counter 
+"Tweet from Pig Bussy at London, England"
+Well I believe you are using the wrong language then. There is way more rubbish in PHP to make your eyes water than that...
+Damn and I guess updating to scalatest 3 won't be smooth.
+The only soul it has is awful snowflaked garbage. It needs to go.
+"Oh, I see. Just a brain fart again. lol"
+I seem to have figured it out. It won't work with a leading capital. This is sort of ridiculous.
+A big problem about this is that you a gay ass motherfucker
+"@iloveagent57 You're right. Dammit, I'll find a place to shoehorn it in!"
+"Hell if I know. Different maintainers like different things and it's used interchangeably throughout the entire code. If you want, I'll put it in, it shouldn't make a difference."
+"I ended up removing the logo entirely, but thank you for the PR. The size of the logo was a bit ridiculous! \U0001f604"
+it seems like the FALSE constant is fucked 
+"darn, but looks like it works"
+"Yep, the ""git clean"" removed some rubbish that was obviously causing this. Thanks @permcody and @friedmud ."
+get the fuck off faggot
+are you fucking serious do you know where this is this is all up in my shit all up in it why. 
+This all feels like it'll get pretty bullshit pretty fast. Why is armor not taken into account at all when dealing with this nailgun?
+@dabrahams That's ridiculous. Why don't you rebase your branch if master diverges? This patch isn't fully baked yet.
+Holy shit research points for big explosions? That's awesome. Can you build dopple arrays to put at mining?
+Yeah gotos are pain in the ass
+Please squash to one commit. This number of commits is ridiculous.
+"Will NOT be merged unless you fix this. Come on dude, get your shit together. You should know better. "
+"That was fixed there when I reviewed it, wtf how is it reverted"
+"It stands for ""No BullShit"""
+Bloody visual studio just not helping with the automatic includes :(
+damn it... I thought I took that out :joy:
+Screw it I cleaned that up now.
+"OTOH, would you mind add some comment about `s.hit` ? "
+hand code is disgusting.
+Not related to this PR but what the fuck is this
+Ended up doing this your way anyway jerkkkk
+"> Having int32_t sometimes map to an int, sometimes to a long is a complete abomination. That is indeed an abomination. But for `int64_t`, it may very well be `long` or `long long` depending on whom you ask."
+Apparently they did? Still incredibly goddamn dangerous even if the circuits *are* protected. This is *COMPLETELY UNMENTIONED IN THE PR BODY*
+Fix your bot is kinda gay i think
+"Ah, sorry, wasn't showing up in here. Also, WTF? did they really need twitch to be twitches violently and twitches to just be twitches??? "
+This affects js.downcountAmount. Damn
+This will almost always be a lie. It won't be recent at all.
+damn I thought I removed them all :D
+"By the way, what the fuck was whoever wrote this thinking?"
+You don't sacrifice the von-krabin as IH unless moebius really fucked over IH in general for no reason.
+"ah shit, made that change to an if(use) after testing - good catch"
+"Awful idea, death is a fact of life on space station 13."
+"@Mugen87 Yeah, this is all messed up..."
+"Damn, 1200 pull requests in only half a year!"
+That looks awful
+are you fucking kidding me this is literally doctor's delight: improved edition fuck off with this shit 
+"F**k, forgot that. Sorry Windows."
+Oh jeez I got it mixed up
+last time I used prob for these sort of things it all fucked up. 
+"Irrlick is a kidscode dev, the first commit is partially backported from kidscode CGUISkin is hidden behind an interface, and cannot be derived from. Fuck Irrlicht"
+"See above - this code is ugly, sure, but I am going for the minimum changes to get things working, not a wholesale cleanup."
+"stop it, that's a hack, make a goddamn trait that applies the flag whenever there's at least once source and removes it again when there are none left REEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeee"
+I did nothing but that is fucking weird. I think it's something left in from a draft form of this. I believe that line originally checked for identity and sex.
+shouldn't this be the `openage::unit` namespace or something? otherwise the `has_hitpoints` etc functions will be in the root `namespace openage`. 
+Why is it so hard to put text information **as text**? Text screenshots are ridiculous. Do you understand that this blocks searching?
+Can I feel depressed that I instantly see how that'll be meta'd like fuck?
+"i ment the to_chats, also dw I made disgust I know how long it takes before you puke :^)"
+"im fairly sure it's valid gia. what with travis saying it compiled and all it looks weird and confusing though, so fix it! some randomness is fine, especially for a ghetto weapon like this. "
+damn this is very very clean. very cleaver.
+Looks like someone before me screwed up the ids. I will fix this
+Code is AWFUL NONONO OH MY EYES 
+fuck u non maintainer LAMO
+"Damn, this system is very useful :-)"
+No correlation between flavor and color is weird.
+"check normal actions then, it's no different. ```ui_action_click()``` is a shitty hold-over from before action datums, and it needs to die."
+But this would mean the multilanguage feature is nonsense. Website without html are a joke.
+I didn't do that `Update snapshots` commit? wtf?
+"are the best numbers. This was removed, already, and I'm not sure why it wasn't updated. Edit: The currentmode shit is magic, yes. The if statement right above it, has been removed. "
+Any updates on this? This issue is ridiculously annoying.
+Fuck I forgot to set the refund path 
+colons are bad typecast that shit 
+oh yeah fuck lmao lemme smash that nerf button
+But baton_effect has hardcoded behavior for them. What the fuck ![image](https://user-images.githubusercontent.com/58055496/103437091-dc3d7880-4bd7-11eb-9396-d59292d61647.png) 
+babe? =))))))))))))    In ro: babe = granny =)))
+love when github highlights random shit that i def did not highlight. supposed to be line 4760
+This is darn cryptic for me.
+"Damn, I thought I had removed it haha"
+"i fucked up some stuff, ill fix it."
+look at this abomination i had accidentally created `(>.<)` (not part of pull) ![Screen Shot 2019-10-31 at 08 39 01](https://user-images.githubusercontent.com/3179271/67928040-621bf900-fbba-11e9-8cbf-88500f7188e8.png)
+"Why does your code end in the middle of a function. Your diff is EXTREMELY screwed up, try again. "
+"> Counting dashes seems ridiculous :( no need to count I didnt count it, just look at the where the line ends for previous one and fill it up till it is same"
+make sure this doesnt lag for fuckin emps
+I'm a sucker for passive voice. :stuck_out_tongue: I've included all your suggestions.
+"uh ""maintainers may close this PR at will"" is kinda harsh and could be abused. this system should really be 70% nagging and 30% actual consequences."
+"Whachu talking about leak game, Dont spat nonsense if you dont know whatsup."
+Why the fuck does water vapor produce heat? Also STOP INCREASING TEMPERATURE DIRECTLY. 
+"I've put worse 'shitpost' comments into the code, really dunno why it's an issue, and it also even tells people to updoot it "
+I was the person who didn't want to make big balance changes now you're complaining goddamnit 
+If someone was able to reliably lower their stats you could probably get fucky behavior as well.
+"bullshit (with love), you are just modifying the name"
+"This is way bad, especially given it's the third duplication."
+"oh i just tried to do this it said sync failed, i suck with github."
+O.M.G. the Ugliness...
+All of this stuff is getting ridiculous. What are we doing?
+"Ideally, we should remove all crappy buttons generated from other original buttons but sometimes they are too different from what we generate."
+"Er, that makes no sense unless pooling has spawn(), you probably fucked up somewhere in that case. "
+"I know the rest of this is shitcode but please don't add it to it, just use an event sub on another system."
+FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO FUCK NANO 
+ahh darn! initially had this but had compiler errors since i was using anyhow::error
+Useful (this sentence is weird)
+Yes. This sucks. No wildcards with curl AFAIK.
+also are you sure playing info will show when you be on every subpage/site?
+"Damn, our [styleguide](https://styleguide.human-connection.org/typography/dstext) does not have it! :disappointed: "
+How is it ridiculous? Would be useful for hordes of zombies for example.
+"Holy shit, this is actually the way the proc works That's fucking appalling `a.give_item(b)` makes `b` give an item to `a`"
+I'll ask you about this in the IRC later since I don't really know anything about this pooling business and don't want to fuck anything up 
+"@otbe feel free to change to 'docker-java' (i found it a bit more clumsy, but i might be wrong."
+"+1 for the ridiculous unstable turret, I tried firing my M2 turret and the bullets spread like a XXXX claymore mine."
+Chaplain McGuffin hits you with the FUCKNUKEOPS. 
+"Why the fuck is this happening constantly it happens on my PRs too, it always thinks ive moved this file"
+Indentation's pretty messed up. 
+the hell is this doing here :thinking: 
+Oh shit I'm so dumb sorry 
+"Why the hell do these files keep popping up, random ass files that I have done nothing to "
+this makes the whole proc really fucking silly so while we're here let's fix this in the best way possible ```suggestion ```
+"Damn, I misread the code and thought that this wasn't needed anymore..."
+"i agree its a little weird, but I think context will be enough. no one calls these insect, its always bugs "
+"I'll change, but 'all ready' is a real thing! 'already' is just a bastardization! haha "
+"What even, how does shit like this even happen. "
+"i fucked up and forgot to commit those, whoops "
+^ Holy shit there's an extremely long description on this class. 
+Nonsense empowering parasites.
+what the hell is this o_O
+This is ridiculous. Manually merging.
+1. Why is a campfire checking for cell charge what is this lazy copy paste shit. 2. There should be feedback to the player that it didn't work and why.
+oh shit you're right 
+Cool no-nonsense name.... You're not wondering if people might get confused and expect it to actually sudo?
+That check on corp cards break at least casting call. Maybe others - hence did not do it. Thanks guys for reviews. Damn bracket creep..!
+this should be checking the same flag Mulligan checks for its shit 
+"In GitLab by @jeremyletang on Nov 21, 2019, 14:29 yes it's nonsense indeed."
+i absolutely hate these procs and I'm gonna adjust this shit 
+what the fuck is this shit 
+"Yeah, but that's also unfortunate, I'm sure we'll always be breaking it.. darn. -[Unknown] "
+"Dude, not a nit! Legit issue with the current setup. Will definitely add team_id as part of the key."
+"This whole block just reallly sucks, is there some way you can make it better? a for loop maybe? Or is variation between each organ needed"
+Gotcha this was to guard against broken shit. Thanks. Was tooooo late for me.
+mixed camel case? what the fuck
+"Crap, this comment is out of date, updating"
+"Add a cooldown, faggot.** **Add a cooldown, faggot."
+aaaaa fucki g line breaks god damn you coiax 
+"Ah fuck, missed that one "
+This has nothing to do with vcpkg...... close this issue ..... please move your question to stackoverflow. (C#?) static methods don't act on the instance itself but on the class. As such the `this` pointer is not accessible although I don't know why the compiler lets you do such nonsense in whatever language you are using here
+"The ""lol"" at the end is kinda weird"
+oh fuck yes it should
+that way you can have a big boy beat weapon but if someone takes it than kek ur TC is gone sucko
+what the fuck is `.?>`???????
+>Are you kidding me?! How the hell?!
+"sleeping airlocks, again? fuck my life"
+in practice the wiz just uses repulse or something and steals their shit though
+Just an update - I will be getting around to this in a few days (ETA Wednesday/Thursday). It's been a ridiculous past few weeks for me :)
+"ince every single one of you is a hesitant cocksucker that want to re-invent the wheel and cant take a fucking decision by themselves, i decided to put my hands in the matter and desing a fully functional 100% feature-complete game."
+I added it to the version with int not enum and it compiles but gives me a large scale and nonsense output
+You're on the wrong side of the street Grove motherfucker
+"Rather than using a task by name, maybe it should just store the task as `self.__task` so that we can do `self.__task.remove()`?"
+Ain't going to commit this abomination until I regain my sanity in the morning and get the heartbeats to send. I hate websockets and everything they exist for.
+"Patching generated files (configure, config.h.in) seems awfully stupid anyway. This _has_ to break on every update! "
+ah alright thanks for letting me know. i had to end up checking last due to some other bullshit in our repo (womp womp)
+better file name on this sucker
+"this is of course not your fault but rather just something i'm noticing: to whomever set this standard, you're a pretty fucked up guy (why not 100, so the pickweight becomes a percentage??)"
+Are you sure? statistics is bringing quite some overhead
+this probably takes args now but i dont know what those are because searching for procs in git is a bitch
+God how did I miss that.
+"gah fuck, it was the colon "
+Feel free to send a PR if you want to help out those poor bastards that can't figure out that the config has been saved even after clicking the save button 10x times and seeing the notifications.
+"""when the shit ends."" Basado"
+this is way too snowflake
+"If Minetest already draws everything opaque with alpha test, then that's a serious blunder. Would explain the crap fps in more busy places, like jungles."
+What in the ever loving heck is this crap.
+"The extra specificity is annoying, because it means we have to match it to override. If that's the reason it was added, it's a bit clumsy and shortsighted."
+well i guess item and clothing are already insaenly fucked up and coupled so if it has to be like this thats okay
+This is ridiculous. Any article with the same id as a category can\u2019t be routed with legacy routing and this is the same behaviour as legacy routing in j3.
+oh shit is pointblank firing handled elsewhere? Ill take a look at that
+i'm not even sure this is ever going to do anything considering it's a new body. I kinda just converted everything regardless of how much sense it made to avoid weird issues.
+well right now i need to hook it into for organ rot outside the body...any suggestions on what to do? and damn conflicts..will fix later. 
+Damn I messed that up. Great catch @freddieRv! 
+"For the love of god, please write HTML as HTML. Helpers to this extent are ridiculous."
+Damn you copy/paste! :) Fixed. 
+But only for users all other items mentioned have more than one of them. This is a ridiculous amount of time being wasted over semantics. The brackets for languages should stay as it is correct in the context.
+> (or the fork point if blockhash is not on current chain) Is that what it actually does? o.0 If so thats ....bizarre and wtf.
+Is this really the place for dank memes?
+I\u2019m a bit more reluctant to remove `driver` since it might be a useful search term. Drivers have such ridiculous names that it may be a good way to filter what you\u2019re looking for from the cruft.
+There is probably something wrong if your piss is #FFFF00
+it would be cool if extendable weapons were some sort of component or whatever so we dont have to copy paste tbaton shitcode every single time
+"wtf? dudes, don't you have more important things to do ?? ^^ https://www.odoo.com/survey/start/fiscalyear-or-fiscal-year-157"
+"idfk, the image code will be cleaned up when 509 stops crashing on me, because I can use its shit to remove the snowflake for sprite rotation "
+honestly this makes no fucking sense since none of the existing huds actually conflict
+Very wacky - is this with OpenGL or Vulkan?
+Doesn't this fuck with things like getting set on fire?
+lines 421 and 422 look really fucked up too
+"I'm so fucking dumb, I left that so I wouldnt forget to add an actual doc comment"
+It's ridiculous that you close this ticket when so many people are having the same issue. Obviously there is an issue. Says a lot about the support from Prestashop.
+I'm a moron and checked the wrong branch. I thought this was against master \U0001f926\u200d\u2642 
+"I didn't, I didnt know Viro had that name. I chose it because from what I know, plague doctors were fuckall useless, bled you out, and told you you're done for"
+"So... painkillers, psychoactive drugs, and nominally ""healthy"" stuff? Those Wacky Scientists!"
+Is there an ETA for the fix for this? I haven't been able to use Docker for my projects for over a month now. The workaround to exit Chrome is ridiculous.
+if it can't find a blobstart that's a pretty big map issue. Anyway this is specifically not my shit and this is not the pr to give it its own spawn landmarks. 
+So the code that looked like complete nonsense was actually correct? It probably needs a comment to save the next person who looks at it from thinking it's crazy. The tests are nice. I sign off.
+Closing this as on further consideration even supporting this as a first class interface is nonsense.
+"Yep, this sucks, I'll try to find a better way."
+"These prefabs, I swear the positioning I didn t touch. At least they look the same in-game. I added reference to the new script so needed to commit these bastards."
+If you can revert these changes it would be nice.... it sucks that this code shuffled around for no reason. 
+ah shit good point ok
+doesnt really make sense for a ship graveyard in this ass end of nowhere nullspace to be full of stations
+this line pisses me off so much agh remove spaces REMOVE SPACES
+bro I wanted to do pimp hand wizard (Smite+Curse of the Clown+Flesh to Stone+some other shit idk) how could you do this to me
+"wait, what are you wtfing over, the define format, or the contents of the define."
+mysql is truly the suckiest SQL implementation in existence. FFS it's rubbish.
+wanna kebab-case this sucker?
+"damn, this prometheus api is pretty clean!"
+tl;dr fuck off with this shit celt 
+Holy fuck. Why would you use heparin to make them bleed? It makes way more sense just to use the bleed proc...
+"No, the person who mentioned that was a troll. they keep coming in with random usernames and pretending to know their shit."
+Gosh damn Zuhayr's snowflake obsession with this race. 
+`std::stack` is so shitty lol
+Good shit! \U0001f60e
+Yeah if you're going with bracketless ifs you need to be really anal about formatting.
+"Damn it, I used to know this"
+I really hate this naming scheme you've got going on here
+> get you the hell out of Dodge. Fight Looks like the sentences got melded a bit.
+Then make one damnit.
+"You arent doing it in this PR, so leave it in because it will fuck up the other maps."
+okay so looks like either nexis or bay made them have toxins access fuck atomic were changing a second file 
+"Agh, this is actually nonsense. The code was right as it was. Going to cancel this."
+got a damn unused label error
+"I tried using some dynamic constants (wtf?) but nah, won't work."
+"@RemieRichards I tried making it snpc only but it still showed mobs, i mainly just wanted to get the fix out as fast as possible to prevent exploits. I'll make it less shitcode-y later. "
+The indentation is messed up here
+nobody gives a shit 
+I have a feeling this is going to be annoying as hell. 
+Travis bitches because they removed encrypted environment variables so I cannot pull the third-party libraries. I'll look into that.
+This variable name seems a little weird to be honest. 
+"Hey dipshits, we don't care about OP, we care about blocking access to debug and admin only chems."
+"Kind of cringe, but it works."
+What the fuck I can't tell what's wrong. 
+Yeah I forgot that I lifted It from spurdo code which is shitcode
+"That is a deployment issue, not enough memory (kind of, the query would be interesting to see, looks like an abomination)."
+reasons why chemistry code is shit #23403478279834 
+Better off than a fucking mob level var being added for no reason 
+we should definitely have a test for this holy fuck
+"blah blah line breaks, everyone dicks on me for line breaks, blah blah, line breaks are equal to NAZI CONTENT :'("
+"Dear Kevin, It would be great not to be a gay in this future world so that many men can survive"
+"note: I will also make the help texts always show, because it's kind of ridiculous that they only show on mouse-over."
+God damn it I looked there but was tired and thought it was backwards
+yeah I also corrected that error because fuck that error OMG BANDIT SNEAKING CHANGES INTO PRS WHEN WILL IT END 
+did you undef this? not sure if github is shitting itself viewing this file but i don't see it
+"fcopy could fuck up here in case there's already some custom config_file matching this name already on the server, and BYOND could fail to overwrite it. Use `rustg_file_write()` instead."
+"Seen! Damn, what a day"
+"Boy I knew when I did this quickly, easily, and without extra work it'd end up being people bitching about me doing what whoever coded it did."
+"""as a normal person""? Wtf is up with the hostility Mega. That's not necessary."
+is that comma at the end of list gonna fuk anything up 
+What I expected: To toolbox the clown while calling him a faggot. What I got: Having to click on the chat bar between tool boxing his sorry shitty ass face in
+This will fuck up lavaland pretty badly You don't need to use src like that This is snowflake in general
+Should I reformat all the crappy formatting or not? I can't seem to be able to do so without being criticized. 
+"Damn, too many absolute on the filelist! :( This is a mess! "
+Thanks. I think the comment was a little bit clumsy so I rephrased it. I hope you don\u2019t mind!
+"Ahhhhh that makes sense! Again, damn shadowing!!!!!!"
+"Isn't it time for windows to start defaulting to UTF8 too? Enough of this nonsense! :) We are in a hole, but we can at least stop digging!"
+"Alternatively, we can remove RTTI from it, since it only to print unreadable crap in logs for debugging purposes long forgotten."
+@clusterfack this was outright awful.
+"Nope, it runtimes, and `.:len` doesn't even compile So we're left with the current check, which doesn't even do what we need. Shit. "
+"No shit, Sherlock :banana: "
+"on a slightly less controversial note the ""lobby"" here looks awful "
+"I'd change it to `is_disgusting_for`, because the current name suggests that the item itself is disgusted by that filthy hobo picking it up."
+"> ridiculous thing, NOTHING got after two weeks. > each day has 2T Plot adding. > ridiculous thing, NOTHING got after two weeks. > each day has 2T Plot adding. I add 200+ T plots everyday\U0001f623"
+"could be fucky due to the lack of actual integers, ex: 150.5 blood points"
+Learn to interop with existing toolset folks! This is a ridiculous debate.
+> one tank bomb do you have any idea how fucking big those are?!
+For some reason git mangled the shit out of this but nothing is changed besides me changing MetaDataComponent to var. The relevant bit is SeenAllEnts above.
+HOLY FUCKING BLECH BATMAN 
+the changeling sucks out all your fluids! 
+Because these are only main jobs that are supposed to sit and fuck beside the cloner.
+-6+20 is 14 you dumb fucking idiot this is what american education system teaches
+srsly.. this is literally what my local clang made me do ... now travis hates it
+> by design then it would be better if self-treatment is not was added in general. Unrealistic things in the realistic mod looks ridiculous
+"I'm curious, does it shit itself if you just tried to read it without checking and skipping the first 8 bytes, if it's not a png?"
+This line seems like old ass debug output that we don't need so I removed it 
+"this is kinda shitcodey, use a normal loop without the goto tag things"
+damn you were faster :)
+why would anyone disable the cows? That's udderly ridiculous.
+how do you fuck up that badly?
+but this lack of understanding about how signals actually get called is at the root of all the damn issues in the first place.
+jesus christ what you're going to change the entire station to unsimulated turfs?
+"The line endings got fucked up on this file, which editor are you using?"
+if you are reviewing this you should get all the new shit here one second
+should probably be the _least_ common thing instead of 85% chance like holy crap 
+This is such a mess lol. We should combine the three interfaces into another interface and reference that one instead. 6 separate copies of `static` is just ridiculous.
+"Fixed. Damn you, copy/paste."
+"Oh jesus christ, thats a random bad that I did."
+:thinking: Damn. PR on hold until I resolve this gamebreaking issue some time tonight. EDIT: I forgot and went to bed without taking care of this. I'll get it tonight (16/05/2017).
+"Damn, is it really? That's a shame cuz it makes this harder. Maybe we use this fix for now and spend some hammock time thinking about a good abstraction for this. "
+"Damn, I'm sure that's it. "
+"Goddamn it, it's autoremoved."
+80 columns be damned.
+"Yeah, its a lousy default for anyone used to ... pretty much any programming language I can think of."
+"Hmm, damn :/ could you possible update Enigmatic Graves yourself and see if that helps? If not, I hope to get an update out tomorrow evening (~24 hours from now) with an updated version of Enigmatic Graves."
+"@mlaventure Crap, I pulled out the TODO..."
+I forgot to change this **shipper address**. (I'll share this in case there is ever such a moron as myself) 
+"Oh, darn. But please add a comment saying that, just on the line above."
+"so, apparently these guys no longer supply the source like before? wtf! http://drive5.com/muscle/older_versions.html Anyway, I'd make that a versionsuffix and generalize a bit the source_urls and files[0][0], too; Usual formatting comments apply... tia! "
+This actually works faster? What the fuck
+God I'm a fucking moron lmao
+The Gaymers guild appears to have become a party.
+"I believe you fucked up the default theme, because themed imports must be behind the theme class."
+oh god i did oh shit oh fuck hold on i need to make a big fix PR this is bad oh god
+this logic is so ridiculously complicated :(
+ontop of being hella sus i wonder if it would work as a grenade
+"Ah, I see how it is. Shitcode like this (the original mouse code) makes me wish there was some way to call the grandparent's `New()`, skipping the parent entirely..."
+"damn, should be `Current`"
+"Duplicate. This is a known issue. TLDR: The file driver is rubbish, but is fine for local testing."
+"""Why don't you piss shit bitch ass ass, you ass?"" "
+"This makes me think we need a no-nonsense `checkJs` mode, or that in `checkJs` we should error on clearly-bad behavior in JSDoc like this. (@sandersn)"
+add dark mode because faggot
+"fyi this message spams the hell out of you when you are working with emojis, suggest dropping it. Unrelated to this PR however."
+"Trying to revert my PR, you jerk."
+WHAT IS THAT WHAT THE FUCK IS THAT
+"alright fikou confirmed 1575 works, i guess i fucked up testing that one"
+I'm sure it's helpful. That doesn't change the fact that ten zombies committing ritual suicide on a rosebush is A: ridiculous and B: very much not intended behavior.
+"weird, rider wasn't showing it."
+"REPORT THIS IDIOT . Don't trust this gay, this re-tard trying stealing accounts with my fake account."
+"I don't think logging is appropriate here because the exception will do most of the ""oh crap""."
+Remove the block quote? It looks weird.
+Oh good heavens almighty.
+So pretty awful then? 
+these should be called something like `SPELL_SPECIALIZATION_DEFAULT` because macros are global and generic names suck
+"Example kinda sucks, will try to think of a different one that is relatively simple still"
+"as i have realized now, it has to be nullable or have a random default value. If it doesn't, then tests fail because it craps out when the component is added to an entity."
+"a better combat rune? no shit you do, blood boil is absurdly lethal."
+CLOSE THAT FUCKING QUOTES
+"Moving the *2 around shouldn't do shit, though?"
+balloon text aint runechat i just fucked up the name
+I am once again reminded this godawful script exists
+satanic evil and awful
+This is a lot worse than it used to be. weak_mod gets applied every tick but only gets removed once. Also... division ugh... disgusting
+World time is just tick counter from the serverstart It doesnt give a fuck about actual time of day or whatever 
+"Oh damn, just searched the json and src folders. Properly deleting stuff is hard."
+"+ for this. The load times this huge font file, for such small icons is ridiculous. The option to use your own icons and completely stop eicons loading seems like a no brainer."
+"Ah fuck, you're correct. "
+What the hell is this declaring anyway?
+"> the package management so rubbish.! same problem, agree"
+Related issues: #40772 #50155 God those custom scanner gates really suck.
+"TL;DR, race conditions are a bitch. When you do IO, just try to do the thing you want to do, and handle the errors if they happen."
+"I'm fucking banning you for delete soul, awful, 0/10"
+I do not care about the snowflake code's original function. It was bad and it needs to be sent to the hellscape. 
+"weakref vars should end in ``_ref``, so ``loaded_item_ref`` in this case."
+Fuck all of gamemode and mind code's formatting. Don't worry about this.
+They can actually just move past it because they're ghosts and incorporeal move doesn't give a shit; presumably this is for preventing closets/etc 
+"Damn this is magical, this is so nice"
+"> There's wacky failure on one of the Travis builders that I can't really understand... Looks odd indeed, I restarted that build to make sure it's a real issue."
+"Nothing else I can think of has a failure message when thrown, it's kinda weird; also it means someone can just spam this message with hotkeys. My suggestion would be to axe it."
+"Yes there is, i ju- F U C K. "
+"@canepan please forgive the silly bot, it was a bit clumsy lately..."
+"damn, I thought I removed that s already..."
+"Damn, It has definitely improved \U0001f62e "
+I've also screwed with the test a bit. Things fail around the midpoint of the resample.
+this shit aint brown and red for like 4 years
+It should be changed. It is kind of ridiculous now.
+you forgot a return and this is a shitty message 
+"Will do, It was fucking up the code before so I probably did the new lines wrong"
+And then shit will happen on species change. 
+"@robinrendle lol damn, wish I hadn't merged it yet"
+"There are still a bunch of shitty istype checks like this, but I dont think they're significant enough to be worth reworking"
+"Damn, reversed the conflict. Thanks @jdurgin "
+I'll fix the clippy nonsense
+Using an `m` prefix was confusing the hell out of me here as I was expecting it to be a member of this or another class... :rage: 
+"> a spinning 3D cube of eyes? Mentioning that might have been a mistake, depending on whether I find myself in the right mindset to create such an abomination."
+"Rather than having a `crappy` flag set a bunch of other things, why not just have a var that gives a multiplier or divisor to removal speed time?"
+"Damn it, I didn't proof read that part"
+I made the Moved() proc just to handle this kind of shit. And also to kill those terrible arg names which are 100% incorrect. 
+Who the fuck calls it a `House`? This some dune-ass harry potter shit now?
+oh haha wait fuck
+Something tells me his sister is Beelzebub...
+all other rubber rounds deal a small amount of brute. feels weird to make this the exception
+remove the fucking design datum its the thing that makes it printable not the item itself
+My mistake. It is a crappy energy monitor. It is reporting a decimal value using HEX. Idiots. (The people that made the energy monitor! I mean.... why use HEX to report a DEC value. Grrrrrrrrrrrrrrrrrrrrrrr. )
+"I originally wrote ""gotchu bitch"""
+"> Would it be ridiculous to keep NullRelation, but move the `return super unless @none` in there? It's a possibility yes, not sure if it really make the code more readable though."
+holy fuck it keeps happening
+"Damn I'm stupid, thanks. "
+"well by gosh darn... you are correct singkay, apparantly i had to change the DNS name of the virtual machine to something else and it started working... hmmm interesting but its working now, thanks guys! "
+"Argh, you're right. This sucks."
+> can't even customise the type of object it spawns > shit path name > no ability to set probabilitys bad 
+"oh, i didn't think about this case. sucks to have to deal with this, hrm"
+Wacky. Does a reboot of the phone affect things?
+yeah um why is lgray fucked up like that? 
+"It should lead to a compilation error normally, that's weird."
+damn skippy it should be.
+"really dude i didnt even make this frickin proc,,,"
+"""Honestly I've no fucking clue there"" - you got it :+1: :+1: :+1:. Goes to show why justifying every single suppress is a good thing (and I just found a violation of that elsewhere - whodunnit? me)"
+"indentation happens, but how the fuck and why are braceless ifs discouraged"
+You'd rather it fail silently if someone fucks up? That's retarded. 
+This bloody thing was what started my adding a tileset. 
+"Yup, that's some ugly code alright. "
+"If this exists it should be a strict downgrade, fireaxe bones are hellish enough as it is."
+ignore this i fucked up my merge
+I am fucking retarded
+"hardcoding a drone check is weird, you should probably just check that they have a mechanism with `BrainComponent` or something cuz zombies"
+"Damn you tabs, go away! "
+how do you plan to lock varedits without locking the entire flag entirely? (and dont lock it entirely damnit)
+"Right, damn copy paste."
+> changing charcoal to fix a problem here just load the fucker up on amatin instead you nerdlet 
+[dart-timeline.json.txt](https://github.com/flutter/engine/files/6864958/dart-timeline.json.txt) Uploaded as .txt to defeat github's ridiculous file extension checker
+"hellguns are way better than regular lasers, not because of the burns, not because they do 25% more damage, but because the lasers travel faster and make it way easier to hit people."
+"Having both seems like an abuse of the platform tag, and wheel filenames are getting a bit ridiculous. If this was on purpose upstream, it'd be nice to reconsider."
+"also, this means that plasmamen are now FUCKED, because they can't be tend wounds'd up into defib range- you HAVE to use synthflesh (or a bolt of healing) on them to bring them into defib range now"
+Your project pointing your users to your builds based on our nightlife\u2019s which we claim unstabile alpha and then to blame us for bad quality and to request that we should keep alpha stable because of your use case is simply ridiculous.
+"This logic here is very weird. The way it is coded right now, it will only use a forced height, if a forced width is given as well. "
+"this test is very nondescript. someone looking at this is going to WTF. there's no asserts on events of any kind, so what is it even doing?"
+lol PS: Please don't jam up our issue tracker with such inane nonsense.
+"Damn, forgot I filter out Nones even though I wrote it."
+"shitsec leaves defused bomb in armoury so smart syndie rearms it and saves tc, should make rearming a thing even the nuke has it"
+"OMG this is so weird \u2013 when I loaded this page for the previous comment dave was still assigned (by himself)!!!!!!!!! I restarted computer this morning, so this is just bizarre."
+Mack is a pansy that doesn't want to loot and pillage
+Disgustingly unatomic to the point that I am not sure if this is parody. Split this up.
+"You comment is baaaaackwards man. It sucks large items first, then smaller and smaller items until it hits max size and sucks everything. "
+"This is gross. I wish we didn't have to be so heavy handed, but `ValueFront` sucks."
+"Damn3d told me this image is ""parfait"" so unless you have any remarks I'll go for ""Normal""."
+of course i do... brain fart
+Finally someone closed my ridiculous request. :P This has been waiting here for a while.
+RIDICULOUS! But actually +1. This is currently slated for Milestone 3
+The build errors are just the usual Travis connectivity nonsense.
+"Ops, seems like I screwed this up while rebasing. "
+This was important! (why are mineral doors such shitty) 
+omgwtfnooblolgtfo commented out code commited!111 
+Using `<=` feels weird when the next line assign a 16bits value to it.
+That second one is beyond ridiculous.
+eww wtf. don't do this. ```bitfield & flag``` definitely NOT ```flag & bitfield```
+I'm so sorry. Those bug hunts really suck.
+"This is a fucking whitelist. Look at this monster, it even fucking uses the : operator. "
+Makes it look shit in the UI if I change it :(
+"The Dutch gang are cowboys. And katanas qdel projectiles they block. Even in the absolute lunatic internal logic you got, it's incorrect."
+Building from scratch yesterday had no issues on AWS. If this is the plan moving forward though thats ridiculous. Tf needs to be able to run on AWS.
+"Hmm that's weird, does this vary between compilers?"
+I'm going to beat you up if you keep suggesting ways this can go terribly wrong >:^(
+"God damn it, I thought I got rid of that typo. Sorry... "
+I need to update the whole drop_organs proc cause that shit broke everything
+who the fuck ruins their lasagna with aubergines?
+no pussy shit with unloaded guns allowed
+"You move first then the chair, so it collides. It sucks."
+"This will allow you to get crap past `/turf/unsimulated`, for example. Just check the turf's density, skip the `istype` check"
+why the fuck is this a chem reaction and not an on_turf_apply
+Damn this formatting looks ugly :D 
+"As someone that has worked on tracked vehicles for years, yes, they would tear up wooden flooring, carpets, grass, etc. I have no problem with any of that. Tracks fuck shit up. "
+this indentation looks wonky
+Please no more shitting up already overshitted default /mob type It can only work on living anyways no need for sillyness 
+"What are you smoking, gargleblaster is probably the most common drink and easy as hell to mix Even the dispensers are easy to reach"
+Previously in this implementation the stone mask did fuck all. Now it vampires you on equip.
+"It's ok, they can RIP next to `mesege` and various other levels of `shit?` and `ALL IS GOOD` that early contributors will remember fondly into the ages :P"
+"Fixed the typo, and also fixed a typo YOU made in the original comment, you fucking weenie."
+"Speaking of is_small, I still don't fucking understand why the proc ismonkey() was renamed to issmall(), because it is quite literally just used for monkeys. "
+This doesn't work and intendation is messed up
+Disgusting copypaste 
+Why the fuck is it even using :? It's already typecast. 
+"This sounds very ridiculous, I'm not sure if we really want it?"
+"this literally should not work you are spawning off the step() so, accordingly, you are setting this to TRUE and then just fucking setting it back to FALSE with no delay "
+LETS EAR GRANDMA!
+"Now formatted on linux with clang-format-10, seems to work. Ridiculous"
+Comments look better with C++.
+"I want to make this configurable. But damn, I wanna see this in the headset!"
+"Too little, it was 720 before and that was slow as hell. "
+also `cannot` over `can not`. English is weird sometimes XD
+that i can tell you @ExcessiveUseOfCobblestone why the fuck would I tell someone i watchlisted them they'll just point me out in appeals
+What the actual fuck? This should just be `access_card.access = get_all_accesses()` You should never directly create a job datum.
