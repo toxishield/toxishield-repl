@@ -76,10 +76,6 @@ To set up the project locally, follow these steps:
    git clone https://github.com/your-username/toxishield.git
    ```
 
-Workspace
-(rerun without)
-ToxiShield/ ├── browser-extension/ │ ├── .vscode/ │ ├── builds/ │ ├── public/ │ ├── src/ │ ├── .env │ ├── .eslintrc.cjs │ ├── index.html │ ├── package.json │ ├── README.md │ ├── tsconfig.app.json │ ├── tsconfig.json │ ├── tsconfig.node.json │ └── vite.config.ts ├── detoxifier-backend/ │ ├── .vscode/ │ ├── docs/ │ ├── src/ │ ├── .env │ ├── docker-compose.yml │ ├── Dockerfile │ └── README.md ├── detoxifier-fine-tuning/ ├── openai-detection-inference/ ├── openai-fine-tuning/ ├── parallel-dataset/ │ ├── data/ │ └── README.md ├── result-replication/ ├── toxicity-detection/ ├── Diagrams.tldr ├── LICENSE ├── README.md
-
 ```sh
 Navigate to the browser-extension directory and install dependencies:
 
