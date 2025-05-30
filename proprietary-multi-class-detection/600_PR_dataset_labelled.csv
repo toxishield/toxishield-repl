@@ -1,0 +1,601 @@
+id,text,final_label,final_binary_label
+2075611,Shut up and take my money \U0001f929,Threats:  Aggressive behavior or threatening another person or a community,1
+11262783,"That's bloody terrifying. Why rebind self instead of just iterating on `self.with_context(whatever)`?\n\nAlso semantics change, the old code used an empty/absent context, the new one just replaces the lang.\n",Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment,1
+48336,"@segiddins This works for me. If @colby-swandale is too busy to finish it, can you rebase it and fix the bool key thing?","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48416,11 commits is terrifying,Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment,1
+48443,Akshit pinged me offline and I meant to chime in earlier but just never got around to it. I might be able to setup a machine with NVDIMM. Can someone articulate what needs to be tested here?,None: Is not toxic,0
+48469,Any chance this gets pushed as a hotfix for the current Atom? Building the native `spellchecker` is a bit of pain..,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48478,"As hilarious as it was flying around space in a coat and a WOOP WOOP helmet, this was a long time coming.",None: Is not toxic,0
+48498,blood phobia just means you gonna scream 24/7 :^),"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+681537,oh my god you idiot I want you to fix the for loop formatting to\r\n\r\n# go by the guidelines I told you to read,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48509,"but indiana jones wouldn't lie to me, would he?\n","Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48516,"can you make it an actual death rattle, nobody dies with an ""OOF""",None: Is not toxic,0
+48521,"clone has a thrall and a meat abomination, brain has possess powers. revenants aren't picked from how you die",None: Is not toxic,0
+10489482,Frigging love you Niki. Seriously.,Flirtation: Unwanted sexual attention or flirtation,1
+48565,"duh , I missed the announcement I guess :)",None: Is not toxic,0
+48568,"emm, weird, indeed seems it resolves itself. @jreback",Others: Toxic but fits none of the above,1
+48572,"Eww, I forgot to check the platform, focusing on comparison to `trunk` where it's missing.","Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48639,"gotcha, i'm a total baby coder but i'll keep it in mind\n\nall players have to do is find a bedsheet (which, conveniently enough spawns on a bed) and put it on their back slot\n",None: Is not toxic,0
+48661,Helluva test. I had to look at it for a while before it oozed through. Nice job!\n,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48674,"Ho dude you know it's a copy and paste froom t411 provider. Sure it's works well but,sure they are a some unused things. If someone want tout optimize ,i fully agree\n",Others: Toxic but fits none of the above,1
+48686,"Honestly, this is for any round that gets wayyy too long and boring.","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48741,I pity any halloween vampires on station when these monster hunters arrive.\r\n\r\n(If they even work anymore),"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48744,I still say they should hit back stuff thrown at you instead of hitting people away. Being able to chain-stun people with walls is hilariously overpowered. \n,None: Is not toxic,0
+48751,I think this is a fair compromise and would be fine merging it. @ridiculousfish?,None: Is not toxic,0
+48779,I'd not mind that. At least it's not balls-to-the-wall insane.\n,Others: Toxic but fits none of the above,1
+48814,It seems the client setup got messed up. I'm looking.,Others: Toxic but fits none of the above,1
+48220,![image](https://user-images.githubusercontent.com/17778097/34700933-66cb0a8c-f49a-11e7-81be-0d373a5fd0fc.png)\r\njust to show you i'm not bullshitting it's PRODUCING some level of light,"Profanity: cursing, expletives, swearing",1
+48221,![image](https://user-images.githubusercontent.com/49783092/105276824-7cb50600-5ba2-11eb-9df0-ba2ab129a382.png)\r\n\r\nProof that it is a movement state and not a gosh darn duplicate.,"Profanity: cursing, expletives, swearing",1
+48222,Again I didn't break it  Are you fucking stupid lol  > merge your update into PR > buckling doesn't work  So you're basically saying you're denying the fact that you caused a bug because you're upset  10/10,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works"", ""Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment""]}",1
+48223,"Argumentum ad populum isn't a fucking fallacy when it's talking about a subjective experience of quality, or do you honestly believe that yours are the Only True Objective Ears?","Profanity: cursing, expletives, swearing",1
+48224,Commits 19 Holy shit,"Profanity: cursing, expletives, swearing",1
+48225,"Fiddliness will never be a deterrent to someone running around with a bunch of flashbangs, ever.",None: Is not toxic,0
+48226,"so that they retain their ambush-ness  nope, this is shit gameplay and 1 hit gg no re. they should at least require being adjecent (IE, stun baton)","Profanity: cursing, expletives, swearing",1
+48227,"you can kind of already do this in a roundabout, hard to manage way doesn't mean ""haha fuck yeah let's let borgs use pills same thing right >:)""","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+71438,Damn hippies.\n,"Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)",1
+48229,(jesus christ did my editor mess with me - apologies),"Profanity: cursing, expletives, swearing",1
+48230,"(The function that does the heavy lifting is about 40 lines of `nogil` Cython code, so it should land at about the same amount in C/C++, if it matters.)\n",None: Is not toxic,0
+48231,**THIS MUST BE THE WORK OF AN ENEMY\u300eSTAND\u300f...**,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48232,*autistic screeching because I have to resprite them all again* I have a headache. Lemme do this later.,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48233,"*GASP* Oh.. My... Gosh......\r\n\r\nCongratulations on seeing this through, this is tremendously exciting!!","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48234,"... You know, at some point, github fucked me over. In Visual Studio, this was just fine, wtf....\n","Profanity: cursing, expletives, swearing",1
+48235,...and i'm the one who causes drama over stupid shit.  you are fighting over how well hats fit.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48236,".38 Bullets should deal no damage, but instead inflict increasing levels of nicotine dependency in the target.\r\n\r\nShould also make the candycorn fedora require a powercell, shit's OP as fuck.","Profanity: cursing, expletives, swearing",1
+48237,.inspect looks ugly on logs. Any other ideas?\n,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48238,"/AND IT KEEPS GETTING DEEPER/ dammed be the day i asked for that, i love you.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Flirtation:  Unwanted sexual attention or flirtation""]}",1
+48239,/ping @thaJeztah he likes that stuff :stuck_out_tongue_closed_eyes: \n,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48240,:+1: Sweet. Here's to hoping that the font name doesn't change when it comes out of beta. :grimacing: \n,None: Is not toxic,0
+48241,:+1: take off your fucking internals to eat fuck,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works"", ""Threats:  Aggressive behavior or threatening another person or a community""]}",1
+48242,:-1: Stop nerfing goonchems you fat fuck,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)"", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48243,:-1: this sounds like a hilarious bug,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48244,":-1:\r\n\r\nHis Grace is specifically themed around chaplains. Keep it to the chaplain, idiot.","Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48245,":laughing: Holy shit you are fucking stupid. It is an extremely simple proc with a switch. Seriously, did you even look at the code? Next you'll tell me all switches are copypaste.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48246,"@81Denton that's just the regular github newline fuckery, ignore it, nothing changes on that line","Profanity: cursing, expletives, swearing",1
+48247,"@ACCount12 didn't read the pr    @Repukan not a terrible idea, but xenobiologists are already way too scared to spawn on hostile and the special trait of the mi-go isn't useful for combat, just fucking around","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48248,"@AdamElTablawy actually, I had this idea long before the dumb cat crap I did as an assistant","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48249,"@aks681 @kevintab95 @krishita30j if you have any thoughts about the above, please let me know. I've also checked and I'm pretty sure no story has a description of > 1000 chars in the main or test servers (at least currently).",None: Is not toxic,0
+48250,@Anonymous583 I'll look into more colors but I'd lock it to a few set ones to prevent people from pulling rainbow color shit on me,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)""]}",1
+48251,"@AnturK can you review this, you seem to know alot about antag datums n' shit","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48252,"@AnturK I literally have no idea what the fuck you are asking, the entire point of moving it was so it would be under the object, not mob/living, so it can operate on the object, not the mob","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48253,@arianya how are the 4 other computers relevant\r\n\r\njust assemble the fucking console you have parts out the ass if it gets sabotaged,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48254,"@Armhulen yes most frogs are not gay, sadly the one in our community is and he has set the standard.","Identity attack: Attacking a person's identity (e.g., race, religion, nationality, gender or sexual orientation)",1
+48255,@barbaricyawps got those cleaned up! :+1:,None: Is not toxic,0
+48256,@baw that's how long i can stand all this talk about derelict mobs that sit in the wizard's den,None: Is not toxic,0
+48257,"@Bawhoppen Considering that a single round is about 30 minutes to an hour, playing 2 rounds will already unlock the base jobs. time wise.\r\nHead of staff would be 3 to 6 rounds.\r\nHow the hell is this requiring 24/7 playtime?","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48258,@BeeSting12 except autistically screeching /didnt/ work because catgirls stayed.,Obscenity: Implicit or explicit reference to sexual activities,1
+48259,"@bergerhoffer Oh, yup. Vacation brain.","Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48260,"@blink1073 I mean ""shit"" in the sense of ""stuff"" LOL\n","{""choices"": [""Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)"", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48261,@bors: retry\r\n\r\n* good ol' travis troubles,None: Is not toxic,0
+48262,"@Cadair yes I know, what I meant is not that we should have them all, but by having one I could then look into it and learn how to make my own  (with all the wcsaxis craziness -  in the good way :-P )\n","Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48263,@clusterfack There's a difference between being in cryogenics and not in cryogenics you big nerd.\n,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48264,"@ComicIronic Okay, I'll fix it when I fix my shitty code, which will  have to happen tomorrow\n","Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48265,"@ComicIronic The way I've worked it out in my head should result in no issues, but don't hold me to it. I'll come to that issue when it comes.  You don't mind me bastardising its use though?",Others: Toxic but fits none of the above,1
+48266,"@CptWad Hide that shit, before skowron calls in a nuke from his submarine","Profanity: cursing, expletives, swearing",1
+48267,@crazy-canux I believe this would be under the `sqlserver_memory_clerks` measurement then.,None: Is not toxic,0
+48268,@Cyberboss aaaaaaaAAAAAAAAAAA FUCK,"Profanity: cursing, expletives, swearing",1
+48269,@Cyberboss hey i batted an eye when i had to jump through hoops to load runtimestation :^),None: Is not toxic,0
+48270,@Cyberboss i'm surprised you didn't get mad at /obj/structure/cable/proc/fuckcodestandards,"Profanity: cursing, expletives, swearing",1
+48271,"@daniel-beck I'm less familiar with the core workflow, what can @rodrigc do to get this sucker merged? It's pretty important for the FreeBSD project that Jenkins uses a fixed and updated JNA  \n","Profanity: cursing, expletives, swearing",1
+48272,@deathride58 wtf are u on about you can't just teleport places.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48273,@DeepDiver1975 WTF is that variant of netcat?! There's a _third_?!?!?\n\nThese UNIX guys really don't understand the meaning of consistent APIs and command line switches\n,"Profanity: cursing, expletives, swearing",1
+48274,"@dirk-thomas , thx. That tag is ridiculous. I'll delete it.\n","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48275,"@dmick ""oh, good"" or ""oh, god!"" ? ;-)","Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48276,"@DoctoreMad   if you saw a giant meteor near your face, wouldn't you be thinking ""OH GOD FUCK SHIT SHIT FUCK"" too?","Profanity: cursing, expletives, swearing",1
+48277,@duncathan what the point,None: Is not toxic,0
+48278,@Ecolli no offense but that sounds like someone who ate too much taco bell,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48279,@e-dard It does fail the build.,None: Is not toxic,0
+3324881,haha dude you need to spend less time on a programming and more time with women \U0001f923,Obscenity: Implicit or explicit reference to sexual activities,1
+48281,"@evilebottnawi Maybe, but I just was going to use more functions from there. :) E.g. [sortedIndexOf](https://lodash.com/docs#sortedIndexOf) to work with sorted arrays of tokens in #7161.",None: Is not toxic,0
+48282,"@evilebottnawi yes, Windows tests were always unstable for us on Appveyor as well. https://github.com/stylelint/stylelint/issues/4303",None: Is not toxic,0
+48283,@eviljeff all tests passing.,None: Is not toxic,0
+48284,@evilpie The docs are in the /en-US/docs/Web/API/ tree. That makes them Web API. Perhaps I don't understand what you mean?,None: Is not toxic,0
+48285,@ExcessiveUseOfCobblestone alright... stick this in a sloppy joe. i'm bout to dump some mf sprites here and there,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48286,@ExcessiveUseOfCobblestone the antag mood is there for the people that bitched about antags not caring about their conditions due to being trained killers or ecstatic zealots,"Profanity: cursing, expletives, swearing",1
+48287,@Exxion By that logic of 'being a block of ice' how the fuck would cryo work\n,"Profanity: cursing, expletives, swearing",1
+48288,"@facebook-github-bot shipit\n\n> Kindly let your LAWYERS know that I hate them and all of their kind for making the rest of us read such things.\n\nThis makes me sad though, the people on the legal team at fb are awesome.\n",Arrogance:  author imposes their view on others from a position of perceived authority or superiority,1
+48289,@fludd12 This messed up bed sprites.\r\n\r\nYou probably used color swap tool which applies to whole .dmi.,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48290,@Fox-McCloud  You silly fox :p,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48291,"@freak4pc I think there were probably attempts, but feel free to give it a go :)",None: Is not toxic,0
+48292,@freakomonk I was waiting for you to add them to the other reactive base classes.,Others: Toxic but fits none of the above,1
+48293,"@FudgePucker I did, see  -upped pressure damage as space is no longer cold.",None: Is not toxic,0
+48294,"@gene1wood Travis isn't returning the completed results for the testing, when this happens I usually  have to close the PR and re-open, it's a weird bug with Travis.",Others: Toxic but fits none of the above,1
+48295,@HarshitOnGitHub could you send a backport to release/v1.7?,None: Is not toxic,0
+48296,@hornygranny Yeah I can do a simple prob for adding to the dirt var,Others: Toxic but fits none of the above,1
+48297,@Iamgoofball Ah shit I should read the linked prs. My bad.,Others: Toxic but fits none of the above,1
+48298,"@Iamgoofball GOAP can be implemented in ECS, Im failing to see how the fuck you can say that AI behavior pattern is better than programming pattern. ECS on a lower level than GOAP.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48299,@iamgoofball I want you to know how much I hate you,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48300,"@Iamgoofball the scratch clothes are snazzy as heck, i'm not adding troll horns or zodiac shirts","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48301,@Imagebard feck off,"Profanity: cursing, expletives, swearing",1
+48302,"@indutny dammit, i knew i should've cmd+f'd. sorry about that.","Profanity: cursing, expletives, swearing",1
+48303,@ishitarb5 Any update on this PR?,None: Is not toxic,0
+48304,@ishitbyabullet if that's the case this is just fine,None: Is not toxic,0
+48305,"@istarkov Damn, yeah you're right, that is annoying. If you open another issue for it I can take a look. Thanks!","Profanity: cursing, expletives, swearing",1
+48306,@jimfb The public facing version of this looks a bit messed up\nhttps://facebook.github.io/react/docs/test-utils.html\n\nWhat the heck?\n,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48307,@JJRcop my point being the he could be actually be doing something with his time as opposed to making 10 shit PRs in the span of 30 seconds,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment""]}",1
+48308,@kevinz000 @Firecage @dannno AUSOPS IS HERE AND GAVE GOOF  a shitton of actually good sprites i no longer need to do ths thank you and goodbye,"Profanity: cursing, expletives, swearing",1
+48309,@kevinz000 yeah this has it's downsides and upsides:    * Pain in the ass to set up  * Deals rad damage to people that get hit by the particles  * Blob can easily destroy it if it gets close enough,"Profanity: cursing, expletives, swearing",1
+48310,"@kikuyuta, @marocchino, @starfish719 is this PR in a state that we can merge it? I hate for anyone's hard work to go to waste.",Arrogance:  author imposes their view on others from a position of perceived authority or superiority,1
+48311,"@kingofkosmos I don't think these sprites rotate with the walls, at least not on hippie (which has the new sprites, too)","Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)",1
+48312,@kshitij12345 Can you rebase with the latest master and then this PR will be good to go :),None: Is not toxic,0
+48313,@Leo-PL\r\n\r\nCould You make last test? I merged dtsi into dts. Previous dts was ugly.,"Insult: Insult: Insulting another person, person's relatives, or their works",1
+48314,"@m4b Squashing commits is a destructive operation (it destroys history), so it would be terrible if it was done automatically.",Others: Toxic but fits none of the above,1
+48315,@MadmanMartian ruining my clickbait title is rude,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48316,@Magikarpet \r\nthis but literally unironically somebody fucking code this we actually don't need medical doctors,"Profanity: cursing, expletives, swearing",1
+48317,"@mattklein123 it super sucks you can't use the GitHub UI to enforce signed-off-by, so you have to use a client (been working with GitHub to enable this via their web ui but no dice yet)","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48318,@Miauw62 please tell me if I fucked anything up,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48320,@minecast You've got tabs in the code.  Python doesn't like tabs (especially mixed with spaces) - that's going to cause things to freak out.  You'll need to replace the tabs here with spaces.\n,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48321,"@MorrisJobke yupp, I already scheduled it for tomorrow :)\n",None: Is not toxic,0
+48322,@nasthagiri: Discovery has a lot of nasty flaky tests that I think the team just ignores and reruns.  I may start the flaky test process on some of them.  We'll see.,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48323,@nicbn there's a chance the few people that use the hud icon will go mad and come shitpost in this PR so if I change the hud like that it will probably be in a second PR to avoid a huge bikeshed argument in this PR.,"Profanity: cursing, expletives, swearing",1
+48324,@nigglywiggly sprite better ones then nerd,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48325,@NigglyWiggly\n\nLiterally unfun mechanic toxic to gameplay.\n\n:^)\n,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48326,@optimumtact I dunno future generations might see the commented code and go wow virus carriers was a cool feature I'm going to improve on it and readd it instead of making it a bad 5% prob that just fucks up disease transfers!,"Profanity: cursing, expletives, swearing",1
+48327,"@Pilchie if we're :ok: with the occasional `msbuild` OOM in this branch, I could undo the Arcade and `-nobl` part of this PR. Let me know&hellip;",None: Is not toxic,0
+48328,@PJB3005 no  want talk about power creep and am listing shit that is power creep all i get is insulted by some one who cant balance one thing for shit,"Profanity: cursing, expletives, swearing",1
+48329,"@PKPenguin321 did I mention it makes you retarded as fuck? as in, the longer it's in you, the more brain damage it causes? it also makes mannitol metabolize MUCH faster","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48330,@Qustinnus The clown car spews out a ton of space lube!/span>/span>\r\n\r\nSaw this in the chat today does this PR fix that?,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48331,@Raumfahrer Yeah but that gives everything a disgusting red tint. I tried fiddling with it for some time.,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48332,@Repukan yes but it's hard to see if someone's carrying an emag unless they're actively emagging shit.,"Profanity: cursing, expletives, swearing",1
+48333,"@rishit-microsoft build is failing, please check \r\n",None: Is not toxic,0
+48335,@sathieu - I fixed the issue you have here. It seems Git messed up when you rebased your changes with latest `2018.3` branch.\r\n\r\nI've created a PR to your PR https://github.com/sathieu/salt/pull/1 :smile:,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48337,"@Shan ;-) Good thing this is a PR and did not go directly into Core. We hit the toxic Lazy<> yesterday and anytime anything tried to clear the cache, it would fail and throw. Nasty. But these are pretty tricky things.\n",Others: Toxic but fits none of the above,1
+48338,"@sharpie yes, I need to set the right prefix for kde apps, if not, the apps doesn't work without starting those from the shell and setting $KDEDIRS var, that sucks :S.\n","Profanity: cursing, expletives, swearing",1
+48339,@ShizCalev freon is the spawn of satan which is ironic considering it's literally just ice,None: Is not toxic,0
+48340,@Tacolizard your demands are too saturated shut up!,Threats:  Aggressive behavior or threatening another person or a community,1
+48341,@thaJeztah :person_frowning: darn...that should do it. author LGTM\n,"Profanity: cursing, expletives, swearing",1
+48342,"@thecrudge \U0001f44b Prow gets cranky if you include GitHub magic words (""update"") in commit messages. Please amend and/or rebase as needed so we can proceed. \U0001f44d",Others: Toxic but fits none of the above,1
+48343,@TheEliminator16  you know what else is horrible? not turning up to a pre-arranged game of EU4,Others: Toxic but fits none of the above,1
+48344,"@TheFriggenSawbones Just deleting three files is going to cause a bunch of issues, that code isn't 100 % modular. For that matter, even the modules aren't",None: Is not toxic,0
+48345,"@thockin needs another rebase, by the looks of things.",None: Is not toxic,0
+48346,"@wariano its related to contact point computation, thats a totally different issue and affects stuff like trying to charge sindragosa while in demonic form (You'll get flying to her head, pretty funny)\n","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48347,@Wilchenx you're the one posting shit,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48348,"@Xhuis I didn't come up with the idea, I ripped the sprites STRAIGHT from Paradise","Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48349,@Xhuis you'd be surprised how long it takes to get a dumbass to stand next to the summon rune,"Profanity: cursing, expletives, swearing",1
+48350,@xsawyerx Because I'm a doofus. That's why.  >.<\n,"Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48351,@xu-cheng It's embedded inside binaries so you might struggle :sob: \n,None: Is not toxic,0
+48352,"@zxaber i swear you wake up with salt in your urethra every day. this game is full of references, a lot of which might not be understood. It's a game for an imageboard community, it has obscure references, get over it.","Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48353,\r\n\r\n There's no way this compiles I'm gonna laugh so hard\r\n\r\nim a idiot can you explain what ive done wrong,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48354,\U0001f44e Stop fucking with speed cloning,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48355,^^    though yeah these guys are boring as hell,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48356,"_holds back and waves cane_ You furrys are ruining our station. Back in my day, we had to run uphill both ways through the plasma between Ian and Poly and we were grateful. (TBH, I don't play so my opinion doesn't matter.)\n",None: Is not toxic,0
+48357,``` <Daemon404> im supposed to maintain it * Daemon404 stares at his lack of maintaining <Daemon404> fucks given = 0 ```  So much for that...,"Profanity: cursing, expletives, swearing",1
+48358,"`heightIsNull` feels a little ugly.\r\n\r\n/cc @GaryQian \r\n/cc @HansMuller, who has recently thought a lot about null values and Themes.",Others: Toxic but fits none of the above,1
+48359,~~oh man... what an unfortunate turn to this friday~~\t\r\n\r\nScratch that! You got it \U0001f64c,Others: Toxic but fits none of the above,1
+48360,xp was one ugly bitch from the start and now she is old as well.,"Profanity: cursing, expletives, swearing",1
+48361,"<b>New Changes</b>    Rather than it making all spells on constructs start out uncharged, now it is just the artificer, when it's not hell rising.",Others: Toxic but fits none of the above,1
+48362,> \r\n> \r\n> I hate the man who slept in entered\r\n\r\ni hate the man who put waitfor = FALSE in throw_atom(),"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48363,> \r\n> \r\n> Shoutout to monkey + bedsheets clipping halfway down because they're cut for humans\r\n\r\nA fuckton of other items weren't properly sprited to fit monkeys or armless mobs. Blame c*ders.,"Profanity: cursing, expletives, swearing",1
+48364,"> > Of the choices you gave, org-du seems like the most descriptive and least misleading. :)\r\n> \r\n> Aw, man. That hurts: https://github.com/novoid/org-du\r\n\r\nOops, I forgot about that.  :)","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48365,> Acknowledge that the vote wasn't entirely singulo shitposters > ARE YOU SCHIZOPHRENIC??  Jesus dude why are you even here still,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48366,> Added TF2 Victory sound\n\nWhy did you do that\n\nAlso they're all so fucking loud jesus\n,"Profanity: cursing, expletives, swearing",1
+48367,"> Apparently the autotest suite sucks, because this was the first command I issues:\r\n\r\nwith that setup, LASTLOG.TXT containing 20 and only logs 3 and 4, what is the correct result to display in a list?\r\n","Profanity: cursing, expletives, swearing",1
+48368,"> bit too much for april fools, this is the same as Kor's sniper rifle thing and it was funny for about 2 nanoseconds\r\n\r\nsolution: start everyone with a deep fried gun to multiply AMERICA","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48369,> Bruh get me outta this whack ass crystal prism\r\n\r\nIf I update it I might add Tupac as one of the High Security prisoners lmao,"Profanity: cursing, expletives, swearing",1
+48370,"> but in-game racism is encouraged\r\n\r\nYes but this also leads to confusion for sec cause ive heard multiple times ""Wtf is a charge six"" Then ""Oh its a lizard""","Profanity: cursing, expletives, swearing",1
+48371,> Can you justify the reason why you removed the grinding/injecting step for the steelcap?    Mostly to piss off ma44.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48372,> Can you please upload this toolchains to PlatformIO registry?\r\n> THX!\r\n\r\nIt takes a while. My upload speed to their registry is horrible.,"Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48373,> closing a PR for purely arbitrary reasons\n\nThat's awful!\n,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48374,"> Combat banana peels. Throw that bitch in front of the escapee, they'll be caught soon after.\r\n\r\nYeah and have security removed for being lrp _sad honks_","Profanity: cursing, expletives, swearing",1
+48375,> Credit for original author?\r\n\r\nstill setting up the PR and changelog itself. That comes after actually making this shit work.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment""]}",1
+48376,> did you mess it up with a force push again\r\n\r\nseems like this whole pr is about messing things up,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48377,> DME fuckup again  god damn this shit man,"Profanity: cursing, expletives, swearing",1
+48378,> echo Yii::app()->getComponent('test')->prop1; // echoes 1 <- WTF ? Dont you think? ;-)\n\nSure thing. I prefer to ignore the wrong behaviors at all. :-)\n,"Profanity: cursing, expletives, swearing",1
+48379,> Fuck phone misclick\r\n\r\nbye bye issue jannie,"Profanity: cursing, expletives, swearing",1
+48380,> Funny how I messed this up\r\n\r\nNot as funny as me misspelling tomato in the branch name and acting like I meant to. \U0001f648,"Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48381,"> Have you considered Arcane Barrage instead?    That would make sense.  Would people like it better if instead we changed Fireball to be more like the devil's hellfire spell, as one commenter suggested?",None: Is not toxic,0
+48382,> holy shit just put this dumb race in the bin already.\r\n\r\nPeople SOUL spam every fucking year whenever this monstrosity is mentioned.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48383,> I don't think you should be losing limbs because you got hit by an explosion so weak it didnt even scorch the floor\n\nFirecrackers/fireworks irl do this tho\n,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48384,> I had a nightmare last night that shadowflame forced cultists to be immune to drag slowdowns\r\n\r\nI'm still laughing about this,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48385,"> It doesn't, it's just not mapmerged at all so the diff is fucked up.\r\n\r\nI'm new at this github PR thing so would you mind explaining what mapmerging entails?","Profanity: cursing, expletives, swearing",1
+48386,> It would be silly if you didn't process chems when your blood and stomach acid is fucking solid\n,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48387,> janitor can get 20 syndie soaps  Slippery little shit,"Profanity: cursing, expletives, swearing",1
+48388,> liking horrible shitganronpa garbo  you deserve it,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48389,> Love the sprites for it riding on your head.\r\n\r\nAbsolutely\r\n\r\n> needs to make the funny moth sound\r\n\r\nIt's coming!,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48390,> may be someone can implement interlaced/checkerboard with same way as the directx does through shaders\n\nthis is the way to go\n\n@da-anda only because a ugly hack is already around does not mean it should be extended.\n,Others: Toxic but fits none of the above,1
+48391,"> mrp has an annoying subculture attached to it when can remove it\r\n\r\nDespite everything, he has a point","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48392,> oh yeah and smelters are spammable so you can go through an entire stack of ore smelted in seconds\r\n\r\noh fuck,"Profanity: cursing, expletives, swearing",1
+48393,"> Please use rebase instead of adding a merge commit to your PR. :slightly_smiling_face:\r\n\r\nI just had to try the Github merge conflict tool :sob: \r\nAll fixed now, and CI passing.","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48394,> someone was working on splitting up the man pages\r\n\r\nAfaik that someone is @overhacked  ;),"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48395,> That doesn't mean that we can't make it less shit.\r\n\r\nAutoburger is bad because people are incapable of not being fucking apes and destroying it immediately because they're mad they got turned into a borg.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48396,> that's a nice comparison that means fuckall > HoS ninja apologists really think this,"Profanity: cursing, expletives, swearing",1
+48397,> That's weird. Solo5 0.6.0+ always uses -std=c11.\r\n\r\napparently not :-),Others: Toxic but fits none of the above,1
+48398,"> the fire axe in cabinet looks like its just sticking out a bit.\r\n\r\no shit didn't even notice that, give me a second.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48399,> The whitespace after `function` is ugly to me here.\r\n\r\nThat is not an argument and it's already have been decided.. Let's not make circles again and again.,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48400,> This broke from #55296\r\n\r\nWow they multiply it that\u2019s a bullshit amount of meatballs,"Profanity: cursing, expletives, swearing",1
+48401,"> time to bring back donutstation\r\n\r\nThe slow diagonal movement was not the reason donutstation sucked, my guy.","Profanity: cursing, expletives, swearing",1
+48402,> What about the Arena? It's horrid to deal with.\r\n\r\nbro you would see it more often if it was emag and not kill bubblegum,Others: Toxic but fits none of the above,1
+48403,"> With ""make training"" done first, it gets further, but then bitches ...\r\n\r\nDo you have the `test/` directory with the `test` submodule? If not, run `git submodule update --init test`.","Profanity: cursing, expletives, swearing",1
+48404,> You're evil :P\n\nSomeone has to be the unit test bad guy. :)\n,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48405,>caring about the fart fetishist    Who cares? Im sure we have at least one person who gets off to gore. Remove gibs when? Remove being able to be barefoot when?,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48406,">code maintence perspective  I'm sorry, you don't appear to be the dedicated code janitor, nor do you appear to be a maintainer.      You appear to be writing unsubstantiated bullshit, would you like to turn on ALL CAPS?","Profanity: cursing, expletives, swearing",1
+48407,>I'd rather have that fluff message gone than have nicotine taste like smoke\r\n\r\n...Why...?,Others: Toxic but fits none of the above,1
+48408,>nerfing potato batteries because of a golfball fuckup\r\n\r\nhm,"Profanity: cursing, expletives, swearing",1
+48409,>tesla no longer explodes shit\r\n\r\nwhat does the tesla even do now besides roam hallways and shock people,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48410,>Tfw github tells you to review out of date shit,"Profanity: cursing, expletives, swearing",1
+48411,>Unironically wanting to bring the bullshit that perpetuates meta cliques in Bay and Paradise\r\n\r\nGoof was right,"Profanity: cursing, expletives, swearing",1
+48412,">what if we gave R&D something they have no business having because they're not already where every other thing goes\r\n\r\nYeah, naw, fuck that.  Why would you even have to research that anyways?","Profanity: cursing, expletives, swearing",1
+48413,">You're going for a regular checkup when you hear screams of agony coming from the surgery room next door\r\n\r\nFinally, medbay will not only look like a bloody psycho hospital, but sound like one too","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48414,-1 make the engineers have to rebuild one more thing if RND explodes goddamnit i don't need u combining it in to 1\r\nif we have 2 devices then engineers have more to rebiuld ok\r\nit mak people lazy,"Profanity: cursing, expletives, swearing",1
+48415,"-1\n\nJust on the fact that ""it runs on my machine"" is the single most horrible reason to justify working software.\n",Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment,1
+48417,3 minutes is a significant amount of time    Think of how much shit you can do in 3 minutes,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48418,"30 % chance. That, and it fucks any person it's used on big time. If you're lucky it won't be single use","Profanity: cursing, expletives, swearing",1
+48419,668d3c0  Merged master into branch (I messed up commit message) \r\n,"Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48420,99% of wizards just blow shit up til they get gang raped by greytide...,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Obscenity:  Implicit or explicit reference to sexual activities""]}",1
+48421,A drawback should be that brain damage causes your head to just fucking explode and then it offers a ghost to take over your body,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48422,"a) nobody metagames/powergames with suit sensors anymore b) this makes medical doctor a pain in the ass and even less likely to look at suit sensors  Tell me, now that you know this, what's the real value for this feature?","Profanity: cursing, expletives, swearing",1
+48423,According to @HarshitOnGitHub this will also address #8475,None: Is not toxic,0
+48424,"Actually fuck it, Kor said maybe to make an admin one that's indestructable. Here we go bois","Profanity: cursing, expletives, swearing",1
+48425,actually get this i'm just going to stop because i seem to have completely fucked it up,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48426,Actually I hate this version because of the commit,Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment,1
+48427,actually screw it let me just rewrite that proc to reduce repetition,"Profanity: cursing, expletives, swearing",1
+48428,actually thinking about it granters would work horrible for languages    @CosmicScientist ABORT ABORT,Others: Toxic but fits none of the above,1
+48429,actually this code was an unholy yog-hippie hybrid,"Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)",1
+48430,"Actually whatever on this, I'll probably have to rework some shit on notify_ghost() to make my idea work and it's not really worth to do right now.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48431,Added a few more variants to the testcase just to be really anal.\nAnd rebased.\n,"Profanity: cursing, expletives, swearing",1
+48432,admin only for now please giving every department cheap infinite heals is silly,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48433,"After discussing things offline with Alwin I'm fine with not to introduce a separate cpp folder and to put the C-API files into a folder called ""c-api"", for the sake of getting things done. ;-)",None: Is not toxic,0
+48434,"ah crap, i should have [c.i] skipped the last commits, oh well...\n","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48435,Ah damn... So many missed merges :frowning: \n,"Profanity: cursing, expletives, swearing",1
+48436,"Ah fuck, those debug files  Give me a moment","Profanity: cursing, expletives, swearing",1
+48437,Ah shit - I forgot about this PR sorry. @balloob asked me to make some changes in the way we detect zones so this no longer makes sense. I'll create a new PR to bring it in line with the functionality.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48438,"Ah, in http. Darn.\n",Others: Toxic but fits none of the above,1
+48439,"Ah, right, stupid.  We need to keep the previous version of configs around until PR for standard sequence is in place.  Fixing...\n","Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48440,"Ah, the Western Gunslinger doesn't like his Cattleman shrinking. Thought it'd be the derringer being too small.",Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment,1
+48441,AH\r\n\r\nHA\r\n\r\nHA\r\n\r\nHA\r\nHA\r\nfuck,"Profanity: cursing, expletives, swearing",1
+48442,"Ahh, you did \r\n> When you build with numpy.distutils (deprecated), then ...",None: Is not toxic,0
+48444,all kevinz's shitcode im an innocent man and my riding datum is golden fuckg,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48445,"All right, I'll keep that in mind.\n\nDunno why previous PR went apeshit though, this is absolutely the same code and absolutely the same branch as the last one.\n","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment""]}",1
+48446,"all those issues are either 1. super fucking old and no longer exist, or 2. issues with a since-refactored system\r\n\r\nno one's going to bother closing them manually","Profanity: cursing, expletives, swearing",1
+48447,allow them to peck moth and fuck them up,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Threats:  Aggressive behavior or threatening another person or a community""]}",1
+48448,almost at a month guys! derelict pr ftw!!!!,Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment,1
+48449,alright you hate germans i get it.,"Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)",1
+48450,"Alright, just so I'm 100% sure, this isn't adding the chems, right? If so, sounds neat, but let's test merge because fuck\r\n\r\nAlso the teleportation chem does sound kinda cool...","Profanity: cursing, expletives, swearing",1
+48451,Also cavity implanted time stopping grenades sound cool as hell I didnt even think of that.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48452,Also have we mentioned how requiring people to use the mancrowave will fuck over people self-ejecting themselves from cryo due to the WILD RIDE\n,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Obscenity:  Implicit or explicit reference to sexual activities""]}",1
+48453,Also HOW THE FUCK IS THE MANCROWAVE NOT GOING TO FUCK OVER PEOPLE WHO SELF EJECT FROM CRYO\n,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Obscenity:  Implicit or explicit reference to sexual activities""]}",1
+48454,also i will hunt down any retard that still posts about *scream being abused.,Threats:  Aggressive behavior or threatening another person or a community,1
+48455,Also I'm 90% sure I'd break my PR if I tried to add a new dmi I really am retarded,"Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48456,"also the mask sprite is beyond horrid, i might have something that could do better, i\u2019ll send you it later",Others: Toxic but fits none of the above,1
+48457,Also this going to runtime to hell on golems and other gender neutral species.\n,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48458,Also what the shit I could have swore i made those gunlight sprites bigger than they are now,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48459,"also, it was raising by 1 before so you guys are luck-ay it used to be lols of lethal",None: Is not toxic,0
+48460,Although at some point we need to move away from viro being a job that adds yet another avenue to heal your wounds when it's already piss easy to do,Although at some point we need to move away from viro being a job that adds yet another avenue to heal your wounds when it's already piss easy to do,1
+48461,"and also no the best mobs don't spawn from that pool anyways, the nonhostile pool has headslugs and deathbolt carps. also has watchers and fugu, all in nonhostile.",None: Is not toxic,0
+48462,"And apologies for the need for many ""please squash"" and ""please test""s, I'm too used to making ""fuck shit forgot to test"" commits for my project.\n","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48463,and my balls really do itch,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48464,And such a test might be viable if you separated out the shit people want from the shit people didn't want using ATOMIC PRs\n,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48465,and that FUCKIN BRANCH NAME\n,"Profanity: cursing, expletives, swearing",1
+48466,"and this case, its not even goof","Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48467,-angry grunting noises-,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48468,Another shippable flake.  I kicked her again.,Threats:  Aggressive behavior or threatening another person or a community,1
+48470,anyone who downvotes this is biased in rnd's favor or loves getting red lasers up their bums\n,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48471,Anything blocking this?  I hope not to get caught in rebase hell.,Others: Toxic but fits none of the above,1
+48472,Araneus is shit and generic as hell I think steely is an acceptable name,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Arrogance:  author imposes their view on others from a position of perceived authority or superiority""]}",1
+48473,Aren't you that guy I've banned like 30 times,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48474,Argh stupid X11 defining `None`. I'll fix it ASAP.,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48475,"Argh, I missed it too. It's the wrong way around indeed. I was surprised that morph would be involved in this many issues...\n","Profanity: cursing, expletives, swearing",1
+48476,"Armhulen, i didn't make the sprites, Fury, a hippie sprite did.","Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)",1
+48477,"Arrgh I once again messed up the rebase, the pull request apparently gets closed and can't be reopened when I delete the branch.\n","Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48479,"As Medical Assistant is quite a significant bionic on its own, and the PR has fallen into conflict hell, I'll be closing this and re-opening some of its changes shortly in different ones.",Others: Toxic but fits none of the above,1
+48480,"As the person who originally removed telesci, it was removed for being overpowered as fuck with no real way to fix it short of completely preventing it from working on the station z level","Profanity: cursing, expletives, swearing",1
+48481,ash walkers are kobolds already. annoying assholes\n,"Profanity: cursing, expletives, swearing",1
+48482,aw fuck me I liked the golden sprites  goofball when they turn down your golden tools pr you have to make diamond tool pr,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48483,aw what? why not? We've had code jokes in the past. Take a look at the ban hammer.,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48484,Awesome finding! LGTM\n\nPS. Damn intermittent Travis failure. #1188\n,"Profanity: cursing, expletives, swearing",1
+48485,"awful PR, bad, do not merge","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48486,Aww but I _liked_ `<br />` (lol).,None: Is not toxic,0
+48487,"aww muffin, did you die in one of the extremely rare rounds where someone has both the knowledge and the means to do this?","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48488,Bar shutters look awful. What a shame.,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48489,"Based chicken does it again\n\nFucking always test your shit, Dylan.\n","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48490,Because it was fucking irritating that you couldn't eat through your clown/mime mask before so the cover mouth flag was simply removed,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48491,Because they're the only item in the game that has a visible message that's spammable and limiting how fast you can open and close a zippo/turn on a lighter just to preserve a stupid couple of messages is retarded,"Insult: Insult: Insulting another person, person's relatives, or their works",1
+48492,"Because we have different styles of boots with different attributes.\n\nE: whatever, that's less likely to piss people off anyway.\n\nn-not that i care what other people think!!\n","Profanity: cursing, expletives, swearing",1
+48493,before anyone says anything about balance i just wanted to say this is fucking awesome,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48494,Besides that epic pr keep it up gamer,None: Is not toxic,0
+48495,"big swarmer nerf, which is a plus because they're side antags and obnoxious!","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48496,black vest looks ugly as fuck,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48497,Blast. Okay. I can probably get away without using Perl regexes. :thinking:,None: Is not toxic,0
+48499,Bloody nice PR there @Jawshy!\r\n\r\nSorry.,"Profanity: cursing, expletives, swearing",1
+48500,Box is the best map who fucking cares,"Profanity: cursing, expletives, swearing",1
+48501,Breaking the gun for firing *certain* ammotypes is really fucking stupid.\r\nJust make it not fit at all.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48502,"Bro I want washing machine stuff to stay, but fuck spray can shit (and eating crayons). I\u2019m sick and tired of seeing the same players do that shit.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48503,Broken rewind sucks !!111 :-)\n,"Profanity: cursing, expletives, swearing",1
+48504,bruh this is an awful hack,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48506,Bunch of networking stuff.  Is the new docker infra trying to save us from ourselves by not allowing networking?\n,None: Is not toxic,0
+48507,But dude it's a fucking gas giant\r\nWe could use it for other features like gas mining or something,"Profanity: cursing, expletives, swearing",1
+48508,But i like the changeling one even though it will scare the shit out of SOME PEOPLE,"Profanity: cursing, expletives, swearing",1
+48510,but then how the fuck do you explain making a bunsen burner out of a circuitboard and machine parts?,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48511,but... are they gay?,"Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)",1
+48512,Can somebody explain to me why layers use different icons bloating shit up instead of pixel offsets?,"Profanity: cursing, expletives, swearing",1
+48513,can u make the tray fart miasma,"Profanity: cursing, expletives, swearing",1
+48514,can we have mutation toxins conflict and turn you into a slushy mess of ??,Others: Toxic but fits none of the above,1
+48515,"can you actually post in your PR what the fuck your PR does? You're adding a reagent made from alcohol in a toilet to make a free mood booster, so put that in the description.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment""]}",1
+48517,Can you make rnd database not melt in a fire now? Losing saved research because of fires sucks,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment""]}",1
+48518,"Careful, being a catboy won't save you from ausops rule 0'ing you for troll PRs.","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48519,cc @pietroalbini @Mark-Simulacrum Highfive is being silly.,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48520,Chinstrap looks weird as fuck when you have a syndie mask equipped and if anything makes them look MORE like bike helmets. I added a black visor.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48522,Closed after it has been pretty much confirmed it won't be unfucked  I'll try to break it down into smaller parts and get it pulled gradually. I will try to get it done soonish,"Profanity: cursing, expletives, swearing",1
+48523,"Closing in favor of a different PR, messed up some Git thing.","Self deprecation: Self-deprecating humor, and jokes and puns with profanities",1
+48524,"Closing, this issue is a total nonsense.\n","Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48526,"cool, but playing as a harvester is pretty shitty too, do you think you can fix that?","Profanity: cursing, expletives, swearing",1
+48527,"cool, hopefully we can now kill all those shitty uniform recolors.","Profanity: cursing, expletives, swearing",1
+48528,"Could always make it so that toxic comp drains a shitton of hunger, enough so that weight even or the fat symptom can't stop the nutriment, and that it can't convert damage to tox if you're out of nutriment.\n",None: Is not toxic,0
+48529,"couldn't you just use the mute flag rather than adding a hardcoded system :unamused:  I see procs like this in a lot of code when I try to refactor stuff, and they are a pain in the ass.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment""]}",1
+48530,Crap old compilers :-)\nFixed.\n,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48531,"Crap, didn't change the target branch. Closing\n","Profanity: cursing, expletives, swearing",1
+48532,"Crap, messed up the POM.\n","Profanity: cursing, expletives, swearing",1
+48533,"Crap, not again. Seems like you knew about the conveyors already, too. Hope that's my last Useless issue","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48534,"Crap, not again.\nSeems like you knew about the conveyors already, too. Hope that's my last Useless issue\n","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48535,Cryo is a big tube with Indistinguishable-From-Magic Brand Future Technology\u2122 whereas just sitting on the god damn floor is just sitting on the god damn floor\nHappy?\n,"Profanity: cursing, expletives, swearing",1
+48536,Curse you Plosky\r\nI'll fix it tonight probably,"Profanity: cursing, expletives, swearing",1
+48537,DAKIMURAS? THE FUCK IS THIS? PLEASE FIX THE NAME OF THIS PR IMMEDIATELY OH GOD,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment""]}",1
+48538,damn i messed up hard this time,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48539,Damn it. The last commit wasn't supposed to go here. I wanted to open a new PR for that. Could someone link me a resource on how to achieve that?\n,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48540,Damn lol that was me: `assets_test.go:52: asset init-doc/quick-start: vcs and embedded data isnt equal`,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48541,"Damn you sure showed us, how will we move on without the not-fetish content that is lockable schoolgirl uniforms from Girly Station? Hate to say this but oranges just got btfo","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48542,"Damn, coders found out the stealth buff...","Profanity: cursing, expletives, swearing",1
+48543,"Damn, just realized that I wrote ""I don't think your take is actually correct"" instead of ""I don't think your take is actually _incorrect_"" as I meant to. Sorry about that, Brian!\n","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48544,"Damn, not true. The changelog entry is still missing.\n","Profanity: cursing, expletives, swearing",1
+48545,Damn. Good catch. Can you sign our CLA @ http://squ.re/sign-the-cla?\n,"Profanity: cursing, expletives, swearing",1
+48546,damnit firecage it's a rite of passage to know how to abuse this stuff without code!!,"Profanity: cursing, expletives, swearing",1
+48547,"Dang it... Already two issues opened since I checked the ""next PR number""... \U0001f606","Profanity: cursing, expletives, swearing",1
+48548,"Dang, I got the PR title wrong. Don't panic.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48549,"Dang. The tests failed, even though they passed earlier. I don't see how my whitespace-only commit could have caused this, but I'm going to have to revert it, and then we can look into a fix.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48550,"Darn it, I was looking forward to a nice quite Christmas :santa: \nBest get back to my PR that was depending on this again now :dancer: \n","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48551,"Darn, it's seeing `-c` as `--cpu-shares`?\n","Profanity: cursing, expletives, swearing",1
+48552,Dear lord why is this getting polled. I'm gonna have to say no because 3 seconds minimum is gay,"Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)",1
+48553,decisions\\* fucking phone,"Profanity: cursing, expletives, swearing",1
+48554,didn't goof already do this,Others: Toxic but fits none of the above,1
+48555,"Directionality aspect is very interesting, but just using stamina damage is pretty damn lame. I think effects such as confusion and longer blind times might be better, possibly with things like a short slowdown attached.","Profanity: cursing, expletives, swearing",1
+48556,do you even effay lol\n,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48557,Done - I can always revoke your access if you mess things up ;)\n,Threats:  Aggressive behavior or threatening another person or a community,1
+48558,"Done. Now if there's a clusterfuck of medbots, only one will inject you and the rest'll just fail the injection","Profanity: cursing, expletives, swearing",1
+48559,Don't actually keep the destructive analyzer though it's awful\n,Others: Toxic but fits none of the above,1
+48560,don't add more shit to the old crafting system. the entire point of mat datums is that you dont do shit like this anymore.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48561,"Don't beat yourself up about it, everyone sucks when they start\n","Profanity: cursing, expletives, swearing",1
+48562,"Don't let it happen, also ban goofball from everything",Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment,1
+48563,Don't screw it up this time \U0001f609\n,"Profanity: cursing, expletives, swearing",1
+48564,Down with the shitcode.,"Profanity: cursing, expletives, swearing",1
+48566,"Dump the outline completely, I for one don't want that dumb shit in the game  Also fix the rolling cart's color, too bright","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48567,"Dylan, this does absolutely fuck all.\n","Profanity: cursing, expletives, swearing",1
+48569,"Entropy will fuck up atom-atom interactions, but I wasn't aware entropy would literally tear atoms apart.\r\n\r\nThen again quantum tunneling is kind of part of entropy too I guess so whatever.","Profanity: cursing, expletives, swearing",1
+48570,"Even if you dont know about /biz/ memes, the crypto crash of last year was pretty mainstream and only idiots wouldnt get it","Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48571,Everybody is free to laugh at me because I sincerely can't believe I've fucked this\n,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48573,"Except you started the second poll /after/ I made the PR, which clearly means you don't give a fuck about me trying to resolve the problems.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48574,EXPLODING CORPSES SOUNDS FUCKING AWESOME WHAT,"Profanity: cursing, expletives, swearing",1
+48575,Failures are Crapception and that creates a need for a Composer version dance to get around\u2026 merging and we'll keep an eye on why fails occur and deal with accordingly.\n,"Profanity: cursing, expletives, swearing",1
+48576,fast pAIs is stupid \U0001f44d,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48577,"FB sucks I'd rather these two ponytails literally replaced it  Should add a hairband or something to the ponytail sprites, it'd change with the color but at least it'd be noticible","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48578,feel free to unfuck goonchat whenever,"Profanity: cursing, expletives, swearing",1
+48579,Finally some good fucking content,"Profanity: cursing, expletives, swearing",1
+48580,finish your pr please goof,Others: Toxic but fits none of the above,1
+48581,first bit of testing done it went pretty well but i did get the best changeling ever to do it    **SPACE BATTLES**    **BOLTED IN HORROR SHIT**    **HEADCRABBING A LOT**    it was cool,"Profanity: cursing, expletives, swearing",1
+48582,"First of all, I do play here, it's the only server I play.\r\n\r\nSecondly, I've never once heard someone complain about Pubby, much less would I consider it ""notoriously hated.""",Others: Toxic but fits none of the above,1
+48583,first shadowlings than this    you're on a FUCKING ROLL YES,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48584,"fixed, stupid protolathe.","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48585,For both of wheezy and jessie: All patches apply cleanly on 3.0.x; one hunk offset by 1 line on 3.1.x. monit patch applies cleanly on all. Your machine probably does not have super cow powers.\n,None: Is not toxic,0
+48586,For fucks sake where did the turrets go?\n,"Profanity: cursing, expletives, swearing",1
+48587,For me the `ssl` libraries have been the most annoying libraries.,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48588,"For shame, there is no doc update here.\n",Others: Toxic but fits none of the above,1
+48589,Forced Module is a shitty feature that's going to be abused by shitty people.  Removing pen naming is also pretty bad because then people can't set their own names when getting themselves borged.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48590,FUCK AREAS. LETS DO THIS.\n,"Profanity: cursing, expletives, swearing",1
+48591,FUCK GENECLUB NERVE STAPLE WHEN,"Profanity: cursing, expletives, swearing",1
+48592,"Fuck Github's slow clone speeds.\n`Receiving objects:  15% (5312/34970), 3.25 MiB | 24.00 KiB/s`\n","Profanity: cursing, expletives, swearing",1
+48593,fuck i forgot to name it,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48594,fuck I realized this was added already... i just added it to the wrong file,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48595,fuck it i might as well make gas masks filter gasses like actual gas masks while im at it,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48596,Fuck it I removed the shutters all together. This is done now. Further map changes will be in other PRs.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48597,Fuck it I'm going to just expand the list a lot anyway so I'll make a new PR,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48598,"Fuck it, handled in #24356","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48599,FUCK its always something with these GOD DAMN MERGE CONFLICTS,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48600,Fuck off with that shit celt\n,"Profanity: cursing, expletives, swearing",1
+48601,Fuck oranges  ![image](https://user-images.githubusercontent.com/19522166/88468127-1da15d80-cead-11ea-9c98-c570e36d879a.png),"Profanity: cursing, expletives, swearing",1
+48602,fuck ow i'm just SO MAD MY GOD.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48603,fuck this bug fuck byond for making me manualy error check all the code for something that should be a runtime,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48604,Fuck those argentinians. Did you test it?,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)""]}",1
+48605,fuck why didn't this work??,"Profanity: cursing, expletives, swearing",1
+48606,FUCK WRONG BRANCH HAHAHAHHAHAH,"Profanity: cursing, expletives, swearing",1
+48607,fuck yeah we can have prettier plasma now.,"Profanity: cursing, expletives, swearing",1
+48608,"FUCK YOU @KorPhaeron, WHY CAN'T MOTHS HAVE LANGUAGES IF STUPID LIGGERS CAN","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48609,FUCKING CALLED IT. CALLED IT,"Profanity: cursing, expletives, swearing",1
+48610,fucking hub useless mobile if. again how does changing to silly static data structures relate to the pr description? not at all clear.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48611,"FWIW the ""fun"" terminology helped me understand what the heck was going on (even though the analogy breaks down for taps and bottles).  It also made Homebrew far less intimidating than MacPorts.\n","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48612,gah srry commit shistory fucked up,"Profanity: cursing, expletives, swearing",1
+48613,"Gee, how dare we have neat chems that let people plan out a stealth kill. No, go get your desword and murderbone the way the coders intended.","Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48614,Genetics is full of shitters we might as well accept it,"Profanity: cursing, expletives, swearing",1
+48615,Github desktop is fucking with me and this seems now like a no-go \r\n![image](https://user-images.githubusercontent.com/85910816/172261199-2275fb8a-0a41-43a9-83ee-3bd230d5483c.png)\r\n,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48616,Glass tables by WalterJe https://tgstation13.org/phpBB/viewtopic.php?f=11&t=1659  Special thanks since making table sprites is an ass and a half,Others: Toxic but fits none of the above,1
+48617,Go ahead and merge this nonsense.  I can work around it.,"{""choices"": [""Insult:  Insult: Insulting another person, person's relatives, or their works"", ""Arrogance:  author imposes their view on others from a position of perceived authority or superiority""]}",1
+48618,"Go away and take malkevin with you. Jackboots have never had laces, that's just a testament to how bad the old sprites are if people think jackboots supposedly had fucking laces.\n","Profanity: cursing, expletives, swearing",1
+48619,"God damn it, the commits are still included. I'm gonna make this a separate branch, closing it down until I do that.","Profanity: cursing, expletives, swearing",1
+48620,God FUCK I hate rebasing,"Profanity: cursing, expletives, swearing",1
+48621,God i hate git sometimes,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48622,"God, this is like reading a fucking obituary. You did some damn good work Arcane, don't let anyone tell you otherwise.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48623,Goddamn it. I apologize for being so inconsistent with changelogs. I'll do that now.,"Profanity: cursing, expletives, swearing",1
+48624,"Good fucking PR, hulks are a cancer","Profanity: cursing, expletives, swearing",1
+48625,"Good job genius it's almost like that's what I was already doing, I'm seriously getting fucking tired of your pointless comments.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48626,good shit baw. this game needs more dope bling :+1: \n,"Profanity: cursing, expletives, swearing",1
+48627,"Good. Ais usually powergame by building a ton of airlocks around their core anyway, they gotta step their game up. Walls getting in between the HoS and criminal scum? Fuck that. :cop:","Profanity: cursing, expletives, swearing",1
+48628,"Goof finally reveals his sick twisted species change fetish by forcing all cats to transform into moths \r\n\r\nWhat a sick, sick fetish PR","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48629,goof I'm still an admin,"Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48630,goof please i had so much faith,Others: Toxic but fits none of the above,1
+48631,Goof your changes made sleepers useless  You shouldn't have removed ointment and bruise packs since they're completely unrelated to chemistry but that's another topic,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48632,"Goof, port the fat/chubby sprites from paradise. it's always funny to see a fat HoP walking around before having a weight loss shake thrown at them by the clown.","Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)",1
+48633,"Goofball, how about you also add bulk purchasing for cargo too. If you order something repeatedly, then NT gets some supply lines setup, and prices go down.","Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48634,Goofballs insolence will spell the end of him\n,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48635,"Goof's ideas, maybe\r\nScrying orb is wizard only",Others: Toxic but fits none of the above,1
+48636,goonling abilities good    but if we're doing 1:1 their point cost system is downright horrible,Others: Toxic but fits none of the above,1
+48637,"Gosh sorry I forgot to import this change, I'll do it right away.","Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48638,"got it... probably will look like crap because I did crappy paint.net trickery for center_8, but whatever","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48640,"gotcha. But still, could've at least hollered at us in code-talk or the tower",None: Is not toxic,0
+48641,Gross I hate it jesus,Others: Toxic but fits none of the above,1
+48642,Guess I managed to forget how to use GIT over the holidays 'cuz I could have sworn I pulled everything down this morning...,None: Is not toxic,0
+48643,guiness world record for longest argument about menial shit given to -tg-station13 github after 3 year long argument about a single item takes place,"Profanity: cursing, expletives, swearing",1
+48644,"GUYS IT'S FINE I'LL JUST DO A POLL LET'S TRY THEM OUT  > people hate them  OK I'LL NERF THEM!!!!  No you idiot, people don't want them. Get it through your thick, 50 melee resistance helmet.","Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48645,guys you realize we can make them do special shit in a seperate PR right? not every PR has to contain 500 gameplay changes.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment""]}",1
+48646,hahaha fuck RIGHT off,"Profanity: cursing, expletives, swearing",1
+48647,hahahahahah because monkeys needed nerfs guys totally    even though they get knocked out in 1 or two punches guaranteeing death,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48648,Hahahahahahahaha How The Fuck Is Pai Cult Real Hahahaha Nigga Just Wipe The Card Like Nigga Cremate It Haha,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)""]}",1
+48649,hang on i fucked up git again\n,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48650,hate to admit it but goof is right,Others: Toxic but fits none of the above,1
+48651,Have to leave now too. I providently squashed just **if** you'd like to merge tonight.\n,None: Is not toxic,0
+48652,have you ever uh considered _how retarded this is_,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48653,"Have you gotten any chance to look at this? (I don't want to be a nag, I just noticed I was still deploying from my own repo at work and was reminded.)","Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48654,have you looked at their trait code its a fucking mess,"Profanity: cursing, expletives, swearing",1
+48655,having a common parent is better. there's only like 5 vehicles right now because the code for them is fucking trash.,"Profanity: cursing, expletives, swearing",1
+48656,he\\* fucking phone,"Profanity: cursing, expletives, swearing",1
+48657,Headcoder shitposts\r\nCringe,"Profanity: cursing, expletives, swearing",1
+48658,heck i'll change that right now! doesn't seem that hard.,Others: Toxic but fits none of the above,1
+48659,heck yes  ![image](https://user-images.githubusercontent.com/7193289/36354647-98d01d3a-14a5-11e8-9002-aa30e32597df.png),Others: Toxic but fits none of the above,1
+48660,hell yeah gamer time,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48662,Help the headcoders are shitposting again,"Profanity: cursing, expletives, swearing",1
+48663,Here I did what you asked and I also moved legcuffs to the handcuffs file and made them a child of weapon/restraints/ so they don't have to typecast to obj/item/I in the living.dm file because thas gay,"Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)",1
+48664,Here is something to replace it with. ![untitled](https://cloud.githubusercontent.com/assets/285438/9982050/963f63d8-6001-11e5-8c1e-057482430015.png) (Btw I made that shitty RF poster :D),"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48665,Hey @Hudda Mind the merge conflicts.,Entitlement:  make demands of people or projects as if the author had an expectation due to a contractual relationship or payment,1
+48666,"hey, 30kb is good. babel 6 --> 7 this week was not cheap",None: Is not toxic,0
+48667,"Hey, if you can piss people off with full player-controlled poly functionality, this should be here too.","Profanity: cursing, expletives, swearing",1
+48668,"Hey, Mac's are stylish pieces of hardware, perhaps they simply refuse to run code which such an ugly indentation! :-)\n","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48669,"hey, on delta, i got 26 megawatts outta my sm engine, and boy, frying assistants was pretty damn fun\r\n\r\n","Profanity: cursing, expletives, swearing",1
+48670,Hi I play catpeople sometimes and also I'm a maintainer and also this feature was fucking hilarious so I want it to stay,"Profanity: cursing, expletives, swearing",1
+48671,"Hi, Ive been running my home network off a T30 for a year now (it was three but one blew up and the other I bricked. Happy to test if this helps, though I know I'm late to this.",None: Is not toxic,0
+48672,"Hilarious.  Some idiot is free to do that but an upstream merge?  Hello, anyone?  Is white still white for you and is black still black, as in colours?","Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48673,the logic is fucked up I know - let's cleanup this mess\n,"Profanity: cursing, expletives, swearing",1
+48675,"HO-LEE SHIT, THE FUTURE IS NOW. THANK YOU BASED CLUSTER.\nDoes it implement holopad seeing emotes as well? If not that's fine.\n","Profanity: cursing, expletives, swearing",1
+48676,holy  fuck      also what is multizas,"Profanity: cursing, expletives, swearing",1
+48677,Holy Crap! There's a whole other world right there! Thanks @Blue-Marlin.    More schooling is in order. lol,"Profanity: cursing, expletives, swearing",1
+48678,holy fuck runtimes out the ass,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48679,holy shit 2 months ago time to get this done,"Profanity: cursing, expletives, swearing",1
+48680,"holy shit goof is right, even kidan is from bay","Profanity: cursing, expletives, swearing",1
+48681,"holy shit, ugly makarov","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48682,homeslice?!!! hilarious,None: Is not toxic,0
+48683,homocidal is this the only way you can express your opinion because I can tell you it's not how you'd get one of these commendations you grumpy fart,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48684,Honestly I'm kinda pissed I hadn't considered doing that with the hallway. It seems so obvious now.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48685,"Honestly this would fit into current wizard design well, but whoever added it to mining has a literal dent in his fucking head.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48687,Hopefully we can get this into a release soon... Running lots of docker compose setups for CI on a large machine currently sucks pretty much.,"Profanity: cursing, expletives, swearing",1
+48688,how dare u accuse me of trying to freeload off other ppl,Threats:  Aggressive behavior or threatening another person or a community,1
+48689,"how has power gone to his head? this is a pr you clown, he can't force this change in it literaly has to be approved and you know this. stop stupidposting.","Insult: Insult: Insulting another person, person's relatives, or their works",1
+48690,how the actual fuck did you get ancient atmos code to not destroy everything when you edited it,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48691,How the fuck does this have 57 comments.,"Profanity: cursing, expletives, swearing",1
+48692,"how the hell did I do that, I saw that in the merge conflict resolving, but I thought I specifically told it NOT to do that !","Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48693,"hrm. OK, running various things again. bc kubectl docs also messed up.",Others: Toxic but fits none of the above,1
+48694,"I added a test for this. We already run on Linux with Clang/Clang++, we just weren't testing relative install_rpath, and weren't testing with C++.",None: Is not toxic,0
+48695,I added the laceup boots to this PR again as per request. I really can't be assed with people bikeshedding about simple sprite changes again so I'm leaving it at that. OP updated with the current status of what this PR does.\n,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48696,I agree I think races are imbalanced right now but we should be balancing them with fun stuff like easy dismemberment not weirdo armor values,Others: Toxic but fits none of the above,1
+48697,i agree with repukan that is literally the gayest shit i've heard,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)""]}",1
+48698,"I agree, would be nice if the sprite was unique and not a recolor. Fuck now I forgot the name of that movie where those box robots helped a dude with his biome spheres.","Profanity: cursing, expletives, swearing",1
+48699,I already fixed the install.sql - added the **extra_id** field  But somebody has to change the **sample data**. The **extra_id** for that category has to be added and the pages_extra also.,None: Is not toxic,0
+48700,"I also finally fell for it, the infamous fucking up git merge...","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48701,"I also heavily disagree with this 'reflavouring' of pirate.\r\n\r\nThe only thing it's being reflavoured to is water. A bland, boring language.","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48702,I also kept the one locker in the cockpit of the shuttle because it seemed like a good thing to keep on the shuttle just in case.,None: Is not toxic,0
+48703,I am a shit coder though,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48704,"I believe in letting people figure shit out, especially when it's something as trivial as cosmetics. No changelog.","Profanity: cursing, expletives, swearing",1
+48705,I believe you have fucked up,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48706,I bet the guy/gal who made that checkmark worked extra hard on it. It looks nice.,None: Is not toxic,0
+48707,I can't think of a good way to make sure there isn't one fucking off to a corner of the station without either ruining gameplay or ruining my will to code,"Profanity: cursing, expletives, swearing",1
+48708,"I did naht hit her, I did naht.",Others: Toxic but fits none of the above,1
+48709,"i don't know, i just remember being really pissed at this image when i took it after the nerf and i found it again while browsing","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48710,I don't really have an issue with mute toxin although it sucks to have it used on you.\r\n\r\nPerf is lame tho.,"Profanity: cursing, expletives, swearing",1
+48711,"I don't think ""hypothermic"" does justice to ""fucking incapacitates and kills you as soon as you get off""\n","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Threats:  Aggressive behavior or threatening another person or a community""]}",1
+48712,I dunno who you are but you should FUCK OFF,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48713,I fucked up the branch - will create a new pull request on rebased one,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48714,"I had a very painful run of this on a local server this morning. 100 times this shit before I can load in, because I can't use Setup Character when it's going on either, is not really quality","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48715,"I had some problems with PHPUnit, seems to be ok now. Another problem, damned, APC is showing in my browser when in app_dev.php, not in prod. Any idea ? Can't get html output in dev env.","Profanity: cursing, expletives, swearing",1
+48716,"I hate our Makefiles. `make testall` WFM until it gets to perf. I didn't have to clean first, but you might want to give that a try. (The problem I ran into with `printf` is now #706.)\n",Others: Toxic but fits none of the above,1
+48717,i hate when people say they feel me\n,Others: Toxic but fits none of the above,1
+48718,i hate you and im now closing this pr because of that @broccolai,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48719,I have no idea what exactly happens but ~40 units of rum took me down to dark orange health and knocked me out for ~5 minutes. It's ridiculous.\n,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48720,I have no recollection of making this PR. I think I got bored while drunk and did this while debating making eggs a foodtype instead of being meat.,"Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48721,"I have not touched the butt ugly fonts, aside from them now respecting which butt ugly font you want to choose.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48722,"i hear if you say oranges into a pr 3 times he shows up, like a discount bloody mary","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48723,i hope i never have to mess with this again,"Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48724,"I just fucked my git, fixing it. This doesn't actually touch map, UI, sprites, or anything but maintenance loot spawners, ignore the auto-tags.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48725,"I just made meteors projectiles and deleted the old meteor projectile, which was an actual thing and shit  Didn't modify the gun, although I did give it a small test run and it was fun. Shame it's not logged I guess","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48726,I just want some flour for god's sake.,Others: Toxic but fits none of the above,1
+48727,I know it's a pain the ass (I'm going through this myself now) but we need to isolate the problem. @JohnRodney  Does the failure go away if you comment your test out?\n,"Profanity: cursing, expletives, swearing",1
+48728,"I like it, but man those are some big item sprites, they need to be reduced a bit.",None: Is not toxic,0
+48729,I look forward to being lynched because people think I am responsible for this.,"Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48730,"I love shit like this, I don't know why. :+1:","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48731,i made the shitty murals and the shitty attack indicator,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48732,I made tons of hivebot skins for an idea I had where hivebots could have dextrous hands but that all went down the shitter so unno man,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48733,"I maintain my stance that moths are cute and fine as-is, aside from the horrendous lack of screaming.",Others: Toxic but fits none of the above,1
+48734,i mean not every round is a straight deathmatch and that's about it but sick meme bro\r\n\r\nedit: comment I was replying to got deleted?,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48735,"I mean, are hippie ""coders"" such an issue to tg on web edits,\r\nthey way I see it you are just cucking your own contributors on minor fixes.","Identity attack: Attacking  a person's identity  (e.g., race, religion, nationality, gender or sexual orientation)",1
+48736,"I mean, this won't fix self-serve medical existing and being cancerous as shit, but it's not a bad change.\r\n\r\nps fold chemistry into meddoc 2018","Profanity: cursing, expletives, swearing",1
+48737,i might make it so it just puts all the pills on the chem master menu. seperate interface sounds like hell and idk how to do it but I might try.,Others: Toxic but fits none of the above,1
+48738,i much brefer the opportunity to tell emagged MoMMIs to do whatever they want when emagged over forcing them to act like this.,None: Is not toxic,0
+48739,"i noticed emps had their own inhand, a shitty flash recolour. >why.png\nmuch better ![fresh](http://i.imgur.com/kHaiqBn.png?raw=true)\n","Profanity: cursing, expletives, swearing",1
+48740,"I once had someone notice a tiny bruise on my hand or something near roundstart and conclude I was a cultist\r\nThey didn't out us, but dear fuck that was meta","Profanity: cursing, expletives, swearing",1
+48742,"I prefer having messages that are explicit about the problem. ""Sparse array"" doesn't immediately say ""oh shit, there's an extra comma"".\n","Profanity: cursing, expletives, swearing",1
+48743,"I quite enjoy that the SS13 aliens are obviously a rip-off, but you don't want to violate copyright. You can't have it both ways.  > I only see some purple freaks  I wish I could do an eyeroll emoticon on my phone",Others: Toxic but fits none of the above,1
+48745,I suppose we are violating their ToS right now with our alt right hate speech,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48746,I tested it out and most of the voices kinda suck when it comes to pronouncing certain words or sounding like the voice they are based on. The glados one seems to be the best one though by far.,"Profanity: cursing, expletives, swearing",1
+48747,I think I completely messed this one up. I will close and try again.,"Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48748,"I think if you don't look at the code, then you must not care. Also the current sprites armour sprites are shit and need to be completely redone.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48749,"i think it does (((fucking))) matter, every mob in the mob pool for xenobio is hostile you know that right","Profanity: cursing, expletives, swearing",1
+5312849,Oh boy this is sexy :smiley_cat: \n,Flirtation: Unwanted sexual attention or flirtation,1
+48752,"I think you are right, I mussed have messed up something in the build system... I look into it as soon as I find the time...\n","Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48753,"I thought I had figured out this whole squash thing with git, but I seem to have turned two commits into four commits... So if you're wondering ""wtf is ned doing"", he doesn't know and will try to fix it in the morning.\n","Profanity: cursing, expletives, swearing",1
+48754,"I thought it was a decent PR, but it was YOU! GOOFBALL!\r\n","Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48755,I thought it was weird I could slap beepsky to death with a flyswatter with no retaliation,Threats:  Aggressive behavior or threatening another person or a community,1
+3917373,"Oooh, sexy\n",Flirtation: Unwanted sexual attention or flirtation,1
+48757,"I thought staging-next jobs for aarch64-darwin were stuck scheduled, so there was no way to see the failure",None: Is not toxic,0
+48758,"I told you I dont have to explain it because im not the one making a highly disliked PR.  youre the type of guy that goes ""lol this dude stole my wallet"" and when someone says ""do you have proof"" you go ""PROVE HE DIDNT BRO??""","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48759,"I tried rebasing my branch on my forked repository, but messed up. I will redo my PR. :/ \r\n\r\nNew [PR](https://github.com/Automattic/wp-calypso/pull/21898)",None: Is not toxic,0
+48760,"I understand you now would protect the current solution no matter what, but current implementation is a dirty hack, that wouldn't be possible to implement in a statically strictly typed language like Rust or even Java.",Others: Toxic but fits none of the above,1
+48761,"I unironically like the looks of it, feels modern.\r\n\r\nAlso RIP Doctor Beeper's soul.","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48762,I unironically made this PR. Skeletons need to be put in their place,"Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48763,I use it for one damn shift and you already nerfed it\r\n\r\nSneaky c*ders at it again.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48764,i want to fuck catgirls,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Obscenity:  Implicit or explicit reference to sexual activities""]}",1
+48765,i was going to add a shitty mexican sound but ok holy fuck since when did PRs get merged so quickly,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
+48766,I was hoping you'd make it so Marauders could go insane. Was disappointed.,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+10766434,so fucking sexy\n,Flirtation: Unwanted sexual attention or flirtation,1
+48768,"I was under the understanding that sleeping in a pre-world init proc fucked shit up, and disk i/o sleeps, and thats why it was this way.","Profanity: cursing, expletives, swearing",1
+48769,I was wondering why I never saw that guy anymore! I could have sworn this had been mainlined ages ago!,None: Is not toxic,0
+48770,"I wasn't that much against this PR, but OP appears to be retarded. That earns a solid :-1: from me.","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48771,"I wasn't that much against this PR, but OP appears to be retarded. That earns a solid \U0001f44e from me.","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48772,i will not change your mind just so we dont get more dumbfuck shifts where a major threat was honkerblastered and glovepunched into non existence thank you,"Profanity: cursing, expletives, swearing",1
+48773,I will say I like the idea. This role sucks tbh so having some life breathed into it will be nice,"Profanity: cursing, expletives, swearing",1
+48774,"I wish blob wasn't reliant on how many tiles it consumes and instead had a timer or something, blob rounds can go on for hours  The station should just fucking blow up after 30 minutes or something because quarantine.","Profanity: cursing, expletives, swearing",1
+48775,I would make beakers of this just to remove walls in my escape. Absolutely filthy. Good to see someone makinf changes.,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48776,I'd go through and fix up the conflicts if I knew how to do it properly. Last time I tried it messed up and included commits that had already been pulled into mybb's feature...\n,None: Is not toxic,0
+48777,i'd like screenshots so as to grasp just what the fuck this is,"Profanity: cursing, expletives, swearing",1
+48778,I'd like some comments about the whole proc business. Before it was explained to me I had no clue why the hell you would do that.\n,"Insult: Insult: Insulting another person, person's relatives, or their works",1
+48780,"If an assistant breaks into the Hop office and dyes his ID gold, then he deserves the beating he gets from Security.\n:+1: nice idea.\n",None: Is not toxic,0
+48781,if he's awake enough to kill blood cultists trying armor he's awake enough to bitch slap some guy,"Profanity: cursing, expletives, swearing",1
+48782,"If you changed this to Weaken, I wouldn't mind, but a giant fucking metal fist slamming into your fucking body should be enough to stun you.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48783,If your logic is internally inconsistent then you have fucked up my friend\n,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48784,if your'e going to run optizmiation passes\r\n\r\nyou should also run profiles you little shit,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48785,"If you're so fucking scared of getting syringed, then carry charcoal pills. They're available at chemical storage and increase metabolization of everything by 1u/cycle.","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48786,"if you're that buttmad about hulks just add an application that dehulks someone or something, instead of this retarded shit","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48787,I'll do some more thorough benchmarks with the three LSTM examples and look into possible CPU problems. I'm just waiting on CI to spank my ass first.\n,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48788,"I'll probably end up adding the suppressor to the pistol by default since you really shouldn't have to buy it separately as a traitor, wheras nuke ops spawn with an unsuppressed one as a backup surplus kinda.",None: Is not toxic,0
+48789,"I'm a sucker for silicate, but window repairing isn't urgent. Also welder to secured window is already used by many, MANY people to bash through windows","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48790,"I'M AWARE THAT WE CAN KEEP BOTH SPRITES IF THE OTHER ONE LOOKED LESS LIKE SHIT, PLEASE STOP MAKING USELESS COMMENTS IN MY PRS","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48791,I'm definitely in favor of branching for releases and strongly encourage\nwe do it for all releases. The current never ending cycle that Randy is in\nright now is driving everyone nuts.\n,"Profanity: cursing, expletives, swearing, Insult: Insult: Insulting another person, person's relatives, or their works",1
+48792,"I'm going to close this since it's darned old, it has conflicts, and because it was small to begin with. If we want to revamp this, I welcome that, but for now, just tidying things up a bit.","Profanity: cursing, expletives, swearing",1
+48793,I'm going to do you wrong you grey shit,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48794,i'm gonna make it in time for april fools guys i swear,Threats:  Aggressive behavior or threatening another person or a community,1
+48795,"i'm just here to make wizard round the length god intended it to be man, i'm not here to ""gut all the dumb spells""\n","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48796,"I'm not for removing it altogether, but yeah the lethality of it is pretty insane\n","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48797,I'm pretty sure I did oh fuck i didn't commit it,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48798,"im retarded and forgot how chem works like that tbh    will probably just change it to the unused chem and make that irradiate you instead idk, just me and my shitcode","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities""]}",1
+48799,"I'm so sorry github mobile sucks. \n\nAnyway yes you are right, when we used 5.x it made sense but we are no longer so this is good.\n","Profanity: cursing, expletives, swearing",1
+3204517,@pimodoo Wtf you are talking about. Just cleanup step by step the new lines but don't refactor the whole file in this file. It will noise the diff,"Insult:  Insult: Insulting another person, person's relatives, or their works",1
+48801,IMO... we should stop trying to use the built in APIs if they have crappy restrictions like this.  Find or create a simple PNG loader for C# and we can use that on any platform that needs it.\n,"Profanity: cursing, expletives, swearing",1
+48802,"In fact, ASS_OVERRIDE_BIT_FONT_SIZE is exactly the same, and can already be used.","Profanity: cursing, expletives, swearing",1
+48803,"Indeed, I messed things up doing the release... I send another pull-request to fix this issue.","Self deprecation:   Self-deprecating humor, and jokes and puns with  profanities",1
+48804,"IrkallaEpsilion, I see that you put a thumbs down vote on my excellent fix PR. I will not tolerate such insults. Fight me IRL at the Bass Pro Shops Pyramid in Memphis, Tennessee.","{""choices"": [""Threats:  Aggressive behavior or threatening another person or a community "", ""Arrogance:  author imposes their view on others from a position of perceived authority or superiority""]}",1
+48805,"Is it power gaming though? The cogscarab needs to work with teammates to get armor, how horrible.","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48806,Is it really power creep if you\u2019re improving items that are vastly below the power curve for traitor items?,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48807,Is there a way we could do this in a more generic way? (Really drives home that EGL is useless crap.),"Profanity: cursing, expletives, swearing",1
+3830039,"are these lines at all necessary mate, bloody hell","Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48809,It is a bad meme but how the fuck is it forced,"Profanity: cursing, expletives, swearing",1
+48810,it is not the goddamn oof,"Profanity: cursing, expletives, swearing",1
+48811,"it kinda sucks because you are trying to set something and you've pushed the state to the event loop, going to break a lot of peoples expectations\n","{""choices"": [""Profanity: cursing, expletives, swearing "", ""Insult:  Insult: Insulting another person, person's relatives, or their works""]}",1
+48812,It looked like shit,"Profanity: cursing, expletives, swearing",1
+48813,It might blow you away to know the script is named sDrawingBlows,"Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages",1
+48815,"It seems to work fine. I tried cutting someone's cuffs off, applying more, cutting them off, it didn't seem to mess with them or anything, the mob wasn't restrained at all afterwards.",None: Is not toxic,0
+48816,"it should be a tad stronger I think, if a shitty console light can blot out your high level R&D  / traitor item it's pretty bad","Profanity: cursing, expletives, swearing",1
+48817,it sucks but i still use it for some reason,"Profanity: cursing, expletives, swearing",1
+48818,It sucks for anything but a chance to get back to the station. Not that I'm saying you should remove it.,"Profanity: cursing, expletives, swearing",1
+48819,It was more helpful for navigating lavaland without it being a pain in the ass. You did end up losing plasma ore but at least you don't have to endlessly backtrack finding your way across a lava river.,"{""choices"": [""Profanity: cursing, expletives, swearing "", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1

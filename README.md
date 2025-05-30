@@ -61,6 +61,12 @@ Contains scripts and configurations for replicating the results presented in the
 
 Contains scripts and configurations for detecting toxicity in comments.
 
+#### `proprietary-multi-class-detection/`
+
+Contains scripts and configurations for multi-class inference of proprietary models using respective APIs.
+
+#### `
+
 ### Additional Files
 
 - **Diagrams.tldr**: Contains diagrams related to the project.
