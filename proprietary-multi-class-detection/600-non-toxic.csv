@@ -1,0 +1,601 @@
+id,text,final_label,final_binary_label
+999966290,Just a note that a switch to `DocumentHead` is causing some issues with the title here (try switching to `Weeks` for example). On the other hand, the good ol' obviated code is working as expected. :) I logged an issue https://github.com/Automattic/wp-calypso/issues/23924 for it, hopefully we'll be able to get to it soon. ,None: Is not toxic,0
+999536011,`config.GetGlobalConfig().MaxIndexLength` occurs multiple times. Please use a local variable to represent it.,None: Is not toxic,0
+999410243,```suggestion  - Create and manage Grafana Mimir and Loki managed alerts  ```,None: Is not toxic,0
+999917628,OK, sounds good.  Done.,None: Is not toxic,0
+999982489,Either `BrowserContext.storageState` doesn't overwrite the file, or the overwritten file still has the `stat.birthTimeMS` of the old version of the file therefore is regarded as a 'stale' cookie.,None: Is not toxic,0
+999503862,This should read `calendar: :calendar`,None: Is not toxic,0
+999151142,Fair, if we think MSBuild will fix it then I'm not too concerned.,None: Is not toxic,0
+999283650,https://github.com/pandas-dev/pandas/pull/21183,None: Is not toxic,0
+999422570,Also, it's preferable to use the boolean `true` instead of the string `"true"`.,None: Is not toxic,0
+999461928,The tests' values don't reflect the maximum precision of the TIME type.,None: Is not toxic,0
+9994280,I decided - _GETTERS is without the "platform" special and will be added when _NODE_GETTERS is assigned.,None: Is not toxic,0
+999779789,Why are we using a promise to tell that the active client is ready? If there is a requirement for it to have such a state could we just set a boolean flag?,None: Is not toxic,0
+999282555,out dated -> outdated ,None: Is not toxic,0
+999593650,What's preventing float(exponent) instead? ,None: Is not toxic,0
+999610497,same for the next two lines. ,None: Is not toxic,0
+99961484,@gatorsmile I took another look at the Hive issue, it should be a bug caused by hive's `FunctionRegistry`, so I think spark is not affected, since we have already get rid of those non-native commands. Thank you for your patience!,None: Is not toxic,0
+999162384,I will look at the result either way.  I will also move the paragraph break and remove the duplicate module reference that follows.,None: Is not toxic,0
+999126900,This seems to be using EVP_MAC...so what low level APIs are being called here?,None: Is not toxic,0
+999609133,if you want to support cross platforms then maybe put it in `$(GO_TOOLS_DIR)/$(GOOS)_$(GOARCH)`. With phony this is going install lint every time which is not right.,None: Is not toxic,0
+999656383,I think this section should go after the "Installing sunpy on top of an existing scientific Python environment" section, i.e. at the bottom of the file.,None: Is not toxic,0
+999958707,yeah my bad.,None: Is not toxic,0
+999814049,Minor nit, but could we prefix this with "is", e.g. `isLeavingEditMode`?,None: Is not toxic,0
+999342921,Exceptions are swallowed here. Need to throw it and/or output the error text. ,None: Is not toxic,0
+999882661,similarly, something that unit tests or exercises getFocusedDay, and shows the bug that this change fixes, would cover here,None: Is not toxic,0
+999572717,https://github.com/home-assistant/core/pull/77750,None: Is not toxic,0
+999954640,can we just make `lazy val conf` not private?,None: Is not toxic,0
+999248709,```  # many of the prims do not at the moment model aliasing or strides,  # but as an incremental step, enable aten-aten decomp. these decomps  # are used for aot autograd tracing so we would like to unify and add  # additional testing to them  ```     was the comment - I think the misleading thing here is just the `aten-aten` name ,None: Is not toxic,0
+999198209,Not related, I was just seeing a "Null" showing when the link was empty,None: Is not toxic,0
+999805940,```suggestion     * \\param[in] callback_handle the handle to be removed  ```,None: Is not toxic,0
+999543923,Unnecessary comment.,None: Is not toxic,0
+999422337,@TomAugspurger You're right    ``` python  In [2]: a = np.array([1, 2], dtype=object)    In [3]: a[:] = [(1, 2), (3, 4)]    In [4]: id(a), id(pd.Index(a, tupleize_cols=False).values.base)  Out[4]: (140686849540864, 140686849540864)  ```  sorry for the noise,None: Is not toxic,0
+999515532,yep - renamed "val" to "baValue" (BuildArgValue) and renamed "value" to be "newValue".  Hopefully that helps.,None: Is not toxic,0
+999653192,IMO special-casing it in the window classes would be better than special casing it here.  Perhaps some additional information can be appended to the event so that the window classes know that this is a pointer position event, rather than a mouse move event and respond appropriately?  Focus should still be set, but popping up the OSDs etc. can be ignored. ,None: Is not toxic,0
+999406724,Same comment here,None: Is not toxic,0
+999501755,Hm I think we want all the operations directly accessible via the client without needing to do something like `client.operation_group.method()`    edit: If I edit the swagger README, this seems achievable. Here's what I used: https://gist.github.com/kristapratico/0a5f898faf3becfa64872ab331b3b751#rename-client-operations,None: Is not toxic,0
+99916614,``` = caloTopology->getSubdetectorTopology(DetId::Ecal, barrel ? EcalBarrel : EcalEndcap)->getWindow(ootSeed,5,5);```   ,None: Is not toxic,0
+999851010,See https://github.com/cython/cython/wiki/enhancements-switch ,None: Is not toxic,0
+999270905,Use the `App` package ... `Microsoft.AspNetCore.App`,None: Is not toxic,0
+999365910,Sadly this breaks the clock:  ![image](https://cloud.githubusercontent.com/assets/756669/9040134/4b3a39b6-3a00-11e5-8a3b-a8df0b855d4a.png) ,None: Is not toxic,0
+999891964,Wow, nice! ,None: Is not toxic,0
+999109326,Why is this required to be done in Deploy task? Shouldn't it be part of manifest update task? I was assuming that there won't be any change needed in ServiceFabricDeploy task. Am I missing something? #WontFix,None: Is not toxic,0
+999201735,This one I know the devs :wink:  ,None: Is not toxic,0
+999833485,wrong oder,None: Is not toxic,0
+999255887,@amitbiton1988, I can certainly try.  Again, there are no "bundles" anymore. ,None: Is not toxic,0
+999665746,Ah, nevermind, this is coming from `redux-forms`' `FieldArray` HoC \U0001f604 ,None: Is not toxic,0
+999184490,RE: https://github.com/GoogleCloudPlatform/gcloud-node/pull/1193/files#r58237170 ,None: Is not toxic,0
+999819100,Can you please use arrow functions in this code. Don't forget to implement the reconnectTries logic too :),None: Is not toxic,0
+999197191,I could try adding a refactoring maintenance commit, if anyone else agrees on the readability improvement. But I wouldn't want to leave any debts behind and have this be the only method in the file that gets cleaned up.,None: Is not toxic,0
+999394868,What purpose does this serve?,None: Is not toxic,0
+999650413,The flags situation is kind of already becoming unwieldy. ,None: Is not toxic,0
+999836638,You are correct. This change has been made. ,None: Is not toxic,0
+999836578,Should use a translators comment `/* translators: %s: image alt text */`,None: Is not toxic,0
+999362392,Could you add a sentence saying why this is needed (I believe because `apply_recursive` requires it).,None: Is not toxic,0
+999889943,Fixtures are evil :speak_no_evil:, avoid wherever possible.,None: Is not toxic,0
+99918534,Linking to a personal project in snapcraft docs seems like a recipe for dead links :stuck_out_tongue: . How much of an example is required? Is it something we can document right here?,None: Is not toxic,0
+999457998,Need to be a list,None: Is not toxic,0
+999125830,ah right yeah, I should remove that one.. I was still wondering how to handle protected images but yeah this printf should be removed :sweat_smile: ,None: Is not toxic,0
+999110574,Sorry about these.  I have the linter turned on in my editor and it flags these.  I need to figure out how to bring up a diff (like what github shows) to see the before and after code to know if it's a change I made or if it was how the code was before I touched it.,None: Is not toxic,0
+999982735,I tried to setup a `max_depth` bigger than `3` (default). I tried `5` and `6`. It didn't work in this file `.codeclimate.yml` so I trieat `.scss-lint.yml` and I worked. But I realized this project is breaking this rule in a lot of places. Is just doesn't fail because some parts of the CSS is ignored by SCSS-Lint \U0001f605     ![image](https://user-images.githubusercontent.com/49499/93664708-3a9f7a80-fa71-11ea-8f66-bb66de2182ba.png)      ,None: Is not toxic,0
+99924827,```  nativeBuildInputs = [ wafHook pkgconfig python pythonPackages.sphinx git ];  ```    btw. why is `git` required here?,None: Is not toxic,0
+999656153,we cannot change this, pls revert.,None: Is not toxic,0
+999845299,I think this is to much ceremony for what we're trying to achieve. This is about testability, not about being able to put custom code into our logging scopes. If you want to create an outer scope for your override, you can still do that.,None: Is not toxic,0
+9992905,nit: add type annotation for public member?,None: Is not toxic,0
+999614067,![wowza](https://media.giphy.com/media/5VKbvrjxpVJCM/giphy.gif),None: Is not toxic,0
+999316130,Some small comment to indicate what this does,None: Is not toxic,0
+999734705,Works locally for me as well, it appears to be running the command I set on the project rather than from the toml. I don't know what version of hugo it is running.,None: Is not toxic,0
+999422010,Can't believe I just learn about this rspec feature. Isn't it a bit redundant since the line above it already covers it?,None: Is not toxic,0
+999102453,no-unused-vars: 'displayName' is defined but never used ,None: Is not toxic,0
+999954074,@JackBoosY It's repo of cmake helper scripts. It's really should be in separate package?,None: Is not toxic,0
+999896054,[Exiftool actually uses this one now as well](https://exiftool.org/TagNames/PNG.html):    "this is where ExifTool will create new EXIF",None: Is not toxic,0
+9993017,Nice one, done,None: Is not toxic,0
+999885649,cool! will make a note to look into memoryview + come back to this code to understand.,None: Is not toxic,0
+999275043,Too much tabs,None: Is not toxic,0
+999954190,does it make sense to have a default?  perhaps a comment or doc string to explain why this value as default?,None: Is not toxic,0
+99935481,Because of this change, or did they already? ,None: Is not toxic,0
+999172733,```suggestion  * Keyboard Maintainer: Aplyard  * Hardware Supported: Aplx6 PCB, Pro Micro (ATmega32U4)  * Hardware Availability: Aplyard  ```,None: Is not toxic,0
+999177740,That makes the specs highly vulnerable, as changing introducing a constant should happen for a reason - to keep the code DRY. It's just the same situation as with typehinting all the collaborators or using `@mixin` - the refactoring in most IDEs will understand it and prevent us from unnecessary, repetitive work.  As for a non-existing constant, it's nothing unusual while writing specs, as you also don't have the SUT or methods you are using on it :) ,None: Is not toxic,0
+999786385,> Do you want it to just say "population means" or, e.g. "equal population means" like below?    equal, I edited just now to include, thanks. ,None: Is not toxic,0
+999332056,```suggestion                  errors["base"] = "unknown"                    if not errors:                      if self._account_already_configured(user_input[CONF_USERNAME]):                         return self.async_abort(reason="already_configured")                     return self.async_create_entry(title=info["title"], data=user_input)  ```,None: Is not toxic,0
+999102586,Is this used?,None: Is not toxic,0
+999301563,These methods (`startup`, `shutdown:`, `suspend:`, etc.) are not meant to ever be called directly. They are instead intended to be called by the system during events which trigger these. Documentation should indicate this and also give some information about when they may be triggered. ,None: Is not toxic,0
+999343017,why does this matter at all, simply set the columns,None: Is not toxic,0
+99912069,can we early exit to not introduce else branch as you did at the beginning of this function ?    ,None: Is not toxic,0
+999155465,Well, it does do a boolean test, but yes, it's not that slow. I'll whack this in a follow up,None: Is not toxic,0
+999650713,At least the Win32Registry dll has separate runtimes for different platforms.  We need to ensure the correct dll is loaded at runtime by adding a set up script, and placing the necessary dlls in an appropriate folder. #Pending,None: Is not toxic,0
+999345155,Updated the class name,None: Is not toxic,0
+999446053,Let's remove whole object. `rowToRowRdd` looks only being used at one place and the code here is quite small.,None: Is not toxic,0
+999721113,This seems really complex. Why not just do `sys.path.insert(0, ...)`? (You'll see this elsewhere in our codebase.),None: Is not toxic,0
+999383413,```suggestion  ### $ref => ref  ```,None: Is not toxic,0
+999489703,I'd try to avoid "Then,.." here  Needs a bit of TLC as a whole :smile: ,None: Is not toxic,0
+999205070,```suggestion  ha_release: '2021.12'  ```,None: Is not toxic,0
+999349584,If you can tell me the URL it was supposed to be, I can fix it.,None: Is not toxic,0
+999217680,JSLint fails here. Guess it needs to be  ```javascript  var tracker;  if (!asyncTrackers.length) {      tracker = createFirstTracker(piwikUrl, siteId);  } else {      tracker = asyncTrackers[0].addTracker(piwikUrl, siteId);  }  return tracker;  ```,None: Is not toxic,0
+999120219,thanks much, fixes in https://github.com/mdn/content/pull/1138,None: Is not toxic,0
+999358351,Use `changed_when: false` for `command` calls.,None: Is not toxic,0
+999495157,I think you should only process one domain, instead of processing them all in a loop. Or are you trying to handle teh case where multiple domains have been joined? ,None: Is not toxic,0
+999372432,Awesome \U0001f4af ,None: Is not toxic,0
+999125745,Sadly so! eg, http://developer.yahoo.com/oauth/guide/oauth-requesttoken.html ,None: Is not toxic,0
+999262950,package object?,None: Is not toxic,0
+999774067,seems to be an unused struct?,None: Is not toxic,0
+999536720,Should we leave this testcase here and just add a new one? Or is it now no longer a test that makes sense?,None: Is not toxic,0
+999620421,patch file from MKS had it,,None: Is not toxic,0
+999155341,Ditto, I think this is crazy. ,None: Is not toxic,0
+999937046,The commented lines you mean? If so, yes. Will do. ,None: Is not toxic,0
+999307822,I think translating _flag_ into bendera here is a bit bizzare for the readers to read, as that's not a common term for technology (bendera) in Indonesia.  I think it's better to keep it as is and italicize it,None: Is not toxic,0
+999148611,that sounds pretty far fetched,None: Is not toxic,0
+999422561,Can we also provide a link to Compute's doc? ,None: Is not toxic,0
+9996721,this was the simpler way I've found to add the new testcase with labels, the alternative is to replace   `subsets                  []corev1.EndpointSubset` by `endpoints: *corev1,Endpoints`   but that is a big change in terms of lines of code and I don't know if is worth the risk/effort :sweat_smile: ,None: Is not toxic,0
+999161109,return of the artificially-blackened punji stick and/or disposal chute hallway kill traps: gang edition,None: Is not toxic,0
+99950022,Unique borrows should be qualified the same way as mutable borrows.,None: Is not toxic,0
+999630942,it probably does and clang tidy will catch me :-P  Will fix.,None: Is not toxic,0
+999345188,probably best to quote variables: "${SERVER_ADDR}" ,None: Is not toxic,0
+999659850,Ahh that's unfortunate! :-1:  ,None: Is not toxic,0
+999366128,Yep - silly me..,None: Is not toxic,0
+999736007,Maybe. But actually the trait can't be implemented with anything but Netty since it exposes the Netty data types.  I copied it from this originally:  https://gist.github.com/casualjim/1819496  But then I decided I wanted the lower level Netty WebSocket data types to allow lower level WebSocket testing. ,None: Is not toxic,0
+999857197,we should indicate that `shipTo`  and `details` are the nested JSON columns. (This happens later, but i think it would help to mention it here),None: Is not toxic,0
+999485405,You're right, I was just being lazy \U0001f642.,None: Is not toxic,0
+999481567,Do we maybe want a separate file or some other place with default constants? For this value, and also for default client/server's max uni/bidi streams counts?,None: Is not toxic,0
+999216946,Now that LED light is there, it should be the default result of deconstruction (ie. the first one one the list). ,None: Is not toxic,0
+999411230,maybe comment like this: // if nested commands, remove all records from set first  otherwise, seems good from your explanation ,None: Is not toxic,0
+999651738,Awesome! We can just remove this function now and update the call site,None: Is not toxic,0
+999142533,if len(diff) != 1, then self.newProfileInAsicDb will not have a value?,None: Is not toxic,0
+999345698,This should be removed, but line above can stay (distinguishes from `presentation`). ,None: Is not toxic,0
+999726375,Status's type changed to be a `string` with a new field `StatusCode` which is an int.  ,None: Is not toxic,0
+999801485,SSHuser    A little extra commentary on this struct would make it easier to read.,None: Is not toxic,0
+999929817,Yeah actually I do :),None: Is not toxic,0
+999555941,yup, it fails before this change.,None: Is not toxic,0
+999648025,Yea, you're right. Thanks. Yikes, my snippet is all kinds of broken.    ,None: Is not toxic,0
+99996714,the licensing here is pretty hairy  ```suggestion      license = with licenses; [       gpl2Plus       lgpl2Plus       mit       mpl11     ];  ```    found from looking at preambles in source files https://github.com/linuxmint/cjs/blob/050b695891944a4fa6c30f7aefbfdaf5b1cb0b4a/modules/_legacy.js#L8 (many),None: Is not toxic,0
+999731494,should accept saved object + array of reference and return new object with injected references,None: Is not toxic,0
+999477528,> Aren't these settings going to be inherited from the template?  x-pack/plugin/core/src/main/resources/org/elasticsearch/xpack/core/ml/anomalydetection/state_index_template.json  Let me verify that.    Confirmed, the settings are picked up from the template.  Now, I'm going to make these tests pass.,None: Is not toxic,0
+999904961,So is this approved? Can you merge the changes please? ,None: Is not toxic,0
+999230716,Why move it into `lib`? This seems unusual for Windows. ,None: Is not toxic,0
+99964832,I don't think having `.html` file extension in your django app urls is _silly_, while having `.php` ones definitely is imho. ,None: Is not toxic,0
+999480974,Too many JS in my head :),None: Is not toxic,0
+999279887,You need to format this code properly,None: Is not toxic,0
+99960335,This and `rotation` seem bogus.,None: Is not toxic,0
+99994566,No its not valid anymore, this error is thrown when amount is not a number,None: Is not toxic,0
+999561574,```suggestion  new PointerEvent(type, PointerEventInit);  ```,None: Is not toxic,0
+999485906,Why is the type changed? Also, the java doc does not match the update.,None: Is not toxic,0
+999812405,I don't think this will work \u2014 you're in a `@generated` function here.,None: Is not toxic,0
+999282518,Perhaps use 100.0 to convey it's a float?,None: Is not toxic,0
+999918419,Naming things is hard,None: Is not toxic,0
+999144067,add_overlay() accepts a text string as an icon state. See overlays in the DM reference,None: Is not toxic,0
+999246132,If we stop special-casing commas, this part should be changed (probably to just ``\\s*``).  I would suggest to do this first and see if that breaks anything before further tweaking other parts of the regex.,None: Is not toxic,0
+999555249,The curse of refactoring ... you get made to refactor everything surrounding your refactor. :wink:  ,None: Is not toxic,0
+999736216,This file can probably just be deleted, as far as I can tell 4 layers is fine.,None: Is not toxic,0
+999392884,We require `stdint.h` for `uint32_t`. I don't foresee finding an environment where this is available but not `uint64_t` or `uint128_t` if such sizes exist at all. So I don't see any value in making the type name configurable, only its existence.,None: Is not toxic,0
+999429610,``` php return $result; ``` ,None: Is not toxic,0
+999541041,Ah yeah, my bad!,None: Is not toxic,0
+999975063,Sure \U0001f44d,None: Is not toxic,0
+99957433,Whoops sorry. Fixed.,None: Is not toxic,0
+999429363,Yes, basically, a node needs to always be a member of some Machine Config Pool to be managed by the MCO. The MCO doesn't touch any nodes that aren't members of a MCP. ,None: Is not toxic,0
+999645137,ah my IDE is so rude. Done.,None: Is not toxic,0
+999949288,I would suggest actually using a name like `varIndex` instead of `i` for clarity.,None: Is not toxic,0
+999394795,Try to avoid repeating the term -- "Creates a  new instance..."  Also avoid / -- "condition or information.",None: Is not toxic,0
+999154064,Recipe bloat was just a part of it. Diamond weapons were typically banned by the same people who also play with no survivor armor and no rivtech. Basically, "no overpowered items" or "no sci-fi". ,None: Is not toxic,0
+999592784,```suggestion              elif self.spec.satisfies('target=ppc64:') or self.spec.satisfies('target=ppc64le:']:  ```,None: Is not toxic,0
+999776433,I'm not 100% sure, but while writing some  code which queries the availability of NHG maps, I couldn't query the switch until I've added that flag. The SAI metadata validation was throwing an error saying that the queried object was not a resource type.,None: Is not toxic,0
+999428711,There's a neat tool you can use - [ProcMon](https://docs.microsoft.com/en-us/sysinternals/downloads/procmon) - that will reveal what functions are actually being called. Blew my mind when I discovered it.,None: Is not toxic,0
+99910509,(better for perf) ,None: Is not toxic,0
+999357243,fixed in [c37053e](https://github.com/ballerina-platform/ballerina-lang/pull/35599/commits/c37053e1643d622af774e76abc00596fc0879af9),None: Is not toxic,0
+999563256,Why 'title'? Given default case insensitivity Windows/macOS filesystems can be a pain with in comparison to Linux.,None: Is not toxic,0
+999226434,Can this be removed?,None: Is not toxic,0
+999514280,Same here. ,None: Is not toxic,0
+99913750,https://github.com/DataDog/dd-trace-py/pull/2517,None: Is not toxic,0
+999841740,Can we switch to HPX_ASSERT here?,None: Is not toxic,0
+999957510,Whoops, didn't quite catch the ordering there, thanks,None: Is not toxic,0
+999144979,i decided to change it WARNING,None: Is not toxic,0
+999521082,fixed in 60f7ad1,None: Is not toxic,0
+999692550,I think it would also be nice here to mention that clicking the run will populate the logs for the deployment. A screenshot here would be nice too.    I know I (and others) found it difficult to find these logs and it would be nice to explicitly point them out.,None: Is not toxic,0
+999617501,There is also a `tests/reductions/` directory with a lot of min/max tests. What is the general idea here of what kind of reductions tests should be placed where?,None: Is not toxic,0
+999181592,calculate implies that it doesn't modify state. I suggest calling it `apply_knockback`,None: Is not toxic,0
+999864046,Nitpick: you don't need braces in Scala, so it can be written simply as:  ``` scala try iterator.next().offset finally iterator.close() ``` ,None: Is not toxic,0
+999259854,Any way to better re-use some of `util.js printString()`?,None: Is not toxic,0
+999962599,A rookie mistake \U0001f606 ,None: Is not toxic,0
+999129121,Indeed it did :) \u2014but I figured I'd mention it while you were at it.,None: Is not toxic,0
+999575404,if () { } ,None: Is not toxic,0
+999326636,```suggestion  For example, let's say we have a C function that looks like this:  ```,None: Is not toxic,0
+999541013,Is this a good candidate to combine with the above test as a table driven test?,None: Is not toxic,0
+999638289,I can remove those functions. They have a limited utility with the Version class,None: Is not toxic,0
+999937081,I'm guessing `ctx.writeAndFlush(..)` can't be used because it needs to be done now (before the close operation completes) or some state has already been updated which would prevent the write/flush, or you don't want the "next" invoker logic? Add a comment? ,None: Is not toxic,0
+999798917,don't stack an if and its result on one line,None: Is not toxic,0
+999617349,jesus christ,None: Is not toxic,0
+99955189,This test is quite dense for what it does. I got a bit carried away in trying to have a unit level test. Happy to drop it if you prefer to having just the integration level test.,None: Is not toxic,0
+999598454,Sorry, I don't understand this point (and haven't change these lines in the new version),None: Is not toxic,0
+999677686,hi @gouskos - how about meinput[DBlayer-1]->Fill(rocx,rocy); ? ,None: Is not toxic,0
+999511655,OK, "have faith that it's the same as the netfx build, but with different dependencies, and that compile can be equated to success" it is, I guess :smirk:,None: Is not toxic,0
+999434882,We should at least maybe add the uploader userid if known and allow deletion if it is the same or an admin ?  Some work for security is done on the subject on #7956 but I remember that some test still doesn't pass and haven't much time to work on it.,None: Is not toxic,0
+999710678,NB: If the user follows the instructions provided by the error (setting `GIT_PYTHON_REFRESH=quiet`), then the import no longer throws, but use of git instead throws `GitCommandNotFound`.,None: Is not toxic,0
+999254778,Yes we only want .compile_commands.json,None: Is not toxic,0
+999785367,Fix description,None: Is not toxic,0
+999776832,```suggestion      ## Instead of using a host and port, the Agent can connect using the attach API.  ```,None: Is not toxic,0
+999258168,Yeah, that's bizarre, not sure how I managed to shave off the end of that line.,None: Is not toxic,0
+999311123,You don't need this fyi,None: Is not toxic,0
+999862529,the line break isn't rendered but the list is.,None: Is not toxic,0
+999368343,I'm not sure about the AfterDelete() approach, it is only used in one place, but it sounded like a clean method to me.,None: Is not toxic,0
+999802799,The new data object.,None: Is not toxic,0
+999884234,This never returns an error. Also, it's only used here. Better to just append the struct literal directly. ,None: Is not toxic,0
+999323042,If we do that, it will return true as soon as the version will be different and the endpointsChanged will not be used.,None: Is not toxic,0
+999507255,done, I've added some explanation. I plan to further improve security doc later. This PR is aimed for enable SIMPLE by default and fixing tests. ,None: Is not toxic,0
+999812776,Wow, we were versions behind...,None: Is not toxic,0
+999646465,We can further optimize it to:  ```scala      case CaseWhen(Seq((cond, FalseLiteral)), elseValue) =>        elseValue.map(And(Not(cond), _)).getOrElse(FalseLiteral)  ```,None: Is not toxic,0
+999285900,maybe this should be encased in a code block to keep the formatting? ,None: Is not toxic,0
+999753125,Manipulating a scapel from your wrist would be incredibly akward,None: Is not toxic,0
+999210490,Yes the wipeout code makes sure to do that. I have added tests to make sure that's happening.,None: Is not toxic,0
+99913849,```suggestion    const concurrencyLimiter = createSubscriberConcurrencyLimiter();  ```,None: Is not toxic,0
+999848809,how much data past the end of the array we could write? say, `data_size == 1`, we have 15 bytes of padding to the right (because elements have size of 1-byte) and we write 64 bytes at a time. looks like potential segfault on these other 48 bytes, am I missing smth?,None: Is not toxic,0
+99952100,Oops #65663,None: Is not toxic,0
+999832274,going to make it only care about if retcode is anything but 0.,None: Is not toxic,0
+999556480,`not result["m.federate"]` is clearer,None: Is not toxic,0
+999890604,similar as explained above,None: Is not toxic,0
+999636162,``` python syntax = "proto3"; package POGOProtos.Enums;  enum TeamColor {     NEUTRAL = 0;     BLUE = 1;     RED = 2;     YELLOW = 3; } ``` ,None: Is not toxic,0
+999493202,https://github.com/elastic/kibana/pull/57835/commits/608f48dbacc75c6842b84eac804650de03190c1b,None: Is not toxic,0
+999381118,`if(` -\\> `if (`,None: Is not toxic,0
+999672187,oops, nope,None: Is not toxic,0
+999931285,Ah, so, not about having to hold the lock but not holding the lock at a later point.     My personal style would explicitly unlock the lock before calling the callback then: this makes  the intention more explicit and avoids more complicated duplication ... OK?,None: Is not toxic,0
+999950979,Can't find a `AddObjective` Function in the [Lua API page](https://github.com/OpenRA/OpenRA/wiki/Lua-API) but the change works.,None: Is not toxic,0
+999895995,Yes. Thanks! (except it's just JSON Schemas, not actual values so I reworded that).,None: Is not toxic,0
+999466341,yeah, wouldn't it be clearer if we didn't overwrite it? Then we wouldn't have monstrosities like  ``` python call_command("migrate", self.app, self.migrate_from[0][1]) ```  on L 55 ,None: Is not toxic,0
+999296696,I believe we shouldn't need to append the `.native` suffix ourself and generally rely upon Metro to manage this. Also, this extra suffix occurs a few more times in this PR, but I did not call them out individually to avoid creating unnecessary noise. We should likely update those locations as well.   ```suggestion  import { HelpDetailBodyText, HelpDetailImage } from './view-sections';  ```,None: Is not toxic,0
+999580571,just use:  ```nim  doAssert compiles(c.props)  doAssert not copmiles(d.props)  ```,None: Is not toxic,0
+999862157,Can we use a positive `when` in the variant above and remove the conflict? What I mean is:  ```  variant("libbsd", default=(sys.platform != 'darwin'), when='@4.3.3:  ```,None: Is not toxic,0
+999273494,:scream_cat:  ,None: Is not toxic,0
+999792571,I think it's only a problem when you put it on the topmost level. Travis certainly won't care about stuff in functions.,None: Is not toxic,0
+999364079,You can remove this line. There is no BC break in this PR. ,None: Is not toxic,0
+999949170,Yeah you could manually build the object with the babel-types methods like `t.identifier('a')` or use babel-template https://github.com/babel/babel/tree/master/packages/babel-template and then use `path.replaceWith` ,None: Is not toxic,0
+99943813,This parameter should be:    ```  [`Exe of (Loc.t * string) list | `Melange_emit of string]  ```,None: Is not toxic,0
+999790118,:grimacing: grrr fine  i'll allow it  you're still getting a paddling ,None: Is not toxic,0
+999775697,What happens if you `delete[]` NULL? There is a path that call `%(fail)s` before you allocate this. ,None: Is not toxic,0
+999112563,Since we might end up using the bulk type event logger in more places going forward, I would do something similar as we done with other event pipe types, represent them as a struct and potentially add getter/setters init/fini and alloc/free (if you need heap allocation). Since this type is currently only used in Mono's EP implementation you should define this type within Mono specific EP sources, like ep-rt-mono.h/ep-rt-mono.c.,None: Is not toxic,0
+999966085,that's broken,None: Is not toxic,0
+999558610,rename to `nextPath = path.parentPath && path.parentPath.parentPath;`  this can be false / a different type from string, is this ok?,None: Is not toxic,0
+999304407,Layout/TrailingWhitespace: Trailing whitespace detected.,None: Is not toxic,0
+999581612,The explanation makes sense, but I'm afraid that's not the correct way to do it tho :-(   It's introducing a circular dependency, which is why @sofiagvaladze had to split the compute in 15.2[1].    I believe you'll have to do the same thing here    [1] : https://github.com/odoo/odoo/blob/master/addons/hr_expense/models/hr_expense.py#L173,None: Is not toxic,0
+999446660,shall we just filter out nulls when building the tree set?,None: Is not toxic,0
+999428238,Yep, will issue a follow up to clean up some of the regex in `dependencies.yaml`.  It's a bit Wild Wild West in there at this point.,None: Is not toxic,0
+99995279,Does "may be running at reduced power" act as a hint that GENERATOR_STATUS_FLAG_REDUCED_POWER may also be true? In that case you'd just set the other flag right?,None: Is not toxic,0
+999858405,Ah, wait, that's clang-tidy. It hasn't changed after the change from 8 to 9 a month or two ago... curious.,None: Is not toxic,0
+999951549,Why have a breakable loop here (with a while loop in the middle)? if receiver.isStopped is true then the whole thing should shutdown anyways. There should not be a loop around that while loop.  ,None: Is not toxic,0
+999483179,> `'local_package' => $wp_local_package`  We should only use `$wp_local_package` if it's defined, which it's not in unlocalized downloads. ,None: Is not toxic,0
+999314820,@yash982000 I don't think that having readable code is bad. Removing extra lines between different sections of code and different function declarations will only make the code look more congested and untidy. ,None: Is not toxic,0
+999160304,I think I was distracted by the heart attack that this file seems to give my editor. Fixed now.,None: Is not toxic,0
+999381985,There's nothing that actually uses this return var, I'm just gonna nuke it,None: Is not toxic,0
+999946456,What does the `+item.mark` do here? ,None: Is not toxic,0
+999586492,Do you mean creating a new dict in this method and print it or do you mean even do that directly in the SQL query by grouping by `ref, date` ?,None: Is not toxic,0
+999530231,This should probably be reverted ,None: Is not toxic,0
+999888130,Reading this method, I realize I'm not quite sure what remaining_stream_ is counting. There's no comment in the .h file for it. Oh! Is this the remaining *total* streams on the lifetime of the connection? This is not your responsibility as part of this, but if you wouldn't might it would be nice to have a comment in the .h file.,None: Is not toxic,0
+999968531,@sijie the unit test ready covers the case when the new worker config is not set:    https://github.com/apache/pulsar/pull/3536/files#diff-da0caf611f277004fd188d0fc99e3178R179    I will add the config to conf/functions_worker.yml,None: Is not toxic,0
+999382003,You should add See Also section. ,None: Is not toxic,0
+999475856,Commit once after the loop,None: Is not toxic,0
+999646575,We discussed offline: this is needed because validation is done on internal types. Without Version here we would have to validate in conversion that it matches the first item in Versions.,None: Is not toxic,0
+99958351,So we've computed the common inputs dtype, but... we're not saving it anywhere?,None: Is not toxic,0
+99950020,you should probably add a note here that these comments were made by nexis :V ,None: Is not toxic,0
+999973122,What is the purpose of "v4"? Is it related to the version of the navicli program? Should it be defined as a constant somewhere?  What is the expected output of this command? Multiple lines with a single or more values each?,None: Is not toxic,0
+99946283,`HOST_WINDOWS` for this file?,None: Is not toxic,0
+999776878,```suggestion    } // for (auto const& pseudojetTMP : fjJets_)  ```  for readability,None: Is not toxic,0
+999764577,indentation is off here (and also pretty inconsistent in the rest of the method, but this one hurts visually),None: Is not toxic,0
+999477880,Comment seems out of date.,None: Is not toxic,0
+999134346,haha, we should have a new entry # 7.2.0b1 to hold this new preview feature,None: Is not toxic,0
+999598122,\u8fd9\u4e2a\u5730\u65b9\u5f00\u59cb\u63cf\u8ff0\u5e94\u8be5\u662f\u9759\u6001\u56fe\u7684 load\u63a5\u53e3,None: Is not toxic,0
+999709829,@itsjeyd nit: I would suggest extracting this into a method here or in dedicated module; when we get to course discussions (aka DiscussionCourseXBlock) we'll likely need to do something quite similar. ,None: Is not toxic,0
+999627592,This looks like a duplicate since lines 519-520 do the same thing?,None: Is not toxic,0
+999179412,Good stuff! \U0001f44d ,None: Is not toxic,0
+999167640,@hmo-odoo Done.! ,None: Is not toxic,0
+999993678,Shouldn't it contain `&`? Probably this test passes due to #4912.,None: Is not toxic,0
+999712874,You should first apply the PR and then I will do another one that replaces all "public static" by "static public" ,None: Is not toxic,0
+999921964,Now that `b` can be any vector, would it make sense to call `require_one_based_indexing`?    ```suggestion       b    = D.diag       require_one_based_indexing(b)  ```,None: Is not toxic,0
+999934775,I believe we need to have activity here as it's required for timings tracing as it's requested in #827.,None: Is not toxic,0
+999806703,Still necessary? table_info_get_rows was changed to return uint32_t.,None: Is not toxic,0
+999212603,Must've missed it, yes, that is what I was looking for,None: Is not toxic,0
+999956863,thanks for fixing the busted api!,None: Is not toxic,0
+999261451,This gives me chills of the video from Build 2019 haha. I love it.,None: Is not toxic,0
+999198954,can use please use ```TheoryData<U, V, W>```  property instead of ```yield return new object```   eg https://github.com/dotnet/corefx/blob/master/src/Common/tests/Tests/System/IO/PathInternal.Tests.cs#L68,None: Is not toxic,0
+999868799,This is usually needed only at build time to compile Python code. It probably shouldn't be a variant (unless they use it for something else).,None: Is not toxic,0
+999137661,I think this should be named something a little closer to what it does (the name makes it sound like it executes the failing request on the replica), so maybe `executeFailureNoOpOnReplica(..)`?,None: Is not toxic,0
+999784621,use `getTimeDuration()`,None: Is not toxic,0
+999822139,Actually, now that I think about it, it might be best to not add it to the individual items to allow for items added to the menu dynamically after its creation. May not ever happen, but future proofing is rarely bad (if it's still performant and maintainable, of course).,None: Is not toxic,0
+999628910,Also the old code's fault, but mutating lists as I iterate over them always gives me the jeebies,None: Is not toxic,0
+99986897,https://github.com/dotnet/aspnetcore/issues/34411,None: Is not toxic,0
+999903297,Newline here.,None: Is not toxic,0
+999958386,Let's mark conversations resolved once all the changes are added,None: Is not toxic,0
+999338192,I think that talking about the Angular compiler here is correct. The CLI is a layer above this.,None: Is not toxic,0
+999762317,Updated the explanation. Please comment on its satisfactoriness.,None: Is not toxic,0
+999321289,I've created a PR for this. https://github.com/Alluxio/alluxio/pull/3065  Can you try that?  Personally, I think it is better to set ALLUXIO_RAM_FOLDER as a mount point since it is actually is when the ramdisk is not mounted manually. alluxio.worker.data.folder is used to set the subdir. So i think it is better to keep it. ,None: Is not toxic,0
+999689438,Basic security HUDs use the SECURITY_ADVANCED hud_type as well. That is the HUD layer that gives you all the security information. Nothing in the code currently uses SECURITY_BASIC, which is already designed to do exactly what I intend it to do. Adding a copy/paste of the code on the off-chance that this gets drastically changed in the future when it hasn't been touched in forever is bad spaghetti,None: Is not toxic,0
+999457366,```suggestion    pname = "infnoise";    version = "2019-08-12";  ```,None: Is not toxic,0
+999894865,Yeah, gone now, sorry for that.  ,None: Is not toxic,0
+999301609,Maybe it happened when switching from another branch to this one while using the same ES cluster? I'm extracting this logic into a function and making it a little more robust with guards around the cases where currentVersions or targetVersions are undefined.,None: Is not toxic,0
+999124941,throw/crash in this case?  Otherwise one can get bookie started in an unclear state without data correctness guarantees later,None: Is not toxic,0
+99911823,Please see my comment above https://github.com/Homebrew/homebrew/pull/27307/files#r10405984 regarding the command. As per aws-cli install documentation: https://github.com/aws/aws-cli#command-completion.  > Also: we tell people how to do this so omit it.  What do you mean? ,None: Is not toxic,0
+999498379,taints should be aligned with metadata  ```      spec:        metadata:          creationTimestamp: null          labels:            node-role.kubernetes.io/infra: ""        taints:        - key: node-role.kubernetes.io/infra          effect: NoSchedule        providerSpec:  ```,None: Is not toxic,0
+999990894,This might make remote calls.  Try to refactor so the remote lookup happens in `Run` ,None: Is not toxic,0
+999216461,Yes, you are right. I was attempting to cover `salt-call --local` cases and didn't even think about master/minion. Duh. My bad. ,None: Is not toxic,0
+999202342,This should probably just be removed. People should either use `GenerateDocumentationFile` or they should use VS when they are in VS.,None: Is not toxic,0
+999655582,@repsac We could manually populate a dictionary. Should be just copy and paste of this snippet above, shouldn't it? ,None: Is not toxic,0
+999101394,since this is so many things, ok here with just Exception (put a ``# noqa: E722`` to disable the warning),None: Is not toxic,0
+999538609,trailing whitespace,None: Is not toxic,0
+999647983,Thanks @dopplershift, I've made those changes.,None: Is not toxic,0
+999967850,integer seconds,None: Is not toxic,0
+999140416,We should probably have a test case for the DB change but simply adding an add-on without a GUID does not seem to work \U0001f937 ,None: Is not toxic,0
+999332226,I really like this PR, thank you!     How do you feel about changing `Config` to `Environment` ? I think that might read slightly nicer.,None: Is not toxic,0
+999939927,No such thing?,None: Is not toxic,0
+99913409,Add a main function here, so we can run it separately.,None: Is not toxic,0
+999396833,splitted a new PL "leader-election",None: Is not toxic,0
+999800614,Sure, just move it to the top. @vadmeste ,None: Is not toxic,0
+999269893,Pretty slick! :),None: Is not toxic,0
+999883678,@iamareebjamal understood, will do this.,None: Is not toxic,0
+999119211,It seems that this file in `x-pack` must be manually updated now. @ruflin do you think that I should open an issue to automate this when running `make update` from OSS?,None: Is not toxic,0
+999409886,it doesn't look like the `number` type assertions are needed here.  they're also not need for the call to `getLatestDataOrBucketTimestamp`,None: Is not toxic,0
+999413064,Yes. Changed accordingly. ,None: Is not toxic,0
+999619971,Ah, got it. It's the class, not the interface.,None: Is not toxic,0
+999301514,That's not good. Would you mind opening an issue about this on Jest's bugtracker? ,None: Is not toxic,0
+999943138,Online merging is evil :sweat:. Noted for the future and removed redundant block.,None: Is not toxic,0
+999180728,I believe you should use `export = thumbsupply` instead of `export default thumbsupply` here, since the original package implementation exports this as `module.exports = new ThumbSupply()`.,None: Is not toxic,0
+999176538,this will need to be a more general description if it's a shared param,None: Is not toxic,0
+999970023,why would they be ash walkers they are literally the opposite of them, a secret society royalty,None: Is not toxic,0
+999312406,This isn't an exact replacement: the previous code would raise an exception if the feedback thread doesn't exist & this will result in a None exception. I think we should try to preserve the more contextual exception (e.g. failed to retrieve the feedback thread for a specific user/thread).,None: Is not toxic,0
+999557640,@SaraVieira This can just be  ```suggestion        onClick={editor.forkSandboxClicked}  ```,None: Is not toxic,0
+999235543,I don't find the recommended order of this modifier in the ts doc , so I think we should be consistent with C#  ---  In reply to: [80485982](https://github.com/dotnet/docfx/pull/716#discussion_r80485982) [](ancestors = 80485982) ,None: Is not toxic,0
+999268621,That's what I was thinking. I don't want us to start relying on this null-ok behavior in other places. I don't particularly want to build some fancy abstraction for this either. Any ideas on something a little more defensive than this but not super overkill if we're going to rip it out?,None: Is not toxic,0
+999885546,Yup, done. Was just a larger change.,None: Is not toxic,0
+999124236,Yep, thanks for the report, and sorry for questioning you ,None: Is not toxic,0
+999770728,Why not :),None: Is not toxic,0
+999150835,@chsienki Does this align with your work as well?,None: Is not toxic,0
+999575473,s/so much/that much/,None: Is not toxic,0
+999604279,if it were just used inside the component and anywhere else, I would put it inside the component file,None: Is not toxic,0
+99962591,maybe  ```  lastNum           = *ReadTxIndexTail(db)  ```  ? ,None: Is not toxic,0
+999738369,```suggestion  createMediaStreamDestination();  ```,None: Is not toxic,0
+99982276,Thank you for the suggestion.  I update the file based on the software license page.  https://fastcopy.jp/help/fastcopy_eng.htm#license,None: Is not toxic,0
+999250450,\u8ffd\u52a0\u3044\u305f\u3060\u3044\u305f\u3053\u3068\u3092\u78ba\u8a8d\u3057\u307e\u3057\u305f,None: Is not toxic,0
+999684536,nit: Remove extra brackets around `frame.TempDictValues` or add a missing cast to `IList`.,None: Is not toxic,0
+999167779,Generally we don't put the note label on a different line like this, do we?,None: Is not toxic,0
+999569467,It's possible. I get a little concerned when libraries put all their own retry logic under the cover as they may not understand a larger symptom of what is going on that they should stop.    If you want I can move it down to the lower layer.,None: Is not toxic,0
+999302534,/cc @thockin ,None: Is not toxic,0
+999346566,Fix in commit `b806511`,None: Is not toxic,0
+999144395,I notice Travis doesn't work with so well when there's a `set +e` before the script call, but since that's not the case here, we should be safe anyhow. `travis_terminate` kinda forces it to work.,None: Is not toxic,0
+999565561,This was from [main](https://github.com/hashicorp/vault/blob/main/api/sys_raft.go#L177-L188) but indeed looks like it can be removed.,None: Is not toxic,0
+99942978,Ah yeah, so the first impl block is annotated with `#[pymethods]` which mean that those methods are exposed to the python layer, and as such have strict requirements on what types can be used. The second impl block is just standard Rust methods.,None: Is not toxic,0
+999559323,I agree - this condition should be sufficient.  With both conditions, we will end up not using batch fetch or push based shuffle for coalasced partitions, right ?,None: Is not toxic,0
+999126789,agreed. will fix that,None: Is not toxic,0
+999594390,plugins should not have separate headers,None: Is not toxic,0
+99948642,(nit) Fix comment. ,None: Is not toxic,0
+999446538,Unbreaks Windows build:  ```suggestion        UV_REQ_INIT(handle->loop, req, UV_ACCEPT);  ```,None: Is not toxic,0
+999777849,I don't like this as it contains mixed indentation, both spaces and tabs. ,None: Is not toxic,0
+999673174,Whoops :grimacing:  ,None: Is not toxic,0
+999894295,Oh wow, that's a thing...I guess this isn't being enforced sitewide yet? It would be nice if the linter could fix that too.,None: Is not toxic,0
+999156535,Cool - this is a nice way to do this,None: Is not toxic,0
+999622834,This might be a leftover from what a really wanted to do.  On the other hand it might be a nice convenience,  after all we do map two maps for path and request parameters as well as individual parameters  ,None: Is not toxic,0
+999727706,Ouch, should be gone now :) ,None: Is not toxic,0
+999391107,This should be a normal for-loop for better performance.,None: Is not toxic,0
+999501288,There should be no size limitation for urls, but passing a quite large load settings could be crazy. I changed loadSettings.windowState to be sent via IPC when user read it, which should get around of this. ,None: Is not toxic,0
+99956155,Maybe we need a more descriptive name? ObservableResponseWriter? ResponseWriterWithStatus?,None: Is not toxic,0
+999804810,I think folks have been splitting this string up since it makes the column in the docs massive.,None: Is not toxic,0
+999119290,It's not a boolean...,None: Is not toxic,0
+999256345,Thanks @chrisb83 @tupui!,None: Is not toxic,0
+999397845,This is a pretty scary method. 1) It has the same name as a variable that it initializes, but it isn't clear when to use the variable vs this method. 2) If called twice, it runs everything again, potentially blindly overwriting activeHedges. Since this is called from createSubstream, I think it is broken. 3) It's non-obvious that asking for the hedging policy sets the retry policy.,None: Is not toxic,0
+999205066,You're not the law, pal.,None: Is not toxic,0
+99978426,hmm, `reveal_type(result)` entering this block is object. probably need to take control of the type of result before this. does adding type annotations to  `_recast_result` help?,None: Is not toxic,0
+999157643,https://github.com/JuliaLang/julia/pull/36355,None: Is not toxic,0
+999180731,aesthetics :grimacing:   ```suggestion  \t\t\tconst [ldapUser] = users;  ```,None: Is not toxic,0
+999999052,I renamed this command to `spack url summary`. As the person who developed it, the number of times I've accidentally ran `spack test url` instead is embarrassing. ,None: Is not toxic,0
+999151784,Yup, as we already have a property for that in `TrainingTypePlugin`,None: Is not toxic,0
+99975617,I'm pretty sure that will work better yes :joy:  ![635412533686232669](https://cloud.githubusercontent.com/assets/904790/6096659/85312342-af9e-11e4-9501-abeb84a299d6.png) ,None: Is not toxic,0
+999269565,I'm not sure why `sha1sum` is run here. It should be possible to just put both `.conf` files (one of which is currently missing as far as I can see) directly into the seed corpus.,None: Is not toxic,0
+999468163,```suggestion  \tr_hand = /obj/item/tank/internals/plasmaman/belt/full  ```,None: Is not toxic,0
+999189213,Oh la la! Great catch.,None: Is not toxic,0
+999315366,This is a subset of the line above... But ok, it doesn't hurt,None: Is not toxic,0
+999303551,You're right. Never mind @aditidugar. ,None: Is not toxic,0
+999510213,mypy complains if this inheritance isn't here. I did not originally have it inherit, but this seemed like the easiest way to get it to shut up.,None: Is not toxic,0
+999995168,Oops, you're right. Sublime betrayed me, it usually detects how to indent based on the rest of the file :smile: Sorry. ,None: Is not toxic,0
+999254373,That can also work :) ,None: Is not toxic,0
+999445142,Should this have stayed 16, or should we remove the comment on how 16 is optimal?,None: Is not toxic,0
+999594242,:thinking: Will it always be there even if there are results?    Maybe I'm assuming the cards that `numCards` represent are tied to the results that the `no-results` div would take the place of (in my mind). Is that not the case? (Vague question, I know. Sorry. :grimacing:),None: Is not toxic,0
+999490399,Like my smart toaster! "toast is done".    I'll get this coded up when I wake up unless someone else wants to give it a whack before then. ,None: Is not toxic,0
+999954615,I love how pessimistic this code is. "Let's make sure the list I just made with more than one elements has at least one element after I maybe take one away." ,None: Is not toxic,0
+999513132,```suggestion  **XQuery** is a computer language for updating, retrieving, and calculating data in {{glossary("XML")}} databases.    It is semantically similar to {{Glossary("SQL")}}. It was developed by the {{Glossary("W3C")}}'s XML Query working group in collaboration with XSL working group for the development of [XSLT](/en-US/docs/Web/XSLT) 2.0.  The two groups share responsibilities for XPath, which is a subset of XQuery.  ```,None: Is not toxic,0
+999650626,Yep, 90% of the hacks in our Python package are for supporting externals. Reading https://ffy00.github.io/blog/02-python-debian-and-the-install-locations/ may make you cry lol.,None: Is not toxic,0
+999702430,Yup, no race detected! Doesn't mean they aren't racy. Under what conditions do you see a race?,None: Is not toxic,0
+999107756,No, but there's a pretty good chance I'm going to fix that shortly.  Flat 5 days for bicycles or APCs annoys me.,None: Is not toxic,0
+999204023,No, it doesn't.,None: Is not toxic,0
+999752574,Just for my own understanding, the only reason with it is `<T extends Object>` here instead of just `<T>` is because `toPrimitives` returns an `Object` and the generic property `value` has to be at least a subclass of `Object`?,None: Is not toxic,0
+999849553,just `nodeCIDRs` ? ,None: Is not toxic,0
+999114496,This should at least track `dir_`, I think, because it owns that object? i.e.    ```suggestion      if (dir_ != nullptr) tracker->TrackFieldWithSize("dir", sizeof(*dir_));    }  ```    (And then unset `dir_` to `nullptr` after the close operations. If that seems unnecessary, you can also just remove the conditional, I guess.),None: Is not toxic,0
+999987718,Validating schemas is a little complicated becuase we need the types to do full validation. Thus their validation class cannot just be annotations, but actually involve more logic after we extract the types. Thus in the ValidatorImpls class, validation of schemas is done without using annotations,None: Is not toxic,0
+999494939,No, that was a typo - thanks for catching it,None: Is not toxic,0
+999757063,I don't see how it could be more descriptive. lodash = _. Any suggestions?,None: Is not toxic,0
+999340419,Not changed. Had to disable because the linter wouldn't let me commit otherwise.,None: Is not toxic,0
+999712456,I don't think we'll ever have that case due to how the env array is setup in the builder, but I like the idea of being extra careful so I'll make it return "" in that case, I think its safe to assume that var= and var should be treated the same - just replace with empty string. ,None: Is not toxic,0
+99978148,private, or define explicit return type ,None: Is not toxic,0
+999897381,Yup, fixed.,None: Is not toxic,0
+999824032,RubyMine get whiny about double quotes when singles will do... Interesting,None: Is not toxic,0
+999342113,It does work, however I would be happy to remove the option; leaving it in preserves current behavior.,None: Is not toxic,0
+999605421,I'd spell out HA here, and probably in general? :man_shrugging: unless it is an important industry term? ,None: Is not toxic,0
+99998956,Pretty minor but is it digged or dug? Maybe even broken? Digged just doesn\u2019t sound right\u2026,None: Is not toxic,0
+999797964,OK, removed.,None: Is not toxic,0
+999628108,```suggestion  \tuint position; //xyz 7 bit packed, extra 11 bits for neighbors  ```,None: Is not toxic,0
+999954226,1. you can cache this and precompile for some speed (not sure how fast this currently is and if this will actually make any observable difference)  2. Might be worth to comment some example stuff it matches so you don't have to decode it when reading code \U0001f604 ,None: Is not toxic,0
+999548688,> the problem looks to be somewhere else    Indeed, I add it for `FuncItem` and `ClassDef`, but not for module target, will fix.,None: Is not toxic,0
+999625104,Wouldn't it make more sense to keep `ResponseTrait` as name for the trait dealing with all responses, and use something like `TransportResponseTrait` for transport-level responses instead ?,None: Is not toxic,0
+999627669,I would prefer we define that `$(RefRootPath)$(TargetGroup)` in dir.props with the other paths. ,None: Is not toxic,0
+999654025,ouch, don't know how I missed that. good catch and thanks! updated.,None: Is not toxic,0
+999640680,taunts usefulness takes a pretty solid hit with the lack of dedicateable leads but with that speed i could keep it on nevertheless  dtail+roar is here like if we're having one why not both, and hazard shuffling + the explosion mindgame sound pretty swell in addition to general phazing util,None: Is not toxic,0
+999152198,and another one: class names should be CamelCase ,None: Is not toxic,0
+999376167,@johnSchnake no strong opinions on my side.  let's defer to the `/test` approvers on the decision here: @timothysc @andrewsykim @oomichi     > This has now been moved to v1.17 so it will have to stall for a bit    at least, until the 10th of September when code freeze is lifted.  ,None: Is not toxic,0
+999519048,It's pretty hard to get here as soon as we've dropped `fromStream` mocking,None: Is not toxic,0
+999779479,https://github.com/dotnet/runtime/issues/6639,None: Is not toxic,0
+9991369,From within the formula, what's the proper way to find /usr/local/include? (Homebrew might be somewhere else, right?) ,None: Is not toxic,0
+999899593,Yeah, krokodil is REAL boring now.,None: Is not toxic,0
+999460080,```suggestion  The template associated with a component defines the component's _host element_ (the element into which the component's template is rendered).  ```    Given that "projection" is already an overloaded term in Angular.,None: Is not toxic,0
+999978839,if you make type a string, you don't have the need to expose internal definitions like ProxyType ,None: Is not toxic,0
+999256033,I mean _I_ know that `31m` is red, but don't ask me about any other colours,None: Is not toxic,0
+999996577,why not int64?,None: Is not toxic,0
+99975024,nit: move it before/after L37?,None: Is not toxic,0
+999663892,Shared assets are kind of a pain in how our sphinx is setup. For debugkit I ended up having to move assets into place with make. We could do that for the book as well, just takes doing.,None: Is not toxic,0
+999827174,nice this is pretty cool :),None: Is not toxic,0
+999563943,Don't know what a thing_storm is so I'd rather not touch it if that's the case,None: Is not toxic,0
+999207714,That's a mouthful.,None: Is not toxic,0
+999389346,Yep, I was about to suggest `<` instead of `=`.,None: Is not toxic,0
+999600989,huh? oops! ,None: Is not toxic,0
+999729967,`spglib` and `traits` are not required as dependencies of `pyxem`. It looks to me that some of the documentation regarding pyxem installation from source is out of date.,None: Is not toxic,0
+999724520,not if ConsumerIterator is to implement this interface since otherwise backwards compatibility would be broken ,None: Is not toxic,0
+999868769,extract constant,None: Is not toxic,0
+999852456,Line is too long. [109/80],None: Is not toxic,0
+999233143,Wow.. I don't think I have seen anyone pose it like that... but it just makes perfect sense. \U0001f602 ,None: Is not toxic,0
+999375845,I forgot about them lol ,None: Is not toxic,0
+999973425,That's an incredibly long-term todo.,None: Is not toxic,0
+999345445,Changed in commit 3.,None: Is not toxic,0
+999426978,Suggestion: And again, it it simpler to have one call to `ssl_parse_inner_plaintext()` with a more complex condition?,None: Is not toxic,0
+999534997,Here is the fundamental clou: `related='journal_id.company_id'`,None: Is not toxic,0
+999208302,Should RS-514 be added to this list?,None: Is not toxic,0
+999133138,Gotcha, makes sense.,None: Is not toxic,0
+999731550,it's to also avoid extra leading icons, since you can't assume you have a previous item    ,None: Is not toxic,0
+999995097,There we go,None: Is not toxic,0
+99943825,Stray space before `/*`,None: Is not toxic,0
+999847886,Yes, we need to elaborate more about the use case and limitation, but to start we have defined the list of policies.,None: Is not toxic,0
+999180845,`RunInference` uses a Beam's built-in transform `BatchElements`, which batches elements (it means that it consumes a PCollection of `tf.train.Example` and produces a PCollection of `List[tf.train.Example]`). Thanks to that, multiple input items could be sent using a single HTTP request.,None: Is not toxic,0
+999271984,https://github.com/ansible/ansible/blob/20bf02f/lib/ansible/modules/cloud/docker/docker_container.py,None: Is not toxic,0
+999629526,this looks really silly, but it's not the fault of this PR - the same function repeated multiple times.,None: Is not toxic,0
+999209803,This whole line is a bit crazy and precedence of operations is super hard to read... can you add some parenthesis to make this clearer please?  Like:  ```suggestion                                      : (details.displayName || null)}  ```  But not sure that's what you meant.,None: Is not toxic,0
+999481850,I see, I definitely would like to fix this, would it be helpful to use `select_for_update()` and `@transaction.atomic`?  I would be very grateful if you could give me a hint as to whether this is a good approach or if there might be a better one.  ,None: Is not toxic,0
+999275312,Maybe action_retry ?,None: Is not toxic,0
+999931667,These constraints can be improved using `{= version}`. It's not a blocker but just fwi for next time,None: Is not toxic,0
+999570180,Oops, yup. good catch! ,None: Is not toxic,0
+999275411,What is this line for?,None: Is not toxic,0
+99978201,Displays the contents of a file within an allocation ,None: Is not toxic,0
+999499929,`assert.strictEqual` ,None: Is not toxic,0
+99945727,Shall we be more explicit here that the `content` is `task_content` rather than the `value_content`?,None: Is not toxic,0
+999347030,\U0001f64c awesome!,None: Is not toxic,0
+999140505,Can you clarify what a "subscription" is and maybe cross link to relevant xDS/APIv2 docs? Maybe the title of this should be xDS subscription? WDYT? (Basically I think to the casual reader it won't be clear what this page is about),None: Is not toxic,0
+99921382,Yup, done :) ,None: Is not toxic,0
+999290337,```suggestion  When you open your pull-request it may be approved for review. If so, the full  ```,None: Is not toxic,0
+999751311,Now I just passing down props,None: Is not toxic,0
+999150251,Yeah.  That was a bit of quick'n'dirty cut'n'pasting.  There's a load of tinkering I still need to do (and probably a few more params to remove).,None: Is not toxic,0
+999942202,It's unclear to me how asyncReturnValue differs from returnValue from earlier above, which is returned from handleSleep?,None: Is not toxic,0
+999711264,This seems pretty in the weeds to me and adds a technical detail to an already long docstring.  I really think the user who wanted to write a png to standard out just didn't realize that a png is not a text format, because I can't see what the use is in dumping the contents to stdout.  ,None: Is not toxic,0
+999476063,Got it, I'll split it.,None: Is not toxic,0
+999161056,Ah oh well,None: Is not toxic,0
+999912318,Same applies here,None: Is not toxic,0
+999225222,```suggestion    > **Note:** Use CSS for styling MathML whenever possible. The `mathcolor` attribute should only be included for applications that are not CSS-aware and will be overridden by the CSS `color` property , if set.    ```,None: Is not toxic,0
+999645526,oh, oops :+1:,None: Is not toxic,0
+999111948,Done in 9a96604fc814869ecb594340ace7a1325230b05b,None: Is not toxic,0
+999924422,oh, bad, `&required_cpus` !,None: Is not toxic,0
+999937024,can you do this (does it work?),None: Is not toxic,0
+999622003,It can go here if that's the expected default value. We call `WikiFactoryLoader::LocalToGlobalPermissions( $wgGroupPermissionsLocal );` at the end of LocalSettings (`$wgGroupPermissionsLocal` is the WikiFactory variable for local permission changes per wikia), so this can still be overridden in WikiFactory. ,None: Is not toxic,0
+999635064,I think in other locations we add a short description here, something like;    ```  * [id](secret_ls.md#id) (secret's ID)  * [label](secret_ls.md#label) (`label=<key>` or `label=<key>=<value>`)  * [name](secret_ls.md#name) (secret's name)  ```    Do we need `names` (plural) here? I know we have "names" for `docker ps` because of historical reasons (linked containers), but I don't think it's needed for secrets?,None: Is not toxic,0
+999260856,```suggestion                         '--sip-incdir=' + python_include_dir,  ```,None: Is not toxic,0
+999366279,This might come from the migration when I did the doc restructuring.,None: Is not toxic,0
+999302986,Sure. It's just an example. I can change it.,None: Is not toxic,0
+999861148,I suppose it is this: https://docs.microsoft.com/en-us/dotnet/api/system.runtime.interopservices._exception?view=netframework-4.8,None: Is not toxic,0
+999687812,Thanks. I've fixed this and plan to include the change in the next iteration.,None: Is not toxic,0
+999353065,I didn't see an extra space. Would you mind to point out? \U0001f97a,None: Is not toxic,0
+999385928,Ow wow. Good job catching this. ,None: Is not toxic,0
+999873442,Right, thanks, I'm just used to `Immutable*` collections. Updated. ,None: Is not toxic,0
+999192432,Thank you for the review! I have added this information.,None: Is not toxic,0
+999596002,Oh neat, I didn't know that we had standardized around that.,None: Is not toxic,0
+999632425,Yes, and I'd prefer to keep this in `DatetimeIndex.__iter__` unless it's going to be used elsewhere.    ,None: Is not toxic,0
+999583492,Actually, we never "return" any indices.  That should be changed.  Good catch.,None: Is not toxic,0
+999804474,what happens if the `currentPathSegment` is neither of these segment types? Could you add a test case for that. ,None: Is not toxic,0
+999700588,This is fine, no value or `false` is the same in this case. We can't use an extension method since we are operating on the annotations directly.,None: Is not toxic,0
+999665566,Ok will do,None: Is not toxic,0
+999225562,is it still necessary to move the creation of GatewayMetaState here?,None: Is not toxic,0
+999219722,Here too. ,None: Is not toxic,0
+999468520,This seems pretty ok to me, all types are there, what do you, @andy-ms, found missing? If I look in VSCode everything has it's type...  ,None: Is not toxic,0
+999725328,https://github.com/rust-lang/rust/issues/71651,None: Is not toxic,0
+999302896,You probably want to anchor it back down too,None: Is not toxic,0
+999975642,Yeah, this is gonna be a pain to sort out.  Aux loader was not written by me so its gonna take some work to chase all of the excess spaces.,None: Is not toxic,0
+999859228,Pretty bad type name and I don't understand why it should be interface at all. ,None: Is not toxic,0
+999978430,hot tip lads and lassies: `yarn prettier:fix` doesn't fix `it.only`.,None: Is not toxic,0
+999624153,Thank you so much @mansiag for the suggestions. :smile:  I really appreciate it.,None: Is not toxic,0
+999550165,Sure, I pushed e346a0631d86a97c51877bb8045d86c28d0c908b,None: Is not toxic,0
+999850273,```suggestion  You can also set the label  ```,None: Is not toxic,0
+999787294,I was actually wondering why this was done and guessed that the calls to ListBase instead of List here are intentional, a kind of trade of. If this is not the case I'll happily clean this up :+1: ,None: Is not toxic,0
+999693324,Seems like an unrelated style change. Maybe split this out into its own commit?,None: Is not toxic,0
+999497132,Would require the mill library to support typing?,None: Is not toxic,0
+999512362,(oops, I didn't get to this),None: Is not toxic,0
+999983120,I think we should follow mqtt light and call it schema.,None: Is not toxic,0
+999709013,Yeah, that seems like a good idea to me,None: Is not toxic,0
+999759131,you can\u2019t be serious \u2026,None: Is not toxic,0
+999495275,If this doesn't work try to enclose soem parts in `()`,None: Is not toxic,0
+999141918,Picked up the `by` in adf5ca0732 -> 2c77ff9ce2,None: Is not toxic,0
+999699917,(Oh, doesn't matter: I see it's a hold-over from the old days where `~[0, .. 32]` would construct a `~[int]`, not a `~([int, .. 32])`.) ,None: Is not toxic,0
+999161133,Should DebugMode also be guarded against closed connection drains?,None: Is not toxic,0
+999157858,nit: might want to consider not using anonymous functions in the selects,None: Is not toxic,0
+999571227,That was sloppy.,None: Is not toxic,0
+999859761,Is this comment still relevant?  Also the second line makes my head hurt.,None: Is not toxic,0
+999668557,Woops, I've no idea. Fixing this.,None: Is not toxic,0
+999396511,The deployment stats panel needs bottom padding I think:    ![image](https://user-images.githubusercontent.com/7405507/141969417-eabcd406-4948-43d2-884d-bf1b09333cf6.png)  ,None: Is not toxic,0
+999403019,More importantly: As far as I can tell, that change is [already present in the tests.yml file](https://github.com/Azure/azure-sdk-for-python/blob/5916ca1512fccdb92a678a002a86c34757773be2/sdk/attestation/tests.yml#L10-L11).    Is there a different change I need to make to enable this?  ,None: Is not toxic,0
+999843654,Any chance of a `test do` block down here? The bot will moan at you without one :). Doesn't have to be hugely complicated. CMake's own test is [pretty simple](https://github.com/Homebrew/homebrew/blob/master/Library/Formula/cmake.rb#L115-L118). ,None: Is not toxic,0
+999243789,they can provide a http link or a s3 bucket path?  or they can only provide HTTP link?,None: Is not toxic,0
+99937214,I guess we are going to address this in a subsequent PR, right?,None: Is not toxic,0
+999801170,there are float tol and uint8 tol. `sharpness_factor=0.2` avoids uint8 tol issue. `closeness_kwargs={"atol": 1e-6, "rtol": 1e-6},` helps with float tol issue,None: Is not toxic,0
+999199326,What package are we downloading here? Since we aren't slicing can't we skip uploading then downloading?,None: Is not toxic,0
+999652674,Along these lines, let's just have a single option that controls the topic tag. If it is empty, the default, don't add the tag:  ```  ## If set, add the topic with the given tagkey to all metrics.  ##   ex: topic_tag = "topic"  # topic_tag = ""  ```,None: Is not toxic,0
+999576327,Ah, yep, it's the wrong way around indeed. Will fix.,None: Is not toxic,0
+99994882,https://github.com/jenkinsci/jenkins/pull/4546,None: Is not toxic,0
+999563180,I think we should pass a correct condition (`leftKeys` and `rightKeys`) into `CartesianProductExec` instead of removing the hint:   https://github.com/apache/spark/blob/ac6406e7571027ba61193452d7a54f7895d2cbdc/sql/core/src/main/scala/org/apache/spark/sql/execution/SparkStrategies.scala#L202,None: Is not toxic,0
+999323394,Oh right, that could be it... ,None: Is not toxic,0
+99930105,Probably clearer if we eliminate the passive voice: "If you would like to use multiple filters, pass multiple flags (e.g.,..." ,None: Is not toxic,0
+99975233,Should there be assertions that the Authors + translation were loaded?,None: Is not toxic,0
+99992432,I guess you can use `fetchurl` here.,None: Is not toxic,0
+999343657,:+1:     I've been gunshy about syntactic sugar that I've misused recently, but it's definitely time to get over that,None: Is not toxic,0
+999749315,Apparently there was for WaffleFlags but not for a switch https://github.com/edx/edx-platform/pull/18390,None: Is not toxic,0
+999159519,Whoops.  I had accidentally turned off my linters!  Fixed.  (And rebased, just in case.),None: Is not toxic,0
+999497164,This is special, I'm just globally configuring auto value and auto service for all the main and test source sets for all projects that apply the Java nature,None: Is not toxic,0
+999852014,This isn't required - only called once, and they're zeroed as part of the bss  ,None: Is not toxic,0
+999359967,same as above, `pre-stop-hook` script is still relying on k8s api calls.,None: Is not toxic,0
+999730258,ouch, my java collections skills are obviously lacking ,None: Is not toxic,0
+999431288,Updated - thanks for the tip. ,None: Is not toxic,0
+999978272,Nose has this irritating habit of using the docstring as the test name in its output, which can make it difficult to find the method corresponding to a test failure.  I've added these docstrings back in as comments; I've also updated some of the new tests with comments describing what they're testing. ,None: Is not toxic,0
+999741157,why make this 11 instead of n+1  the git blame might get funky as a result,None: Is not toxic,0
+999987192,Oh boy.  Here we go again. ,None: Is not toxic,0
+999541151,Let's just remove this for now -- maybe leave a comment.  Source is still around in the repo, but  kill all the commented-out source.,None: Is not toxic,0
+999816317,Dead code ,None: Is not toxic,0
+999944783,Yup, but order matters for consistency, so put `url` after `sha256`. ,None: Is not toxic,0
+999266056,For curiosity, can a user mix and match signing_key and signing_certificates? Ie, can they provide a signing_key on instantiation of the client and provide the certificate on the call?,None: Is not toxic,0
+999753914,Use `configMaps` to match the property name,None: Is not toxic,0
+999149670,No, we have real documentation for that. ,None: Is not toxic,0
+999156324,I mean using a alpha value < 1 for the color so the darker grays automatically build up with each nesting layer.,None: Is not toxic,0
+999794342,This blank line at the end of the file will make flake8 mad,None: Is not toxic,0
+999669422,https://mypy.readthedocs.io/en/latest/casts.html,None: Is not toxic,0
+999793494,It's the bug,None: Is not toxic,0
+999182298,????????????,None: Is not toxic,0
+999424162,Hm, pretty sure I was seeing a double deletion, and the pointer was cleared in detach mutation.,None: Is not toxic,0
+999680279,Replace `,` with `:`,None: Is not toxic,0
+999644009,just a note on this comment, isn't this using HW SPI support underneath (not software SPI, ie bit banging),None: Is not toxic,0
+999495588,We're doing this pretty much all over now, so never mind.,None: Is not toxic,0
+99985680,No. You could include columns in the CSV defining the version range between which to test with that config, skipping versions outside that range. But the key point here is that to get complete coverage we need to automate this, which means not relying on an annotation to drive the values, but that generated file I described.,None: Is not toxic,0
+999625832,but you can see here that the 404 was there before - you just changed the order. And this is what puzzles me: tons of your  vcr additions are from 2018. Did you edit that or just fight with vcr madness?,None: Is not toxic,0
+999259599,This prop is used for addressing the issue that originally was fixed by using `PanResponder` in `KeyboardAvoidingView` component on iOS.,None: Is not toxic,0
+999814964,Remove extra space.,None: Is not toxic,0
+999677250,fixed, ty  ,None: Is not toxic,0
+999249085,Add a comment to describe the whole section and why we're doing it so future readers understand. ,None: Is not toxic,0
+999267406,Ah okay, it's probably fine then.    Just for reference, "captured in a remote function/actor" means something like this:  ```python  x = ray.put(...)  @ray.remote  def foo():    ray.get(x)  # x is captured.  ```  Not sure if this is even possible in java.,None: Is not toxic,0
+999154542,Nit: unused import?,None: Is not toxic,0
+999221713,> I think it should either get initialized always (to None), or at least the doc should get fixed (both places above).    I disagree. The text is the same as for other syntax errors fields. It says:    > attr:`end_offset` For syntax errors    the same way offset is also for syntax errors:    > :attr:`offset` For syntax errors    The thing here is that end_offset can be None if not present even for syntax errors.,None: Is not toxic,0
+999895984,```suggestion  In addition, JavaScript allows using [Unicode escape sequences](#unicode_escape_sequences) in the form of `\\u0000` or `\\u{000000}` in identifiers, which encode the same string value as the actual Unicode characters. For example, \u4f60\u597d and \\u4f60\\u597d are the same identifiers:  ```,None: Is not toxic,0
+999175574,```suggestion    "article6link": "https://www.freecodecamp.org/news/the-model-view-controller-pattern-mvc-architecture-and-frameworks-explained/",  ```,None: Is not toxic,0
+999482027,If someone ever adds list of generators I will eat my shoe. ,None: Is not toxic,0
+999512003,How about just `r.SphericalRepresentation(270*u.deg, 30*u.deg, 20*u.km/u.s)`?  (If you don't go with my other suggestion above),None: Is not toxic,0
+999143889,I'd rather clear their preference than set it to something that might not be their preference. ,None: Is not toxic,0
+999578766,It's my fault.,None: Is not toxic,0
+999645202,Right, it's used to limit parallelization across projects:  https://github.com/dotnet/aspnetcore/blob/52eff90fbcfca39b7eb58baad597df6a99a542b0/src/SignalR/Directory.Build.targets#L5-L6    I don't think you'd want any of these IIS tests running in parallel since they interact with the global IIS service, so they should all be in unique groups.,None: Is not toxic,0
+999130336,I know, speed style, but:  ``` cookie foreach (beat.setCookie(_)) ``` ,None: Is not toxic,0
+999530238,No apologies necessary!,None: Is not toxic,0
+999613755,Progress! :trollface: ,None: Is not toxic,0
+999430033,Please remove this empty line.,None: Is not toxic,0
+999207779,Weren't you the one who wanted it to auto-pickup? ,None: Is not toxic,0
+999988590,How about:  ```golang  if partPath.isTablePath {      scan, partialCost, rowCount = ds.convertToPartialTableScan(prop, partPath)  } else {      scan, partialCost, rowCount = ds.convertToPartialIndexScan(prop, partPath)  }  scans = append(scans, scan)  totalCost += partialCost  totalRowCount += rowCount  ```,None: Is not toxic,0
+999931507,The map editor to fix this issue is garbo to say the least, but I'll see around to putting it back into the Birdnigger Raider shuttle. Not that Horizon is in circulation or even in development (since Plosky is just making a new map/version outright anyway).,None: Is not toxic,0
+9998613,Oh dear, will fix!,None: Is not toxic,0
+999912893,should you create a separate flag for this combination? Or should this perhaps be: `accessType == AccessType.ReadKeyA || accessType == ...`,None: Is not toxic,0
+999516013,Sure thing, this will then match up with the mode-networkings that were provided in the default bindings.,None: Is not toxic,0
+999182320,This is wrong, this is the plasma vomit organ,None: Is not toxic,0
+999604936,The constants? We don't *need* them, we could use distinct variables instead of a `Vec<Vec<>>`. But it just seems a bit silly to do.  ,None: Is not toxic,0
+999194523,Yup, good catch. Not sure what the best solution would be here :(,None: Is not toxic,0
+999259778,I added a bit about this in a JSDoc above it, so I'm satisfied with that. I set them as regular keys.,None: Is not toxic,0
+999663937,Yup, but I prefer see and fix the bug if any, than handle it the wrong way :) ,None: Is not toxic,0
+999491495,Add comment for the first argument.,None: Is not toxic,0
+999162869,@awgu Yep it is,None: Is not toxic,0
+999689014,To be clear my concern isn't the iteration speed itself (I would expect it to be dwarfed by everything else we do, considering the Set has a small size), but that we're allocating a non-empty array for each level that has these handlers, for each event as it goes upwards. This adds up.,None: Is not toxic,0
+999444259,Good point :+1: I was already getting annoyed from these ;),None: Is not toxic,0
+999986625,Right now it's trash ,None: Is not toxic,0
+999621323,can we mark this as nullable (and doc when it's null)? also, can we move it next to the setter, and make the naming consistent with the rest of this class? (i.e., shardId) ,None: Is not toxic,0
+999399298,https://github.com/nodejs/undici/blob/v3.3.4/lib/node/http-parser.js,None: Is not toxic,0
+999887442,Wanna bet they don't?  ```python  In [2]: test = np.ma.MaskedArray([True, True], mask=[False, True])  In [3]: assert_equal(test, [True, True])  # correct, as before  In [4]: assert_equal(test, [True, False])  # uh oh...  In [5]: assert_equal(test, [True, np.array("oh dear", dtype=object)])  # oh geez  ```,None: Is not toxic,0
+999689382,something feels too complicated here...,None: Is not toxic,0
+999349706,```suggestion  Specifically, a list `A` is equal to list `B` if they both have same values in the same order.  ```,None: Is not toxic,0
+999881622,Yup, that pretty much describes my philosophy, which I think originated with Jakob Nielsen in the '90s...,None: Is not toxic,0
+999900807,remove this ,None: Is not toxic,0
+999352060,Can we test the expression directly without introducing `testRelation` and the analysis phase? ,None: Is not toxic,0
+999379168,Nit, looks like previous event is always the same, it might be more readable to not include `previousEvents` field in the test case,None: Is not toxic,0
+999610124,I prefer to fix this using "write_all" which specifically doesn't have this problem.    Or at least put in a snarky reference to glibc+gcc braindamage a-la https://gcc.gnu.org/bugzilla/show_bug.cgi?id=66425 :),None: Is not toxic,0
+999230818,I'm not a coder but that seems hacky?,None: Is not toxic,0
+999249401,That's what the proposed solution would do. And yes, I think that's the only change we could make without breaking something.,None: Is not toxic,0
+999892979,This all is to accommodate occasional _OS-specific_ hotfixes that are added to the release after the fact. Upstream sees this as easier than creating a new release given that binaries are released for multiple operating systems.,None: Is not toxic,0
+99937636,```suggestion  - Print the current volume level:  ```  Would this be better?,None: Is not toxic,0
+999677678,Add a test for this,None: Is not toxic,0
+999179224,The failure scenario seems to be providing more data than they reported in the issue. Looks like that was a 5.0 change?    If the failure case is providing useful details now then we should keep that at the existing log level.,None: Is not toxic,0
