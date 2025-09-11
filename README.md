@@ -61,11 +61,12 @@ Contains scripts and configurations for replicating the results presented in the
 
 Contains scripts and configurations for detecting toxicity in comments.
 
-#### `proprietary-multi-class-detection/`
+#### `manual-validation/`
 
-Contains scripts and configurations for multi-class inference of proprietary models using respective APIs.
+Contains dataset and scripts of the Kappa score (inter-rater agreement score) calculation.
 
-#### `
+- **data/**: Detoxification and multiclass classification ratings
+- **notebooks/**: Notebook for score calculation
 
 ### Additional Files
 
