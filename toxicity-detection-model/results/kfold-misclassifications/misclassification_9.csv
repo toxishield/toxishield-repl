@@ -1,0 +1,75 @@
+text,label,true_label,predicted_label
+// because telaporting papers are silly ,1,1,0
+@warunalakshitha do we need to escape the dots?,1,1,0
+`actualize` is a really terrible name :),1,1,0
+`It looks kind of like ahn enormous wad of greyish tan bubblegum.` ,1,1,0
+All of the code here is some of the most complicated in this codebase. I don't really understand it. Pinning / dealing with futures and getting it all to work alongside the event-based UI is crazy.,1,1,0
+Changed this in the latest commit. It now assigns the name of an item to a string at most once per invocation of `map::smash_items`,1,1,0
+Comments look better with C++.,1,1,0
+"CRA is [still on typescript@3](https://github.com/facebook/create-react-app/pull/9964) even though CRA@4 was supposed to upgrade to CRA@4. Either way, let's postpone this one until they upgrade as well.",1,1,0
+didn't people not want this to be a copy paste of the singlo? I get boosting its devastation but making it explode stuff pretty much every time it zaps would be kind of lame ,1,1,0
+"Eh, no. Things got backed up over the past couple of days. Do you want me to separate this into another PR? ",1,1,0
+"expose_turf has gotta call parent apperantly (ha), wonder why...",1,1,0
+F**k... Again? \U0001f603,1,1,0
+"from mzxs work ``` f32 func_8003CA0C(GlobalContext* globalCtx, CollisionContext* colCtx, CollisionPoly** outPoly, s32* bgId, Actor* actor, Vec3f* pos) ```",1,1,0
+"Furthermore, Microsoft decided to hide behind their bot and close 6 or 7 other issues that arose from the ""Santa Saga"". I can't decide whether they are afraid of even more public backlash or they realised they got trolled and now they can't keep up with their own statement of honouring every single ofended person.",1,1,0
+FUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUCKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK ,1,1,0
+ha boy... what did you do?,1,1,0
+"Hard tabs are cancer, if you align stuff, use spaces.",1,1,0
+"huh, much uglier! seems yq4 syntax is less nicer generally speaking..",1,1,0
+"I don't care, as long as it is acceptable by others.",1,1,0
+"I have never seen this before, what does the asterisk do here?",1,1,0
+I was already mildly annoyed by the implication of engineers using skirts as work outfits but this is jumping the shark,1,1,0
+idk @brendankenny converted me to it but I did not absorb the dogma. :),1,1,0
+indentation seems to go bonkers in this function ,1,1,0
+Isn't it a bit overkill to pass the entire `ModData` here (as well as 20 other places) for the `HotkeyManager`?,1,1,0
+It looks like some editor has wrecked havoc to the double dash? Or is this GitHub being uber-smart?,1,1,0
+LoL What's my grandma going to do without terminus!?!,1,1,0
+Mockmockmockmockmockmockmockmock.... What is this even testing? :),1,1,0
+"More brain-hurty email HTML, but also based on the template from Marketing Cloud exports",1,1,0
+"no idea what happened here, probably renovate going nuts",1,1,0
+"Oh baby, speak more dirty to me.",1,1,0
+"Oh geez, how did I even do that?",1,1,0
+"oh gotcha, my bad. my brain isn't awake yet haha",1,1,0
+"Oh Lordie. It was probably only supposed to be 6800, not 62000....",1,1,0
+Shush. Someone might take you seriously :p,1,1,0
+Specifically I think it's eyes look creepy like it is trying to hypnotise you into committing &lt;insert some evil act here>. Subjectively I don't like it. It does not convey the relevance to me and it makes me think of a generic kids toy.,1,1,0
+"THAT'S WHAT I'M SAYING, DUDE!",1,1,0
+There are a lot of IndexOf* methods in BCL that get heavily SIMD optimized. The method name describes the SIMD operation. I agree that a method like `TrimAny` can be better.,1,1,0
+These 2 are a bit cheap IMO. I'd bump both of them up to 50. ,1,1,0
+"This is really gross--we need a unified beach tile set for everything, but this is about getting beach altered ASAP with as little changes as possible.",1,1,0
+this is totally bogus.. :) ,1,1,0
+"This looks louche. The server should know the full path. Not half the server, half the client",1,1,0
+This seems pretty horrid here but offhand I'm not sure where this would go. @deathbeam ?,1,1,0
+"this sounds scary... not good for raider imo, good for arty ",1,1,0
+Welp. That's embarrassing.,1,1,0
+"Whoops, forgot about it.",1,1,0
+Whoops. My bad. Removed.,1,1,0
+"wow, cyclops are people too, rude",1,1,0
+"You could also check `GLOB.directory`, which has a map of ckey -> client, and from there check their holder and stuff.",1,1,0
+You've never heard of statitics? ,1,1,0
+"Right. But this level of support would be insufficient for arbitrarily whacky partial graphs from dynamo, where any of those situations could occur.",0,0,1
+Oh no I forgot the guideline. jesus ,0,0,1
+"We now have public ctors, Index, and Segment. The + operator is much more hidden than those.   Also, without the operator, code that uses position as index is very wacky. It does not care about the Segment, yet it has to deal with it (in the ctor, at least).    We can think about it more, but I would treat this as a separate PR.",0,0,1
+I wonder why it would accept any other user happened to be set in the delayed job thread. IMO it should be a plain assingment. But it's out of scope for this PR,0,0,1
+dude    it's condom,0,0,1
+"Whoops sorry, will update I feel like such a hypocrite feel free to smack me for the not reading the contributing guide ",0,0,1
+RIP clown protection against smoke. ,0,0,1
+Wings are for that lavaland potion you retards,0,0,1
+"Unindent this. We don't need pretty-prinmting, seriously.",0,0,1
+"Oh, shucks, then I must have mis-interpreted your https://github.com/docker/docker/pull/11056#issuecomment-76467272 ",0,0,1
+Manipulating a scapel from your wrist would be incredibly akward,0,0,1
+Please update these to use the fenced code block logic that the other languages now use. It's rather horrific but it fixes a few important edge cases,0,0,1
+Obnoxious and buggy. Let FACTORY determine what permissions fake players should have. ,0,0,1
+This is also terrible because the blob can pulse more than 4 tiles. ,0,0,1
+And `visualizations_trash` as well?,0,0,1
+This should be `command -q bb`.    `which` is a cheesy external tool that might not be installed and might not give the right answer.,0,0,1
+"I see.  @SvenDowideit Typically, distribution doesn't do cherry picking, as it wrecks history. ",0,0,1
+"Its just that this has been comically broken before, the math on this one is hard to follow across the 4 pages",0,0,1
+"why would they be ash walkers they are literally the opposite of them, a secret society royalty",0,0,1
+"I have never seen anyone call a nugget a ""Garbage Rod"" ever.",0,0,1
+This is dope ! I would move it to `lightning_utilities`.,0,0,1
+this is cursed,0,0,1
+CQC.  Aggro grab (Somehow).  Beat them up till they literally can't hold anything that isn't taped on.  Think that's all considering the other changes.,0,0,1
+did you valgrind it?,0,0,1
+Did you need to deal with this?,0,0,1

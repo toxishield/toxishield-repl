@@ -1,0 +1,74 @@
+text,label,true_label,predicted_label
+"@Vedant-Tyagi it s been 3 weeks since Yanshi asked for the screenshot. Are you too busy, too ignorant, or just don t know how to add screenshot.",1,1,0
+"> Yeah, length limit would be retarded. Maybe the problem is the symbols. That's a problem due the ugliness of the Web/Cal/Card-DAV standard - it defines no standard encoding so that password with some special characters are not recognised properly when accessed via DAV clients... ",1,1,0
+"Bizarre, I\u2019ll take a look. Might have something to do with spot shadows",1,1,0
+Creepy json in our code ![](https://camo.githubusercontent.com/90ad1d1abf732163b91dcceacdcc0c22d3468693/68747470733a2f2f7261772e6769746875622e636f6d2f6e656d74736f762f6a736f6e2d6d61736b2f6d61737465722f6c6f676f2e706e67),1,1,0
+"Dammmnnn you were quite exhaustive for the ""does nothing"" cases as well. Did you end up writing code to specifically exclude those scenarios or were you trying to be just extra sure?",1,1,0
+"derp, fixed. idk why the compiler didn't whine at me.",1,1,0
+Didn't your mother ever teach you to use higher order functions,1,1,0
+"Fix what? It's completely correct, aside from the obvious tongue-in-cheek joke",1,1,0
+Hi Mom :v:,1,1,0
+"Honestly I think the janitorial locator should just be ripped out. This code is terrible, someone can add GPS units to mops if they really care.",1,1,0
+I mean.. am I the only one who is seriously bothered by this? @PaulCalabrese did we ever ask boost folks about this?,1,1,0
+I thought the same thing. The text came from the prototype so I don't want to change it without being told to. I will check with aunty Karen.,1,1,0
+"If that irritates you out of everything, WtWSMS is not your can of works. :stuck_out_tongue: ",1,1,0
+"If you read the documentation every time, and aren't cocky enough to think you remember from the last time, a number of months earlier, yes...",1,1,0
+Is this linted? It looks really bad.,1,1,0
+looks a bit goofy,1,1,0
+ok but try_cast should still be able to fix it aunt it needs more hints),1,1,0
+"Rather than using a task by name, maybe it should just store the task as `self.__task` so that we can do `self.__task.remove()`?",1,1,0
+Since there was some confusion in FOTF that was caused by the lack of checking for that in gaydar.,1,1,0
+"so gross, I love it :)",1,1,0
+"The `devMode != null` makes this unconditionally render the overlays in shellmaps and for observers (which have `devMode == null`), which is pretty rotten for polish. ",1,1,0
+The capitalization on this is definitely whack,1,1,0
+The service stuff is such an awesome bonus PR feature! It will be interesting to knock it around with project defined services! ,1,1,0
+The variable name is disappointing :/,1,1,0
+"The Window$ 7 `hosts` file says **`localhost` resolution is handled within DNS itself**, so there shouldn't be a worry about that. You'll need a working networking for ORA multiplayer anyway ...",1,1,0
+"There shouldn't be any, the parent is all the way down in /obj/item/Initialize() and it doesn't do anything funky, and neither does this proc really.",1,1,0
+these lower-cased names are probably gonna stick out like a sore thumb given all other kits are uppercased but this just hurts,1,1,0
+"This is pretty bad, leaves overridden functions invalid. Honestly i don't quite understand why you insist on adding it in attack, it just makes the whole thing more complicated.",1,1,0
+"This is way bad, especially given it's the third duplication.",1,1,0
+this should *probably* eventually be converted over to the new object damage system; this thing is super snowflakey.,1,1,0
+This will almost always be a lie. It won't be recent at all.,1,1,0
+"Tweet from Pig Bussy at London, England",1,1,0
+We actually don't have a proper OKAY and CANCEL button for evil interface. Let's come back to this later.,1,1,0
+"We don't want to add any dependencies we don't ship.The last several security bugs in ASP .NET Core required us to take no action because they were in ASP .NET Core features we had turned off (and in most cases dyked out at compile time by not referencing the .All package).So I want to reference Microsoft.AspNet.something, and ensure I get an actual NuGet package with actual references in *.deps.json and have the dlls actually appear in publish after dotnet publish so I can pick them up and ship them.",1,1,0
+"What do you mean? Ah, so you were bullying Robustin? Very bad behavior. RIP, you.",1,1,0
+What happened here? Did the comment get lost or did you write it with magic ink?,1,1,0
+"While working as intended, IMO it's really one of those inconsistent and goofy behaviors that might be good to one day create a ""fix"" for (which should honestly just be a simple plugin but with the magical black box known as Joomla's router who knows...).",1,1,0
+"Whoops, that's embarrassing. Fixed.",1,1,0
+"Yea, I'd prefer recoding it. The current implementation was hot garbage.",1,1,0
+Yeah that's pretty goofy. cc @shannonbooth,1,1,0
+You didn't even bother to complete the comment,1,1,0
+"You have REMOVED the emag_act, AND the safety mode! This means that it WILL ALWAYS CRUSH AND GIB! Do you see why this is a bad idea, Goof!?!?!?!?!?!?!?!?!?! ",1,1,0
+@BillLucky did you intentionally leave this line untranslated?,0,0,1
+Documentation is for cowards,0,0,1
+Also not being able to get the Daniel from this event is heartbreaking.,0,0,1
+"Just to be maniac: when adding access rights, go from the ""lowest"" group to the ""highest"" group. Example: public, then portal, then employee, then salesman, then manager. ",0,0,1
+seriously quit it with the super short line lengths ,0,0,1
+if you mean adding a cooldown to the disgust being added which means you cant eat 5 sopa de macaco bowls after starving yourself and your friends out and gross someone out severely you need to posterize yourself nigga     consider the quality of your changes before requesting them in future,0,0,1
+You and Nicole are both killing me today.,0,0,1
+"This is a pretty terrible parameter name... I would suggest `black_ridges`, set to True it detects black ridges, set to false it detects white ones. ",0,0,1
+"tits, uhh you make a good point...",0,0,1
+wacky double space after `link-to` ,0,0,1
+"Oh man, you are passing completely different encoding there. Please stop embarassing yourself...",0,0,1
+This makes me sad. Smash the gender binary! ,0,0,1
+"Likewise, doModules is rubbish name :) ",0,0,1
+"retarded system, I stand by it.",0,0,1
+"> it's holder  I know niggas got cocaine to move, but negro please  also i did the sprite so creds pls ",0,0,1
+"Changed, I should have known better, never use GitHub's web interface :nauseated_face: ",0,0,1
+please excuse my dear aunt sally    this was causing them to literally freeze in place if they even got slightly chilly.,0,0,1
+i have a suspiciion that doing this was retarded what do u think,0,0,1
+"not a good idea to write your ""lore"" when tired i tell you that  and the ""gee billy"" one is a classic you should've immediately chosen",0,0,1
+"It's not just that one lazy worker, but all the other workers that the lazy one has infected with his laziness! ",0,0,1
+seems louche,0,0,1
+"The tools get moved out of the modules and into the borg itself when they're equipped. It's super bizarre, to be honest.",0,0,1
+@mart-e How dare you commenting publicly on a closed PR? :)      I'll fix that.,0,0,1
+"Hoooookay no.  Jack up the price, existing security equipment is already relatively cheap, but this is literally purchasable by heads and high paying roles roundstart.",0,0,1
+You mean that he did not bother to test it? All the more reason to shut this terrible PR down! ,0,0,1
+"I AM LITERALLY ONE-LINE FIXING, HERE, AND THIS ONE LINE IS A BUFF THE SIZE OF NEVADA ",0,0,1
+class name is kinda awkward ... DeployMetrics ?  ... and call it `cycle time` ... and calculate it from first commit to prod deploy https://about.gitlab.com/2019/03/04/reduce-cycle-time/,0,0,1
+This would cause players to slip 450 tiles (compared to 4 for a traitor peel or 10 for a cursed peel),0,0,1
+"re the curly apostrophe, maybe it\u2019s the only one that isn\u2019t in code only; I type this way automatically so it doesn\u2019t occur to me. Maybe @DingoEatingFuzz has a preference but I like them haha",0,0,1
+Not that I know of. I think the usage of batteries was pretty standard. @nikswamy do you have any info? ,0,0,1
+"Yeah upstream link is https://dev.gnupg.org/source/libgpg-error/browse/master/src/gpg-error-config-test.sh.in;50e62b36ea01ed25d12c443088b85d4f41a2b3e1, but when you got to get the raw link phabricator gives something lousy-looking that doesn't contain the commit hash. That just sounds to me like something that's going to rot.",0,0,1

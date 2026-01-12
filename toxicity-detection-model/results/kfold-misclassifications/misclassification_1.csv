@@ -1,0 +1,60 @@
+text,label,true_label,predicted_label
+~..........That is too embrassing~ That is even embarrassing,1,1,0
+"About that totally right, that line lengths gonna to kill me.. lol I dont really have the habit to use that lower ones. I'll fix them.",1,1,0
+Are you asking to reverse the two branches?,1,1,0
+"Aw, shame. I assume the fact that it's meant for Cyborg professions mod doesn't change it?",1,1,0
+But for `BrushItem` it draws the selection on the basis of `x()` and `y()`.,1,1,0
+"can it be ""energy to power"" rather than ""power to power"", that just sounds kind of blegh.",1,1,0
+"Cat ran over your keyboard, which is bad if you have allergies!",1,1,0
+death by a thousand paper cuts/silly names,1,1,0
+Did you accidentally re-indent a ton of stuff for some reason?,1,1,0
+Dude whats the difference between this function and the above `isMobileApp`? ,1,1,0
+gotta admit there's something sexy about `facilitests`,1,1,0
+"I have no artistic skills whatsoever, so I won't disgrace this thread with something I cobble together, but I think something like a combination of the SE stack and the current fire from SD's avatar would be cool",1,1,0
+i will continue your adventure tomorrow morning if the bizarre failures are still around by then.,1,1,0
+Isn't this going away with auntie datums?,1,1,0
+"It is super awkward. For what it's worth, some of these point form notes are still sort of random disjointed at thoughts at the moment.",1,1,0
+"Just run away if they're spamming tomatoes? Having to ""channel"" them makes them incredibly weak",1,1,0
+"Mouahahahahah... Yup pushing in a sec, thanks a ton.",1,1,0
+Oh daaaaamn That's from a change in the recent version I need to add a merge and roll out a patch 0_0,1,1,0
+"Oh shiiit, it even has a name on it",1,1,0
+"Ohh shiiiit, didn't know this worked",1,1,0
+"So, we gonna do everything that Kan likeHeard they'd do anything for a KlondikeWell, I'd do anything for a blonde dykeAnd she'll do anything for the limelightAnd we'll do anything when the time's rightUh, baby you're makin' it (harder, better, faster, stronger)",1,1,0
+That seams really missleading,1,1,0
+"That would actually end up being MORE laggy. Plus, no matter the size, it doesn't even get halfway done before banging donk",1,1,0
+The hack is even a step uglier than for `@fluentui/dom-utilties` I needed to add a resolution because there is no major version under v8 that I can use for `@fluentui/utilities`,1,1,0
+"this is not the younger sister, its some kind of aunt!",1,1,0
+This sounds like it's going to be a massive overhead. This is way too low.,1,1,0
+"this was the code before, am gonna revamp, but just added 'this->' I think. edit: oh whoops, I see what you mean now. Yeah my bad. ",1,1,0
+"True, this is a little too hacky. Gonna revert it to an on_mob_add for carpotoxin.",1,1,0
+ugh debian =[ wryyyyyy I guess we can do this ._. ,1,1,0
+"Well, `VISIBLE_MAP` has an even less clearly talking name, but a fine Kdoc - so I went a middle ground. By the way - I do very much dislike those new all-caps names that popped up... :zany_face: ",1,1,0
+What is this for? Are you sure this is sane? It's scary to me to be using internal stuff like this.,1,1,0
+"Whoah guys, parrots may be able to dismember now, srs buff.",1,1,0
+"Whoops, I missed that",1,1,0
+"Without getting personal, but this whole construct of having to call these functions every time again seems to me to be more than brainless and EXTREMELY ineffective. It seems to me that everything has to be programmed as awkwardly as possible in order to waste as much CPU resources as possible. I admit, I'm not a C++ programmer and I never will be, I come from embedded programming, where it's always been about effectiveness. in the PR https://github.com/xbmc/xbmc/pull/21934 appPower will be added, and in the following PR's probably something new again. You'll go crazy with time. I'm sorry, but I just had to get that off my chest. ",1,1,0
+"Yes there is, i ju- F U C K. ",1,1,0
+"You don't need `if(!ishuman(ass))` here, just have it be `else`. ",1,1,0
+Oof. Can we set a wider wrap point? Looks goofy auto-wrapping a single word here.,0,0,1
+i dig it. will do when i'm not drunk.,0,0,1
+"This seems hideously expensive if we load all the translations before we actually show any help.  Seems like this should be something in cobra, not in our code.  Why wouldn't all cobra consumers want this? ",0,0,1
+"This means you can make pizza flavoured icecream, you tell me that isn't a hilarious notion.",0,0,1
+"okay this I didn't know, that's hilarious",0,0,1
+Jesus christ what is this proc signature.    How is this even compiling  aaaaaaah,0,0,1
+This is pretty much an abomination as far as I'm concerned. If every import needs its own name... then you're doing a TERRIBLE job naming your packages. I'm going to stop approving PRs that do this.    /assign @timothysc ,0,0,1
+"this thing is still just terrible, average of 9s to down (compared to a bulldog with buckshots 5)    all following are done on local and live, vs unarmored humans",0,0,1
+Really? How bizarre.,0,0,1
+I guess i will have to comply with this horrid idea ;),0,0,1
+"well. i think that this is actually an autonaming hack, what we should probably do is convert anal.autoname into 'int' instead of 'bool' and allow to define the level of aggressivity on autonaming things",0,0,1
+Are you kidding !? ,0,0,1
+this is a wacky test,0,0,1
+Shut up paprka ,0,0,1
+Do you really want to let the hulk do the damage even when the grille is shocked? ,0,0,1
+All this fuss over a single-line comment? Talk about wasting people's time...,0,0,1
+why isn't this just a jagged assoc list? ,0,0,1
+"Yeah, gibbing is super over the top here in this scenario mostly because it doesn't make sense and I'll remove it.    Generally, I'm all for more round removal and wacky balance but I suppose that's more of a philosophical issue rather than a coding one huh. Balance concerns are the fun part after all.",0,0,1
+"Hmm, this is clearly broken but my Twisted-fu is too weak to know what it should be instead. Suggestions? ",0,0,1
+OK apparently this was because it has to be on the left-hand margin. SO GROSS.,0,0,1
+is this true for `celo-blockchain` and `ganache`? this seems bizarre,0,0,1
+TACHYONS?!  What kind of tom-foolery is this? ,0,0,1
+"Nit: I have a minor preference against nested resources\u2013e.g. `xblock/{usage_key_str}` for the OLX and `file/{usage_key}/<path>`. Mostly because our usage key parsing is a bit wacky.    Not strongly attached to this however, and I'm fine with the approach you've taken.",0,0,1

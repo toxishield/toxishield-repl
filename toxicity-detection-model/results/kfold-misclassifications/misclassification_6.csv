@@ -1,0 +1,77 @@
+text,label,true_label,predicted_label
+"@cloudsucked thanks for the contribution! This section actually just got moved to the Knowledgebase, so I'm going to close this PR, but I did make the update for you in the KB. [Here's a link](https://support.cloudflare.com/hc/en-us/articles/4412244347917-Troubleshoot-common-Cf-Polished-statuses) to the article for reference.",1,1,0
+"@divega Nice. You posted this at exactly the same time that I was thinking about this scenario again! (It was a bit creepy that it popped up when it did, actually. Hope you're not a telepath...)",1,1,0
+~~How dare you remove his title from our Supreme Leader of the First Unfettered Order?~~,1,1,0
+> That's how I know this test was never run. I don't see how I can be wrong about that. Are you calling me a liar? Did you run the test?,1,1,0
+3 space indent is evil since it looks almost right in both directions :),1,1,0
+also are you sure playing info will show when you be on every subpage/site?,1,1,0
+Are you intentionally making acopy of the data?,1,1,0
+Are you paid more by stripping characters ?,1,1,0
+Are you seriously showcasing a Useless Use Of :cat: as an example?,1,1,0
+are you sure that this is not a bit evil?,1,1,0
+ass bitten. Cool. ) ,1,1,0
+"C'mon, don't ruin a bad joke by taking it seriously.",1,1,0
+Did you determine this is actually needed? Even without `maven clean`?,1,1,0
+Did you just export them out of figma or what?,1,1,0
+"errrrrrrrrrr edit; out of everything that got mass replaced, this is probably the one that matters, less you have nanoUshit break ",1,1,0
+girl profile can chat and video free if the male and ladyboy profile is paid. as girls will never pay on my site. how to do that,1,1,0
+had I had flame awesome this would not have happened hahaha,1,1,0
+I always knew nymphs were demonic.,1,1,0
+"I bumped up the price from 50 cents to around 2 bucks. It sorta shocks me that the wrench is only a single dollar in post-apoc price, though",1,1,0
+I'll just rename the variable to `riskiestShit` to avoid confusion.,1,1,0
+"I'm not 100% sure about this one given, ""Please Excuse My Dear Aunt Sally"" but it does make things a little easier to read so ????",1,1,0
+"IMHO it would look uglier, since need to convert the std::string to c_str when used",1,1,0
+Is fixing this without the 'goofy' work around still blocked on https://github.com/chef/train/issues/163 ?,1,1,0
+It's so anti-oop Make a surgery sound var if you want this (or even just use toolsounds!),1,1,0
+it's such a dirty fix,1,1,0
+"I've recreated the issue on my server, this is what I'm seeing: <img width=""1425"" alt=""image"" src=""https://user-images.githubusercontent.com/1780369/189259906-0d8b2561-0a23-45ab-b674-fdb74bca63a9.png""> Note that there are 2 mistakes in this pictures that should cause an error: 1. the credentials 2. the ""Columns"" field, which I intentionally filled with rubbish. The BigQuery table has mandatory columns, BTW.",1,1,0
+"Oh, right. Whoops. Will fix.",1,1,0
+"Omfg, it works. I have no idea what I did before when the IDE complained, this will be a lot cleaner, thanks. :)",1,1,0
+or `hash_iter_unordered`,1,1,0
+Please try to understand the code you're commenting on.,1,1,0
+Quite a long line you have there Grandma,1,1,0
+Removed on death **if** their objective is not complete. Rifts are supposed to stay if they succeed and then die so this would break that.,1,1,0
+"so we can have fans that _don't_ block atmos, without having an entirely separate object, silly. ",1,1,0
+"That's a funky way to write this, instead of an if/else and a constant for the selector, but sure :grimacing: ",1,1,0
+"That's a mix of `camelCase` and `SCREAMING_SNAKE_CASE`, that is not nice.",1,1,0
+"The flawless crystal is probably the only really egregious thing here, because it allows infinite use of the tunneler which is nutty.",1,1,0
+"There's nothing to format here. ```suggestion smash_items( wheel_p, 5, _( ""weight of %1$s"" ), veh.disp_name() ); ```",1,1,0
+"This crusade against modified types is silly, in this case it's perfectly fine to adjust the amount var of the stacks, the amount var is very unlikely to go away at any point.",1,1,0
+"This doesn't turf off on bump, but does it turn off when ninja does ninja stuff, like hacking / draining with their ninja gloves?",1,1,0
+"This is a scary TODO, could you add a bit more detail on what's wrong / what behavior seems unexpected?",1,1,0
+This is totally wrong.,1,1,0
+"This is whack, this can't be idiomatic. I would rather you just have `const noop = () => {}` somewhere and use that.",1,1,0
+"This log message is a bit strange. I would do ""... size={}"" or something.",1,1,0
+This sound still makes me physically cringe whenever I hear it,1,1,0
+This will need to check whether the `brushItem()->tileRegion()` contains the mouse position.,1,1,0
+What do you suggest? Just shut up about it? ,1,1,0
+"Whoops, my bad; sorry.",1,1,0
+Would it make sense to add a note on why we chose `round to even` or a link to something that explains the advantages? This sounds very bizarre if you have never seen it before.,1,1,0
+"Wow, that does sound pretty hardcore.",1,1,0
+"Ya this is super dope, I've seen several instances where this code path can explode due to dev bugs and then an ""active text edit"" is till happening behind the scenes which exacerbates the issue.",1,1,0
+"Yeah I know its a word, its still cringy.",1,1,0
+Yeeeeeees omfg planes man,1,1,0
+You intentionally turning this on?,1,1,0
+Yup it was literally flashing people twice,1,1,0
+"yup, that definitely makes more sense mom :)",1,1,0
+Maybe you could just SHUT UP!!!!!!,0,0,1
+it's funny the idx assingment isn't in the for loop one line below..,0,0,1
+Are you looking for serious or goofy descriptions? ,0,0,1
+"There are so many *X* Serial *Y* in the code base now, my head hurts...",0,0,1
+never ever ever ever add linebreaks to a string just to shut up a linter,0,0,1
+"so this bit is goofy, I think its an artifact, at least in emacs, of the match guard starting on its own line ...",0,0,1
+"Yes, ignore goofball.",0,0,1
+"yeah, we can futz w/ arity in the BE if you want, that seems awkward as is",0,0,1
+Oh my word that is so much nicer! Glad to be rid of the C++ iterator dance.,0,0,1
+"That's already doable if you switch the scan mode to ""Inverted Scan"", it'll beep for anyone with non-stinky hygiene levels.",0,0,1
+you are a liar!,0,0,1
+"I think this looks fab, really clean.",0,0,1
+"That is bizarre, but ok.",0,0,1
+"who cares, if it works like we want we get the feature and if it doesn't its dead code until somebody nags lummox.",0,0,1
+How can this happen? And shouldn't this be a big fat error in case it _really_ happens?,0,0,1
+well you bring a terrible thing to centcom that causes chaos at their cargo,0,0,1
+neither does your mom,0,0,1
+"I want to say there was some issue with the native gem for rb-readline on the wacky platforms, but it's worth a shot. I could be very wrong. ",0,0,1
+Is the indentation kind of wonky in this file?,0,0,1
+You're not my real dad ,0,0,1
+Maintainers gonna shouuut at youuuu,0,0,1

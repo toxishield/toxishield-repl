@@ -1,0 +1,74 @@
+text,label,true_label,predicted_label
+"@grahamwhaley - where did you get the code from? Seriously, it's getting difficult to track the origins of code spread across so many repos now ;)",1,1,0
+"@RishiTheivendran If you're still experiencing this issue, could you get grab the contents of the SquirrelSetup.log and paste them in here? You should be able to find it at `%LocalAppData%\\GitHubDesktop\\SquirrelSetup.log`.",1,1,0
+`::` is C++. Maybe just `Device.enumerated_found` ?,1,1,0
+All hail the mighty Pizza,1,1,0
+Are you leaving space here for future track ids?,1,1,0
+"Craaaap, thanks for reporting it, I'll get to this if nobody beats me to it.",1,1,0
+Did you intend to not have the PHONY rule for clean?,1,1,0
+did you mean to leave this comment in? lol,1,1,0
+"Done, changes kinda blew up but see if you like it more.",1,1,0
+"done, thanks mama",1,1,0
+don't you want to print out the paramIdentifier ?,1,1,0
+How come we're not making this one abstract?,1,1,0
+How dare thee insult The Mighty Pizza,1,1,0
+I guess I can change it but I wasn't aware we were taking everything in the shuttle category as canon. It's a joke on ONLY NINETIES KIDS REMEMBER.,1,1,0
+"I say only do this once, otherwise circuits (which are automatic) will spam logs like crazy.",1,1,0
+"If possible, try defining all functions in the .cpp file. I know it seems silly for tiny functions, but it helps faster compilation times :)",1,1,0
+it was having trouble being rounded funny,1,1,0
+"It's useless because it only influences scoring, not matching, and we don't use `hits.hits`, only `aggs`, where scoring is not relevant. Does that make sense?",1,1,0
+"Jesus christ, no no no Meth, the superfast chem, at most gives you +2 to the tally This is terribad, and sitting around with cryostal and oxygen in me to go 3 times default speed is bad ",1,1,0
+just learning and thinking bout my beautiful wives,1,1,0
+Literally worse than ninja code. r u serious m8? ,1,1,0
+"Oh wait it scrolled off the screen, silly me. But yeah, that many tabs is silly ",1,1,0
+oh wow my brain goofed here,1,1,0
+Pretty OP; Goonchem specifically avoids per cycle multiheals because they're mindless--this is effectively better than even Doctor's Delight considering these are the two most common damage types. ,1,1,0
+Rename `O` to something else please. Not really your problem but `var/mob/O` hurts my eyes,1,1,0
+"scratch that, just tone down the description",1,1,0
+silently upconvert you silly machine! I'll add the explicit cast to shut it up.,1,1,0
+"Sounds like a bug, lets mark it as such in Devilution and fix it here.",1,1,0
+"That's retarded. Brilliant, Rails, the pundit of less is more, now requires an if statement around a field because Rails is too retarded to pluralize the word cafe. How about you change the name of the function to pluralize_some_stuff, it'd define the function a lot better. ",1,1,0
+"the entire proc is called `koraintshitwho()`, it's <i>all memes</i> ",1,1,0
+"The formatting on this is a bit funky, can you apply the gdx formatter? ",1,1,0
+"Think I got it. PublishItemsOutputGroup doesn't depend on GeneratePublishDependencyFile in anyway. It never requires ComputeFilesToPublish. But the Worker and Web SDKs sorta change that up, resulting in it working.",1,1,0
+"This feels like something that should be cached, with a color, alpha, bitfield and z level string key. Least going off gut it may not be quite such a big deal idk",1,1,0
+This is a terrible hack. Also NOTE_ON with velocity 0 do exactly the same as NOTE_OFF.,1,1,0
+This was hardcoded into robot/Bump? That's hilariously bad. ,1,1,0
+trailingslashit() helps here of course.,1,1,0
+"urgh, we really need to fix that global thing",1,1,0
+"wait... Wait a minute..... WAIT! 3 of those tarsums should be the same.... They should all be the tarsum of an empty change set, i.e., `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`. This `ba1c12fd12e7cef83cc08f453335d57723993a7563207218853d21c358a63c61` nonsense must be from the `.wh..wh.*` files that AUFS uses. darn...",1,1,0
+"was the formatter run? this line is pretty long, Id think it would snap that down",1,1,0
+"We're still using `system-msg` here, so the log doesn't have the ""Runner uses XXX to"" prefix. Using ""itself"" would result in ""The runner trashes *itself*"", which would be awkward \U0001f606 ",1,1,0
+What's the plus? Never seen this before!,1,1,0
+"While I like the additions, I feel that `FILTHY` flag is just too excessive for a rag or a cotton ball that were used to disinfect the wound.",1,1,0
+"Wow, i'd totally forgotten that! Need to brush up on my lore, clearly :)",1,1,0
+Yikes. That could definitely be a problem.,1,1,0
+"you could name it to something that sounds bad but doesn't exist in reality so doesn't need a proper recipe, like mindbreaker",1,1,0
+"You forgot ""your mom is _""!",1,1,0
+"oh you didnt write this did you, look how silly it is",0,0,1
+"doesn't leave you bald, terrible suicide",0,0,1
+"Yup that's a bug in gofumpt, at least it's not expected to have octal here  .",0,0,1
+Anything for you Cobby,0,0,1
+So the cursed horsehead mask doesn't show your hair coming out of it. ,0,0,1
+Your editor is eating whitespacing.,0,0,1
+"```suggestion  [EventTarget](WHATWG-EventTarget) interface, which have no special  ```    Argubly, there are no actual `EventTarget` instances in Node.js, just look-alike objects with a similar (subset?) of the interface (because `eventPhase` etc is kind of wacky in the context of Node).",0,0,1
+The Simpsons Theory: its not racist if you make fun of everyone,0,0,1
+"crikey, i feel like a doofus. thanks for catching that. made the change and force-pushed the update. one of these days i may even go and learn some jquery...",0,0,1
+"Not magma, but yes to cudnn and cutensor",0,0,1
+"Perfect, both sounds kind of wacky, let's use free!",0,0,1
+Im new at this been blocked by crooks someone was using my old device to code help would be appreciated been 6 months of lies from everyone please understand its hard to trust anyone,0,0,1
+"We can use references here.    Also, let's create a merged element on stack and then put it in `rpn` if the merge succeeds -- when modifying in place, we can leave some rubbish, especially if some field is added in the future.",0,0,1
+yea you know more about lambdas than me,0,0,1
+"Yeah, that's bizarre, not sure how I managed to shave off the end of that line.",0,0,1
+"You mean we should require both?   That is too wacky, and bad for DX/UX: makes it impossible to load JSON via address bar in browser.    If  someone uses  ductape-based CDN/middleware  and `Content-Type` does not work, then they add `?enc=json`, but we should not make redundant opt-in mandatory.",0,0,1
+also the ? : above looks bogus,0,0,1
+"""Fat McFukass hits Cryo Cell with the wrench!"" Basically it means Byond will parse it as a proper noun, when it should not. ",0,0,1
+I looked up axschema online and all I saw was a bunch of people moaning it had closed down... Is/was it an open id provider? ,0,0,1
+"Not sure the reason behind naming it this way was worthwhile.    Seeing it used in a test as `canvas()`, it looks really bizarre.",0,0,1
+ooooooooooooooh so that's the thing mama mia,0,0,1
+"This seems pretty nutty... Why are you iterating every td? Doesn't this for every IO is going to be super slow, depending on what job is being run. You're looping each work item, in each worker, in each td - for every IO.",0,0,1
+this is terribly inefficient   append to a list and concat at the end,0,0,1
+"I sortof agree but put it in here less to show it off and more because we find real users do this all the time.  While I wasn't so blunt as this about it, I put it in here to essentially say ""You can do this if you want... it's legal [but you completely don't need to, you fool]."" ",0,0,1
+As an outsider from hippie who depends on downstreams that include tips like these. Who's Mekhi?,0,0,1
+did you play around with other values?,0,0,1
+"I think translating _flag_ into bendera here is a bit bizzare for the readers to read, as that's not a common term for technology (bendera) in Indonesia.  I think it's better to keep it as is and italicize it",0,0,1
