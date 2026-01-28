@@ -1,0 +1,81 @@
+text,label,true_label,predicted_label
+"*edit* deleting, overly ranty.. sorry. Need to spend more time on responses but at the same time stretched thin with a lot to do on the project.",1,1,0
+@Xhuis fix your fukken merge conflicts ,1,1,0
+And I should replace this well-worn example with an author who hasn't proven herself a stubbornheaded transphobe. ):,1,1,0
+Any clue on why is this comment here in the first place? It is kind of scary. ,1,1,0
+Are you sure? statistics is bringing quite some overhead,1,1,0
+Blast - forgot to take that reminder from half way through out...,1,1,0
+Can we remove the `get uvs` and `updateUvs` update too? Seems like needless wrapper? Cheers dude! ,1,1,0
+Consider flipping this `if`-`else` to get rid of the `not` (same for the nested ones). This makes the logic easier to follow.,1,1,0
+"Curse you, autocorrect!",1,1,0
+Did you ever program in Smalltalk before? :stuck_out_tongue_winking_eye: ,1,1,0
+Do we still want to use those new macros for single bit checks (flags)?,1,1,0
+"Gah, the whole mandatory inline thing for non-members keeps tripping me up, will fix.",1,1,0
+Getting a lobotomy to cure your fear of clowns sounds hilarious tbh,1,1,0
+Gotta find a hunting store Insane :^),1,1,0
+"I don't get it. I meant you are adding yourself as reviewer for a lot of folders, that seems a lot of work to review all those PRs",1,1,0
+"I feel like this should be smaller, like 0.1 since it should be insanely weak since its just... well you know, water",1,1,0
+"idk up to you, just a thought",1,1,0
+I'm having trouble figuring out how to do that; it's easy to create a Option[Fu[...]] but Fu[Option[...]] seems to be more complicated - which is why I originally created teamIdsIBelongToO.,1,1,0
+I'm honestly surprised that pylint didn't tell you to use a generator here.,1,1,0
+Is this constructor used? It's a bit scary. ,1,1,0
+Isn't it easier to write such thing in C/C++?,1,1,0
+It's git drunk again.,1,1,0
+Its the proc that calls all this in set up but enabling it with just one map would be silly ,1,1,0
+"Kind of cringe, but it works.",1,1,0
+kinda yikes on this too,1,1,0
+"Most of this is a copy of Unitology, should be Diablo stuff right?",1,1,0
+O.M.G. the Ugliness...,1,1,0
+"Oh Jesus, it's all copy-pasted! Could you please extract exception handling into a method?",1,1,0
+"oh sh!t, that's some good stuff",1,1,0
+"Oh, I'm a doofus I figured it would just delete, let me fix that and turn it into an ice floor",1,1,0
+"Rename this to ""PublishItemsOutputGroupProvider"" because that is all it does.",1,1,0
+Same here - this is insane! ,1,1,0
+"Seriously, not cleaning up is one thing, but you or your editor are consistently breaking styling. ",1,1,0
+shiiiiiiiiiiiiiiiiiit,1,1,0
+Spacing here seems wonky,1,1,0
+That is some sh*t load of things to implement...,1,1,0
+That was terrible english ,1,1,0
+"This entire proc comes across as needlessly complex when all you need to do is adjust the item and icon states plus have some flavortext. Also, buttoning up velcro reference is hilarious. ",1,1,0
+"This feels dirty and pointless, we are always setting it to `msiVersionInfo()` one way or another.",1,1,0
+This is kinda scary... Along with the one in `IncompatibilityDisplayingModButton`. Because the mod is used to display the tooltip.,1,1,0
+this is unrecommended because of things like https://go.dev/play/p/8u0R9_rA-zJ,1,1,0
+"This is what `_push_item(nullpr)` does, no? \U0001f914 Although it only works with a single node for some reason. EDIT: Ah this is due to `push_node_item()`. Eh...",1,1,0
+"Watch out, this is Python, not C++! :smiley: ",1,1,0
+Wayyy too much copy-paste here.,1,1,0
+We cannot `STRINGIFY` code in C++. Only preprocessor defines.,1,1,0
+"weakref vars should end in ``_ref``, so ``loaded_item_ref`` in this case.",1,1,0
+"What do you think of ""This is the adorable by-product of multiple attempts at genetically mixing mothpeople with cockroaches.""?",1,1,0
+"Whoops, got it. Was too tired to make it happen last night.",1,1,0
+Why bother with this? ,1,1,0
+why did you add CONFIG_NETUTILS_WEBSOCKET in here. could you comment the reason?,1,1,0
+"why would you do this, this is blasphemy",1,1,0
+Wow what a terrible name for a monster index variable :D,1,1,0
+wut. how does that make any sense?,1,1,0
+"You're using the funky, new `lambda` method of invoking/referring/creating functions to use with slot and signals aren't you! :open_mouth:",1,1,0
+"Defined but lot loaded, this is why travis is screaming at you.",0,0,1
+TG has to dead horse beat every minor performance gain instead of being sane. ,0,0,1
+really shouldn't be copy pasting this everywhere grumpy face,0,0,1
+What is this for? Are you sure this is sane? It's scary to me to be using internal stuff like this.,0,0,1
+This is kind of gross... but I guess it doesn't matter too much.,0,0,1
+"This is madness. Don't add a new command, replace the action with a command having the same id, register the command to the command palette. Don't add an API command",0,0,1
+"this is a pretty scary assumption that the destination's turf will be a floor. if it's not, this code will break when it tries spawning the floortile that nonfloors don't have.",0,0,1
+"This is kind of gross, but I don't see a better way.",0,0,1
+Do we need to slugify? It's quite expensive.,0,0,1
+Make these things phony.,0,0,1
+Lame. Latest Docker image is 12.1. I'll spin up my own VM.,0,0,1
+doc this friggin proc,0,0,1
+IMHO This should never happen as the field is computed...    It's quite insane...,0,0,1
+faggot is the only one I really don't like  everything else seems average for a tg player ,0,0,1
+"Gaaaaaaaaaaaaaaaaay Make it female version of johnson or something, janess? I dunno whats the euphemism for vagina in english ",0,0,1
+That's really hacky now that I think about it. ,0,0,1
+Is this an unhealthy mon? what does it mean that the mon is `too much in quorum`? ,0,0,1
+"but they are hardcore. regardless, i approve of this. ",0,0,1
+It feels odd for a query method like this to have a side effect. Is this idiomatic Ruby / Rails?,0,0,1
+I don't really even know what this is doing or how to get this stage. We need the numpy-fu of @mhvk.,0,0,1
+"the comment blocks, which nearly no interface in the game even use, form the line break. this is such a hard bikeshed",0,0,1
+"@egh By the way, is there a reason why you chose `assoc-string` here instead of the standard `assoc`? ",0,0,1
+I think the only one which would show up on the plot would be `DATE-OBS`.,0,0,1
+"Setting the environment here feels like a horrific hack and quite fragile. Unfortunately, not setting it runs into this issue ( https://github.com/conda/conda-build/issues/910 ). So, not really sure there is another option ATM. ",0,0,1
+Sounds like a feature. Buuuuut I guess we do want the bubblegum to be eaten by _human_ mobs and not bubblegum himself... ,0,0,1
+Yikes. Is this something that needs to be done other places? ,0,0,1

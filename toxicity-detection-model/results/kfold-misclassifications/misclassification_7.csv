@@ -1,0 +1,72 @@
+text,label,true_label,predicted_label
+">not even using `user` Also, a straight up gib is insane. ",1,1,0
+Ah yup indeed that is US (and more common) spelling it looks like! :grin: ,1,1,0
+but honestly failing these cell lines sometimes by chance is fine as it still spawns mobs,1,1,0
+did you intentionally leave it ?,1,1,0
+Does this actually work? Because you cant click when holding alt,1,1,0
+"Excited for this. For the cephalopod arm replacements, have you thought of describing the smaller/melee focused set like squid tentacles, rather than tentacle claws? Squids have that pair of longer grabby tentacles with broad pads and swiveling hooks on their suckers, which could perform the same function.",1,1,0
+Feels a bit childish to ask but could you make this a var? sound_interval or something would be fine,1,1,0
+Fix usage/convention such that indentation is not so horrific,1,1,0
+For what reason do you place the code into OnPlaybackStarted?,1,1,0
+"gave it the same as the nymp, the difference is that the adult cicada only pinches but also causes a buzzing debuff like a zombie shrieker",1,1,0
+How bizarre. Can you link me to the pdf you're viewing? (Is it [this one](https://apsimdev.apsim.info/ApsimX/Releases/2021.06.22.6357/Wheat.pdf)?),1,1,0
+I gave myself a headache re-reading this one,1,1,0
+I smell a find-and-replace whoopsie!!!,1,1,0
+IF YOUR A STRONG SHEMALE YOU DON'T NEED PERMISSION.,1,1,0
+"In my opinion, this is way too strong; you're going to wind up with these guys getting a lucky one-off stun on someone, then stun locking them until they're dead.",1,1,0
+"Indeed, you are right. Quite irritating...",1,1,0
+Is this a new requirement ? Who did this come from ?,1,1,0
+Is this the only place this is defined? How is that possible? Yikes. ,1,1,0
+It inherits it from 1953: all badass costumes are nuke and clown ops only. ,1,1,0
+It's a trailing return you nerd,1,1,0
+Its the stuff inside mints. If you are fat you gib. ,1,1,0
+let the ai have fun for once instead of being slaved to laws. if it does shady things bigh whoop as long as it doesn't end the round. ,1,1,0
+"lol, whoops. I'll give a lil fix",1,1,0
+Mood is kind of a cursed component.,1,1,0
+Nuuuuuut. Please continue murdering default pop-ups.,1,1,0
+Oh sick. Nevermind then.,1,1,0
+"Oh, it's called Trainwreck. Surprised you have you not heard of it?",1,1,0
+"Oh, shucks! Just a duplicate copy...!",1,1,0
+Read the test to your wife. If she cannot understand it- the test is not being named well.,1,1,0
+Shoot I mean define not macro. Rip my unblemished commit history. ,1,1,0
+"That code makes my brain hurt \u2014 the idea of strdupping """" on error is just bizzare\u2026 Nevertheless, this fix is ""obviously correct"", so no reason not to merge it.",1,1,0
+"There he goes again. Look, everyone! He posted it once again! Isn't he just the funniest guy around?!",1,1,0
+"this is a bit, uh, harsh, no? this is basically gonna tank your mood (and thus your sanity) into the gutter unless you immediately drop everything to pursue as many positive moodlets as possible.",1,1,0
+"this is terrible, leave them as globals if they need to be globals. You CAN initialize the unique_lists globally",1,1,0
+this is the worst var name ever,1,1,0
+This one is definitely cheating :eyes: ,1,1,0
+this seems kinda sus not gonna lie with you,1,1,0
+"This should probably be weight rather than prob chances, otherwise now you have to make sure they all add to 100, and it's such a pain.",1,1,0
+use FU or your private copyright ,1,1,0
+What is this *for*? This looks extremely hacky,1,1,0
+Who writes column statistics into Glue for Iceberg tables?,1,1,0
+Why change this? I don't see anywhere else in your code that requires it.,1,1,0
+Why did you create _convolution instead of just using convolution?,1,1,0
+Why this property? ErrorList.ErrorListErrorCount seems a bit of a stutter.,1,1,0
+"Wow, that's a lot higher and more generous than I was thinking, but that sounds good. When you wanna GTFO, you should GTFO. Which was the original name, should I change it back? ;)",1,1,0
+"You didn't. I'm just inflicting some noise. Again. Will shut up for now, until I wake up ",1,1,0
+Your renamings are evil. ,1,1,0
+"At times, C++ is pretty :)",0,0,1
+How deep have you seen these queues get?  My guess would have been that if any of them ever got 1M entries deep something was seriously wrong.  :) ,0,0,1
+"Hahahahaha, this is adorable ",0,0,1
+TODO: formatting kinda wack here,0,0,1
+Kitty ears meant to stay cursed forever? ,0,0,1
+"bizarre, ici t'as traduit cloud-controller-manager, mais pas ailleurs ?",0,0,1
+"""Not as clumsy or random as a blaster"" ",0,0,1
+"That was more of a general reminder, whenever you need to swap two elements and cannot be arsed to write the usual boilerplate `mem.swap` comes in handy",0,0,1
+A bit. I hope we will replace those templates with Helm charts eventually and we get rid of them. Those are a bit abominations. ,0,0,1
+"I'll probably need some help with this one.  If only because my artistic skills are so bad, that stick men sue me for defamation when I draw. ",0,0,1
+"It's not a zombie animal, just a human zombie with croc-like face. ",0,0,1
+"uhhmmm. sure. Im just, uh. gonna go over there. jesus.",0,0,1
+I would like to be vulgar with myself right now,0,0,1
+"you asking questions in coderbus about !! and now you use this here, you fiend.",0,0,1
+"NACK. Bashism. Don't use [[ and ==, see many other openwrt commits.",0,0,1
+"But electrocute_act() stuns. Even if it only stunned, no damage at all, that would be a MASSIVE buff. You're essentially immune to melee unless someone has insulated gloves and a hardsuit. ",0,0,1
+Blasphemy!,0,0,1
+"Scrutinizing my copy/paste of documentation, how dare ye! I'll clean this up :) ",0,0,1
+What on earth happened here ,0,0,1
+"But there are no fields other than introspection fields. Right? So these methods are never called. So I propose to throw exception from them to explicitly show that  > given a very wacky name converter, all introspection fields still return with the proper case / spelling / etc.",0,0,1
+"can we merge this and the runtime resolution above to land on 0.13.9?  you'll probably have to manually edit yarn.lock, it's goofy about removing duplicates on new additions.",0,0,1
+"For some C++17 hotness: `void add(std::string_view word, Output);`",0,0,1
+We try to avoid C++ comments as some platforms have shown issues with them.,0,0,1
+We should add 2 tests:    1. test setting `numBuckets` is the same as setting `numBucketsArray` explicitly with identical values  2. test that QD over multiple columns produces the same results as 2x QDs over the same columns (as we did for Bucketizer),0,0,1

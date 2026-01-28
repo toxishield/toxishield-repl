@@ -1,0 +1,67 @@
+text,label,true_label,predicted_label
+"(heh, sorry for steppin on your toes style!)",1,1,0
+"@MichaelM97 Please Michael, i need your help, i can't afford to spend another full week on this retarded problem. I can't figure it out. I'm no longer getting an error but i still get an error. Can i PM you? ",1,1,0
+"@volker18xxdev Your company can't afford to acquire it. Minor 14 is at $120/share, meaning the company has to give you $240 of assets. It would need to give you 2 shares at $110 each and $20 of cash to make up the difference. Your company has $13, which is less than $20. ",1,1,0
+`getUserTeamIds` is `User => Fu[List[TeamId]]` right? So should be `_ => fuccess(teams.map(_.id))`,1,1,0
+"`particleEmitters`. Again, I realize all other fields are `my*`, but let's keep the new code stink free.",1,1,0
+`var hashits = new HashSet<GameObject>(hits.Select(x => x.transform.gameObject));` isn't it the same?,1,1,0
+"Alert menus are pretty terrible, don't do this. A message and verb or HUD button somewhere to take over is better. ",1,1,0
+And then some maniac makes NPC items edible? ,1,1,0
+Aye it's gross. Can do it in another way but hey it works,1,1,0
+Do we actually need to prevent that? It seems like a deeply goofy challenge condition that some people might enjoy. Does it break stuff?,1,1,0
+Good grief! :roll_eyes: ,1,1,0
+"Gotta love that Travis is still fine with it. Other way around and Travis throws a fit. Can't have a shop added to a town only, but not added below //region shops.",1,1,0
+"History has shown, that this line is very important, otherwise people skip things and then wonder why stuff doesn't work.",1,1,0
+I made my mind. This is trash. ,1,1,0
+"i think they should have natural armor like golems with their silver scales, since the other pirates have armored clothing but these guys dont",1,1,0
+"I... have no idea, someone rewrote all of that using madness, Lua and squirrel pooh. ",1,1,0
+"I'm not stale, you're stale, old, busted",1,1,0
+"I'm REALLY not a big fan on introducing this dependency :( If I'm playing with treeshacking, I do not want to get all the NME when only shadermaterial is required",1,1,0
+Is all this just copypaste from the blood cleanable decal? That's really bad. Can't you just spawn the decals instead of this thing?,1,1,0
+It totally doesn't matter but I'm still annoyed that you made Sniper capitalized when everything else is lowercase ahhh ,1,1,0
+Killer tomatoes should be 5-10 damage at most probably - they aren't exactly very scary critters,1,1,0
+labels: for: buttons: CSS e. g. (notice the *if* there),1,1,0
+"Lame, no carrot nose or top hat.",1,1,0
+"Oh man, this would be bad. Good catch.",1,1,0
+"Ok fair enough, no i wasnt talking about an actual seperatory funnel like what you would use with a hexane wash, just the ceramic funnels with the slotted bottom in it to so the filter paper doesnt get sucked into the flask",1,1,0
+"omg omg omg, missing ; !",1,1,0
+pshh... nothing head of personnal kid,1,1,0
+Should add a bunch of newlines here otherwise it's one long string of confusing garbage.,1,1,0
+Something tells me his sister is Beelzebub...,1,1,0
+"Thanks @heartsucker, it seems like you were beaten by a few minutes and this was just opened for the same reasons https://github.com/ansible/ansible/issues/32092. I am going to close this issue so that we don't have duplicates opened for the same thing.",1,1,0
+That's only mildly terrifying. Oh well.,1,1,0
+This doesn't belong here. MF was a RA1 track.,1,1,0
+This is horribly inefficient. We need a different API for exporting data.,1,1,0
+This one looks cursed.,1,1,0
+"This solution is completely unacceptable. Securing a system requires separating concerns to different users. Why is it so hard for Laravel to simply use the permissions given by the file system? Laravel should not assume the application administrator is incompetent and ""fix"" the permissions on the filesystem. This is completely broken and leads to continuous problems in any secured environment.",1,1,0
+"too homosexual, turn down the homosexuality a bit please",1,1,0
+"uh ""maintainers may close this PR at will"" is kinda harsh and could be abused. this system should really be 70% nagging and 30% actual consequences.",1,1,0
+What on earth are you doing with such a PR?,1,1,0
+"Where's the crazy math that requires this safeguard or perhaps what's the reason behind it? If you're only working with tenths it seems pretty silly to ""make sure"" you're working with tenths.",1,1,0
+"Without this we were actually installing the last cra-template we'd published to NPM, instead of the new one that we've just published into `verdaccio`.",1,1,0
+"Yeah, I'm getting a bit lost in the conventions here",1,1,0
+You goofed this line.,1,1,0
+"You're gonna need to tell me literally anything about your setup. I don't know if you're running on a gaming rig or a toaster, or a recent version or a prehistoric one.",1,1,0
+The problem is that this meme is too dank to merge ,0,0,1
+"Ooops. I must have missed this lousy translation.  But it's definitely ""This week's best articles."" (\U0001f1eb\U0001f1f7 : ""Les meilleurs articles de cette semaine"" )",0,0,1
+Isn't that kind of cheating? Not all months are 30 days. ,0,0,1
+"Ever had a round versus them? It's completely atrocious, they keep breaking things, stealing mats, locking people, completely derailing the entire round as they snowball. It can't be a random occurance.",0,0,1
+... and while we're at it - we can make it *not wrong* :-)  Seriously whoops.    ,0,0,1
+"remember that REM is 0.5, so this will only heal a pathetic 0.25 points of oxyloss per second.",0,0,1
+Do we need PVC?  Could we run emptydir?  I can think of a couple of use cases.  I know nutty right. ,0,0,1
+"""That critter's jumpin' around like a jitterbug!  It needs to mellow out.""  (joking) BECAUSE YOU USED DRUGS, YOU'RE LOSING THE FIGHT.  LOSER. --William S. Sessions, Director, FBI (/joking) ",0,0,1
+Just look closely dude.. your condition doesn't make any sense,0,0,1
+Ain't no joke. The struggle is real. ,0,0,1
+Where did you get * 2.f ?,0,0,1
+"Whoops, that's embarrassing. Fixed.",0,0,1
+"This value should be a LOT higher. A ""bulletproof combat helmet"" should actually protect against bullets! These pathetic things would only cost the enemy 2-3 more bullets (assuming a burst weapon) to down you instead of making him consider another weapon.  ",0,0,1
+"You deserve a medal, this commit must have been obnoxious to make",0,0,1
+Some of the spacing is funky in this file. ,0,0,1
+Indentation seems to be a little wonky,0,0,1
+when are we adding the ability to craft skateboards out of different materials so that I can ride a badass haunted skateboard that floats around,0,0,1
+"Yeah, it's easier to leave in a bunch of `ItemId`'s that don't point to anything than actually fold them away. As for it being creepy, yes, I just don't want to spend a lot of time on infrastructure that I want removed ASAP. The comment change sounds good. ",0,0,1
+Wha? Was this a bug?,0,0,1
+jesus christ never ever ,0,0,1
+"Seriously, why would you do this if(prob(50)) ",0,0,1
+"oh, how nice.  c++",0,0,1
+Other servers could report DHCP stats using the same metrics... seems odd to name it to one server,0,0,1

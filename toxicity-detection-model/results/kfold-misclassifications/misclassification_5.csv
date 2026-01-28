@@ -1,0 +1,64 @@
+text,label,true_label,predicted_label
+@1akshitha is this fixed?,1,1,0
+"``` /local/EB/build/eb-5ELu_U/bazel_x5LRfhQ7/out/execroot/io_bazel/bazel-out/host/bin/external/com_google_protobuf/protoc: /lib64/libstdc++.so.6: version `CXXABI_1.3.8' not found (required by /local/EB/build/eb-5ELu_U/bazel_x5LRfhQ7/out/execroot/io_bazel/bazel-out/host/bin/external/com_google_protobuf/protoc ``` Well crap, usual nonsense issues here that i was hoping to skip for once.",1,1,0
+"A lot of people\u2014myself first among those\u2014are simple monkeys who, when we see an error message, grep directly for it in the test sources to find the relevant place. When error messages are identical in multiple places, brainless monkeys like me get confused. Would you consider changing this to ""cp to running container's tmpfs"", and line 105 to ""cp to created container's tmpfs""?",1,1,0
+BUG? What's happening here?,1,1,0
+"Can you make this a define? I don't like SCREAMING_VARIABLES when they're just normal variables, confusing.",1,1,0
+Closing to fix whatever goofy merge problems I created here...,1,1,0
+daaaaaaaaaaaaaaaaaamn son. talk about a miss,1,1,0
+Dear before Aunt!,1,1,0
+"didnt know there was an ellipsis character. thanks, but i think the description could do without the three dots / ellipsis, as i think it is a bit cheesy in my desc.",1,1,0
+"Dude, not a nit! Legit issue with the current setup. Will definitely add team_id as part of the key.",1,1,0
+"Findings: This is entirely the clients issue. The encoding is most likely wrong: If the client doesn't send it in this format on the GQL layer (https://github.com/prisma/prisma-engines/pull/1354/files#diff-75b6d96ece3b54882a54bb29dbe12f1c0c3230024573d1b619ac83fae3c62247R1) then it fails with the above error. The reason is that the GQL parser we use craps out if the escaping isn't on point, causing list values to be parsed extremely weirdly.",1,1,0
+"gross, but I will take it",1,1,0
+"Guys, you are killing me. This has been in the code base for ages, anything it can do LOG can do as well, it's pure syntactic sugar.",1,1,0
+"Holy \U0001f42b ! When it is right, it is right, I believe we've nailed it :) +28/-6 lines to add ScriptEvent to JS/TS, sure why not! Hot dammmnnnn! \U0001f525 LANDING! \u2708\ufe0f ",1,1,0
+"I have heard from Fedora contributor that he would be interested with packaging OBS for Fedora if it was Bootstrap, because Fedora uses Bootstrap a lot too (they are terrible at it, but they try their best I hope).",1,1,0
+"I'd prefer `forPlayer` or `targetPlayer`, `asking` sounds a bit childish. ",1,1,0
+I'm going to beat you up if you keep suggesting ways this can go terribly wrong >:^(,1,1,0
+It's starting to hurt watching my laptop chug from trying to scroll down knockdown() ,1,1,0
+Karen wants this for searching for PR data.,1,1,0
+Looks like they'll be terrible now.,1,1,0
+"No, this isn't meant to be a buff, just a quirky cocktail.",1,1,0
+Oh good heavens almighty.,1,1,0
+"oh shoot, yeah. i want abs()",1,1,0
+"OTOH, would you mind add some comment about `s.hit` ? ",1,1,0
+shouldn't this be the `openage::unit` namespace or something? otherwise the `has_hitpoints` etc functions will be in the root `namespace openage`. ,1,1,0
+"That's horrifying. Don't go randomly adding new parameters to singleton-ish objects, that's insane. Why couldn't two people export as XML at the same time? ",1,1,0
+"That's what I was getting at this whole time, although I guess it's a pretty lousy diagnostic. Still, it doesn't seem like we need to do *better* than what we do for `let`.",1,1,0
+this indentation looks wonky,1,1,0
+"this is a pretty scary assumption that the destination's turf will be a floor. if it's not, this code will break when it tries spawning the floortile that nonfloors don't have.",1,1,0
+We should get around to purging this branch stuff one of these days.,1,1,0
+What is the reason to add gender to Appuser? Seems odd to me...,1,1,0
+what is this used for? this seems like a terrible terrible api...,1,1,0
+"Yeah, it's cargo cult code. Personally I think this code pattern is dumb, counter intuitive, and buggy. I have rambled as such here: #10691 without offering a better alternative.",1,1,0
+Yup this one hurt my heart a bit. Sadly using any fewer `*` would result in a different type id :),1,1,0
+If you don't like being corrected then you should stop trying to be a smart-ass about things you obviously don't understand.  ,0,0,1
+This is infuriatingly obvious when you say it like that. ,0,0,1
+I suggest `enable_any_join_from_right_side_for_right_and_full_join` - it's even more creepy.,0,0,1
+"+1 for CSS only for the first exposure: the less things we require the user to know, the quicker she'll get something done and feel badass! :) ",0,0,1
+lol seriously? :D,0,0,1
+"incorrect, SoB needs to match author field.",0,0,1
+I'm not sure what I think of this. The original is wacky too. ,0,0,1
+"This one is scary,will have to verify what happens ",0,0,1
+"The names are terrible. You don't suspendImpl something, you suspend it. You don't commitImpl, you commit.",0,0,1
+this is a goofy fix and you're better off just rolling all factions into traits,0,0,1
+This is kinda goofy. Why not instead rip `configureRepositories()` out into it's on `RepositoriesPlugin` which `BuildPlugin` applies and then we can apply it by itself to the root project.,0,0,1
+"Gah sorry, my editor went all wacky and I had to reset the configuration.... I didn't notice cython was set to 2 spaces until it was pretty late.",0,0,1
+"```suggestion  Update Synapse install command for FreeBSD as the package is now prefixed with `py38`. Contributed by @itchychips.  ```  Noob talking here, so correct me if this sounds rubbish. Would you like to be mentioned in the changelog? :)",0,0,1
+"Again, I wonder if we should be lazy bastard and use `MAXPATHLEN`. Hm...",0,0,1
+"I don't know how to make things in an assembly internal without forking the code of S.R.Metadata and writing internal everywhere (Or a truly horrific quantity of # if statements). The entire purpose of this assembly is to avoid said forking and # if operations, so I don't know how to do that.",0,0,1
+Right now it's trash ,0,0,1
+This is a case where MDN guideline are rubbish.,0,0,1
+"What a mean trick, that scoundrel! ",0,0,1
+"This seems like it's going to get very, VERY griefy.",0,0,1
+Does this remove breathing pipe implant making you immune to chocking? ,0,0,1
+"So, most of the time this function will return an HTML string, but sometimes, it just returns text? That's bizarre. Even if that's the behavior that you actually want, this text needs to be internationalized. ",0,0,1
+"yup, this is a typical example of the limitations of always trying to be backward compatible.  new options will have to be added in a clumsy / non-logical manner just to ensure we do not break anything.",0,0,1
+"lolwut, dont even know how that happened. ",0,0,1
+You are referring to CrazyFun/Rake task `clean` right? ,0,0,1
+or ... should we try something bonkers like changing `IndexVec` to *use* a `SmallVec` internally...?,0,0,1
+"@ohadlevy I know it's infuriating, but your comment got removed again? ",0,0,1
+Invoke-RestMethod you monster,0,0,1
+Whoa can you unnest this at all? ,0,0,1
+"500 seems quite bad, maybe find something less scary ",0,0,1
