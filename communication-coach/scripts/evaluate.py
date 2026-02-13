@@ -98,7 +98,7 @@ def find_prompt_column(df: pd.DataFrame) -> str:
 
 
 def main():
-    path = "/home/pantha/research/ToxiShield/communication-coach/iterations/iter_4/results.csv"
+    path = "/home/pantha/research/ToxiShield/communication-coach/iterations/iter_3/results-gpt-4o.csv"
     df = pd.read_csv(path, sep="|", engine="python")
 
     y_true_labels = df['label_original'].apply(parse_labels)

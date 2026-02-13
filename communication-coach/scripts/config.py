@@ -58,7 +58,7 @@ config = {
     "current_iteration": 3,
     # Model configuration
     "model": {
-        "name": "gpt-4o-mini",  # Options: gpt-4o-mini, gpt-4o, gpt-4-turbo
+        "name": "gpt-4o",  # Options: gpt-4o-mini, gpt-4o, gpt-4-turbo
         "temperature": 0,  # 0 for deterministic, 0.7 for creative
         "max_tokens": 2500,  # Maximum tokens in response
         "top_p": 1,
