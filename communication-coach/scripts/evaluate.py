@@ -98,7 +98,7 @@ def find_prompt_column(df: pd.DataFrame) -> str:
 
 
 def main():
-    path = "/home/pantha/research/ToxiShield/communication-coach/iterations/iter_3/results-gpt-4o.csv"
+    path = "../iterations/iter_3/results-gpt-4o.csv"
     df = pd.read_csv(path, sep="|", engine="python")
 
     y_true_labels = df['label_original'].apply(parse_labels)
@@ -148,7 +148,7 @@ def main():
     print(f"Average Precision (weighted): {average_precision}")
     print(f"Average Recall (weighted): {average_recall}")
     print(f"Average F1 (weighted): {average_f1}")
-    print(f"MCC (argmax): {mcc}")
+    print(f"MCC: {mcc}")
     print(f"Macro MCC (one-vs-rest mean): {macro_mcc}")
     print(f"Average MCC (one-vs-rest mean): {average_mcc}")
     print(f"Exact match: {exact_match}")
