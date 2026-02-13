@@ -1,0 +1,37 @@
+{
+  "source_file": "/home/pantha/research/ToxiShield/communication-coach/iterations/iter_4/results.csv",
+  "prompt_column": null,
+  "labels": [
+    "Non-Toxic",
+    "Profanity",
+    "Trolling",
+    "Insult",
+    "Self-Deprecation",
+    "Others-Toxic",
+    "Entitlement",
+    "Identity-Attack",
+    "Threats",
+    "Obscenity",
+    "Flirtation",
+    "Arrogance"
+  ],
+  "macro_mcc_per_prompt": {
+    "all": 0.331897800855161
+  },
+  "mcc_per_label_per_prompt": {
+    "all": {
+      "Non-Toxic": 0.6834374633234885,
+      "Profanity": 0.7957841970433839,
+      "Trolling": 0.18742430140707136,
+      "Insult": 0.4270909637671674,
+      "Self-Deprecation": 0.38583894715553124,
+      "Others-Toxic": 0.07399203413509665,
+      "Entitlement": 0.05264436319599923,
+      "Identity-Attack": -0.0060013041898104415,
+      "Threats": 0.20121718618008871,
+      "Obscenity": 0.4073961745474094,
+      "Flirtation": 0.7739492836965066,
+      "Arrogance": 0.0
+    }
+  }
+}
