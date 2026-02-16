@@ -132,5 +132,4 @@ dist
 *.log
 **/__pycache__/
 *.pdf
-communication-coach/iterations/**/*.csv
 communication-coach/iterations/**/*.json
