@@ -55,7 +55,7 @@ def log(*args, **kwargs):
 config = {
     # Current iteration number (update this for each iteration)
     # This automatically loads the corresponding prompt from iterations/iter-X/prompt.py
-    "current_iteration": 3,
+    "current_iteration": 14,
     # Model configuration
     "model": {
         "name": "gpt-4o",  # Options: gpt-4o-mini, gpt-4o, gpt-4-turbo
@@ -67,7 +67,7 @@ config = {
     },
     # Dataset configuration
     "dataset": {
-        "input_path": "communication-coach/data/multiclass-dataset-full.csv",
+        "input_path": "communication-coach/data/multiclass-dataset-80-15-105-iterative-testing.csv",
         # For testing, you can use a subset:
         "sample_size": None,  # None = full dataset, or set to a number (e.g., 20)
     },
