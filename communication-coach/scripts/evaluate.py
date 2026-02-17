@@ -98,7 +98,7 @@ def find_prompt_column(df: pd.DataFrame) -> str:
 
 
 def main():
-    path = "../iterations/iter_3/results-gpt-4o.csv"
+    path = "../iterations/iter_4/results.csv"
     df = pd.read_csv(path, sep="|", engine="python")
 
     y_true_labels = df['label_original'].apply(parse_labels)
@@ -129,17 +129,13 @@ def main():
         y_true, y_pred, average='weighted', zero_division=0
     )
 
-    mcc = matthews_corrcoef(
-        y_true.argmax(axis=1),
-        y_pred.argmax(axis=1),
-    )
     # Macro/average MCC: mean of per-label (one-vs-rest) MCCs
     mcc_per_label = [
         matthews_corrcoef(y_true[:, i], y_pred[:, i])
         for i in range(len(ALL_CATEGORIES))
     ]
+
     macro_mcc = float(np.mean(mcc_per_label))
-    average_mcc = macro_mcc
     exact_match = float(np.mean(np.all(y_true == y_pred, axis=1)))
 
     print(f"Macro Precision: {precision_macro}")
@@ -148,9 +144,7 @@ def main():
     print(f"Average Precision (weighted): {average_precision}")
     print(f"Average Recall (weighted): {average_recall}")
     print(f"Average F1 (weighted): {average_f1}")
-    print(f"MCC: {mcc}")
     print(f"Macro MCC (one-vs-rest mean): {macro_mcc}")
-    print(f"Average MCC (one-vs-rest mean): {average_mcc}")
     print(f"Exact match: {exact_match}")
 
     prompt_col = find_prompt_column(df)
