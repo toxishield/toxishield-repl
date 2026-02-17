@@ -98,7 +98,7 @@ def find_prompt_column(df: pd.DataFrame) -> str:
 
 
 def main():
-    path = "../iterations/iter_4/results.csv"
+    path = "../iterations/iter_5/results.csv"
     df = pd.read_csv(path, sep="|", engine="python")
 
     y_true_labels = df['label_original'].apply(parse_labels)

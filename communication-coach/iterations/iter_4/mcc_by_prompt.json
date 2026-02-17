@@ -1,5 +1,5 @@
 {
-  "source_file": "/home/pantha/research/ToxiShield/communication-coach/iterations/iter_4/results.csv",
+  "source_file": "../iterations/iter_4/results.csv",
   "prompt_column": null,
   "labels": [
     "Non-Toxic",
