@@ -16,22 +16,22 @@
     "Arrogance"
   ],
   "macro_mcc_per_prompt": {
-    "all": 0.331897800855161
+    "all": 0.3748923055572775
   },
   "mcc_per_label_per_prompt": {
     "all": {
-      "Non-Toxic": 0.6834374633234885,
-      "Profanity": 0.7957841970433839,
-      "Trolling": 0.18742430140707136,
-      "Insult": 0.4270909637671674,
-      "Self-Deprecation": 0.38583894715553124,
-      "Others-Toxic": 0.07399203413509665,
-      "Entitlement": 0.05264436319599923,
-      "Identity-Attack": -0.0060013041898104415,
-      "Threats": 0.20121718618008871,
-      "Obscenity": 0.4073961745474094,
-      "Flirtation": 0.7739492836965066,
-      "Arrogance": 0.0
+      "Non-Toxic": 0.770228924194002,
+      "Profanity": 0.8593376256505906,
+      "Trolling": 0.1458378801838135,
+      "Insult": 0.46289906015681165,
+      "Self-Deprecation": 0.42040652098608966,
+      "Others-Toxic": 0.09337601633645824,
+      "Entitlement": 0.08239104216953994,
+      "Identity-Attack": 0.5064224128101498,
+      "Threats": 0.29982594348658514,
+      "Obscenity": 0.26716605017167294,
+      "Flirtation": 0.5981203007518797,
+      "Arrogance": -0.0073041102102637595
     }
   }
 }
