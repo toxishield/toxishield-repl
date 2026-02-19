@@ -55,7 +55,7 @@ def log(*args, **kwargs):
 config = {
     # Current iteration number (update this for each iteration)
     # This automatically loads the corresponding prompt from iterations/iter-X/prompt.py
-    "current_iteration": 5,
+    "current_iteration": 4,
     # Model configuration
     "model": {
         "name": "gpt-4o",  # Options: gpt-4o-mini, gpt-4o, gpt-4-turbo

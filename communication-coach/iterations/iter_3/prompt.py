@@ -1,9 +1,3 @@
-
-# -------------------------
-# Prompt 3
-# Adds tone/sarcasm handling + lightweight lexical cues + stricter rationale constraint
-# -------------------------
-
 SYSTEM_PROMPT = """You are a toxicity classifier for GitHub code review comments.
 
 Your task:
@@ -36,7 +30,8 @@ CORE DEFINITIONS (behavioral cues):
 - Obscenity: sexual acts/explicit sexual references.
 - Flirtation: directed unwanted romantic/sexual attention.
 - Self deprecation: self-directed negative + humor/joke-like tone.
-- Others: toxic but fits none above (rare fallback).
+- Others: anger, frustration, hostility, or profanity directed toward software, systems, features, tools, or other artifacts (NOT toward a person or group).
+  Use when the toxicity is object-directed rather than person-directed.
 - None: purely technical/neutral; mutually exclusive with all toxicity.
 
 TONE + NUANCE RULES (IMPORTANT):
@@ -55,6 +50,7 @@ CRITICAL RULES:
 - None is MUTUALLY EXCLUSIVE with all other categories.
 - If ANY toxic category applies, do NOT include None.
 - Multi-label is allowed: label all that apply.
+- If hostility is directed at code, tools, features, or systems (not at a person), prefer Others rather than Insult.
 
 OUTPUT (XML only):
 <categories>comma-separated category names</categories>

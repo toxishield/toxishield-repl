@@ -1,8 +1,3 @@
-# -------------------------
-# Prompt 2
-# Behavior-based definitions + overlap rules + strict "None" exclusivity
-# -------------------------
-
 SYSTEM_PROMPT = """You are a toxicity classifier for GitHub code review comments.
 
 Your task:
@@ -48,8 +43,13 @@ BEHAVIOR-BASED DEFINITIONS (observable cues):
 - Must be self-directed (not aimed at others) and joke-like.
 
 6) Others
-- Clearly toxic, but does not fit any category above.
-- Use sparingly as a last resort.
+- Anger, frustration, or profanity directed toward software, products, systems, features, or other artifacts — NOT toward a person or group.
+- Used when the toxicity is object-directed rather than person-directed.
+- Examples:
+  - “This API is horrible.”
+  - “The arena is horrid to deal with.”
+  - “This feature is a disaster.”
+- If the comment expresses hostility toward code/objects but does not insult a person, use Others.
 
 7) Entitlement
 - Demands or pressures as if owed compliance (contract/payment/obligation tone).
@@ -83,6 +83,7 @@ OVERLAP RULES:
   - Insult = direct name-calling/demeaning.
   - Arrogance = condescending superiority (may be subtle).
   - If both appear, label both.
+- If hostility is directed at code, tools, features, or systems (not at a person), prefer Others rather than Insult.
 
 OUTPUT (XML only):
 <categories>comma-separated category names</categories>

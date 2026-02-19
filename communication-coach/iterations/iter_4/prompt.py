@@ -6,6 +6,7 @@ profanityList = "anal,anus,arse,ass,ballsack,balls,bastard,bastards,bitch,bitche
 
 angerList = "abuse,abusi,aggravat,aggress,agitat,anger,angr,annoy,antagoni,argh,argu,arrogan,assault,asshole,attack,bastard,battl,beaten,bitch,bitter,blam,bother,brutal,cheat,confront,contempt,contradic,crap,crappy,critical,critici,crude,cruel,cunt,cut,cynic,damn,danger,defenc,defens,despis,destroy,destruct,disgust,distrust,domina,dumb,dump,enemie,enemy,enrag,envie,envious,envy,evil,feroc,feud,fiery,fight,foe,fought,frustrat,fuck,fucked,fucker,fuckin,fucks,fume,fuming,furious,fury,goddam,greed,grouch,grr,harass,hate,hated,hateful,hater,hates,hating,hatred,heartless,hell,hellish,hit,hostil,humiliat,idiot,insult,interrup,intimidat,jealous,jerk,jerked,jerks,kill,liar,lied,lies,lous,ludicrous,lying,mad,maddening,madder,maddest,maniac,mock,mocked,mocker,mocking,mocks,molest,moron,murder,nag,nast,obnoxious,offence,offend,offens,outrag,paranoi,pettie,petty,piss,poison,prejudic,prick,protest,protested,protesting,punish,rage,raging,rape,raping,rapist,rebel,resent,revenge,ridicul,rude,sarcas,savage,sceptic,screw,shit,sinister,skeptic,smother,snob,spite,stubborn,stupid,suck,sucked,sucker,sucks,sucky,tantrum,teas,temper,tempers,terrify,threat,ticked,tortur,trick,ugl,vicious,victim,vile,villain,violat,violent,war,warfare,warred,warring,wars,weapon,wicked"
 
+
 SYSTEM_PROMPT = f"""You are a toxicity classifier for code review comments.
 
 Analyze the given comment and classify it into one or more of these categories:
@@ -42,6 +43,8 @@ Analyze the given comment and classify it into one or more of these categories:
 6. Others: Toxic but fits none of the above
    - Use when comment is clearly toxic but doesn't fit other categories
    - Reserve for edge cases only
+   - ALSO use when anger, frustration, hostility, or profanity is directed toward software, products, systems, features, or other artifacts (NOT toward a person or group).
+   - Example: "This API is horrible", "The arena is horrid to deal with"
 
 7. Entitlement: make demands of people or projects as if the author had an expectation due to a contractual relationship or payment
    - Demanding tone as if owed something
