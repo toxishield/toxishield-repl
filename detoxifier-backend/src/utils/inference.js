@@ -6,8 +6,7 @@ const reviewLogQuery = require('../queries/reviewLogQuery')
 const baseUrl = config.openai.baseUrl
 // const ollamaBaseUrl =
 // 	config.env === 'dev'
-// 		? // ? 'http://52.66.36.198:11434'
-// 		  'http://127.0.0.1:11434'
+// 		? 'http://127.0.0.1:11434'
 // 		: 'http://host.docker.internal:11434'
 
 const apiKey = config.openai.apiKey
@@ -54,7 +53,7 @@ async function chatCompletion(text) {
 			{
 				// model: 'gpt-4-0613',
 				model:
-					'ft:gpt-4o-mini-2024-07-18:personal:toxishield-rephraser:A4xDlv6X',
+					'ft:gpt-4o-mini-2024-07-18:YOUR_ORG:toxishield-rephraser:YOUR_JOB_ID',
 				response_format: { type: 'json_object' },
 				messages: openaiPrompt(text),
 				temperature: 0,
@@ -81,7 +80,7 @@ const prompt =
 
 async function ollamaInference(text, metadata) {
 	try {
-		const ollamaBaseUrl = 'http://18.237.252.72:11434'
+		const ollamaBaseUrl = process.env.OLLAMA_BASE_URL || 'http://localhost:11434'
 		const model = 'llama3.1-8B-ft:latest'
 		logger.info(`Detoxifying [${metadata.device_id}]:[${model}] ${text}`)
 
@@ -162,7 +161,7 @@ async function llmInference(text, metadata) {
 			Authorization: `Bearer ${apiKey}`,
 		},
 		data: {
-			model: 'ft:gpt-4o-mini-2024-07-18:personal:toxishield-rephraser:A4xDlv6X',
+			model: 'ft:gpt-4o-mini-2024-07-18:YOUR_ORG:toxishield-rephraser:YOUR_JOB_ID',
 			response_format: { type: 'json_object' },
 			messages: [
 				{

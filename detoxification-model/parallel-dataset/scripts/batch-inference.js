@@ -6,7 +6,7 @@ import fs from 'fs'
 
 async function getVectorIndex(index_name) {
 	const pc = new Pinecone({
-		apiKey: 'b01ecc2d-b2f8-4c65-9303-b5269d90c696',
+		apiKey: process.env.PINECONE_API_KEY || 'YOUR_PINECONE_API_KEY',
 	})
 
 	const index = pc.index(index_name)
@@ -16,8 +16,7 @@ async function getVectorIndex(index_name) {
 
 const baseUrl = 'https://api.openai.com'
 
-const apiKey =
-	'sk-svcacct-7Pz8aqrF2lG9ebCOxDtCFklvbTjb--0uMJFpjBzBAx7djzKBAn_w5XXFh-vT3BlbkFJcZSV1MZUVclppaKMifWrxJz3UvcSgx_vTl6DJb2qcbxdv-I_an1rqNxpHUgA'
+const apiKey = process.env.OPENAI_API_KEY || 'YOUR_OPENAI_API_KEY'
 
 const getOpenaiEmbeddings = async text => {
 	try {

@@ -5,8 +5,7 @@ import fs from 'fs'
 import SYSTEM_PROMPT from './iterations/iter-2.prompt.js'
 
 async function chatCompletion(prompt) {
-	const OPENAI_API_KEY =
-		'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'
+	const OPENAI_API_KEY = process.env.OPENAI_API_KEY || 'YOUR_OPENAI_API_KEY'
 	const res = await axios.post(
 		'https://api.openai.com/v1/chat/completions',
 		{
@@ -24,7 +23,7 @@ async function chatCompletion(prompt) {
 		{
 			headers: {
 				'Content-Type': 'application/json',
-				// Authorization: `Bearer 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`,
+				// Authorization: `Bearer YOUR_OPENAI_API_KEY`,
 				Authorization: `Bearer ${OPENAI_API_KEY}`,
 			},
 		}

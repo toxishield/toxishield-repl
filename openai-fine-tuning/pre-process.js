@@ -40,7 +40,7 @@ async function splitJsonlFile(inputFilePath, outputFilePath) {
 			url: '/v1/chat/completions',
 			body: {
 				model:
-					'ft:gpt-4o-mini-2024-07-18:personal:toxishield-rephraser:A4xDlv6X',
+					'ft:gpt-4o-mini-2024-07-18:YOUR_ORG:toxishield-rephraser:YOUR_JOB_ID',
 				response_format: { type: 'json_object' },
 				messages: [
 					{

@@ -1,0 +1,50 @@
+{
+	"manifest_version": 3,
+	"name": "ToxiShield",
+	"version": "2.0.4",
+	"permissions": [
+		"sidePanel",
+		"storage",
+		"scripting",
+		"activeTab",
+		"tabs",
+		"sidePanel",
+		"alarms"
+	],
+	"side_panel": {
+		"default_path": "index.html"
+	},
+	"background": {
+		"service_worker": "service_worker.js",
+		"type": "module"
+	},
+	"icons": {
+		"16": "icons/icon16.png",
+		"32": "icons/icon32.png",
+		"48": "icons/icon48.png",
+		"128": "icons/icon128.png"
+	},
+	"action": {
+		"default_icon": {
+			"16": "icons/icon16.png",
+			"32": "icons/icon32.png",
+			"48": "icons/icon48.png",
+			"128": "icons/icon128.png"
+		},
+		"default_popup": "index.html"
+	},
+	"content_scripts": [
+		{
+			"matches": ["*://www.github.com/*", "*://github.com/*"],
+			"js": ["content.js"]
+		}
+	],
+	"content_security_policy": {
+		"extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+	},
+	"host_permissions": [
+		"http://github.com/*",
+		"https://github.com/*",
+		"*://www.github.com/*"
+	]
+}

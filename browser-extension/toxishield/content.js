@@ -92,7 +92,7 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
 		console.log('New page URL:', message)
 		// Handle the new URL as needed
 		// Call backend api to save comment url
-		fetch('https://api-toxishield.awsaf.dev/logs/feedback', {
+		fetch('https://api.toxishield.example.com/logs/feedback', {
 			method: 'POST',
 			headers: {
 				'Content-Type': 'application/json',
@@ -372,7 +372,7 @@ async function handleFormSubmissions(ev) {
 
 	// Call detoxify model
 	console.log(`Calling TST model ===${deviceId}`)
-	const baseUrl = 'https://api-toxishield.awsaf.dev'
+	const baseUrl = 'https://api.toxishield.example.com'
 	// const baseUrl = 'http://localhost:3000'
 	const testResponse = await fetch(`${baseUrl}/inference/llm`, {
 		method: 'POST',

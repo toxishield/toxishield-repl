@@ -10,7 +10,7 @@ async function chatCompletion(prompt) {
 		'https://api.openai.com/v1/chat/completions',
 		{
 			// model: config.openai.chatModel,
-			model: 'ft:gpt-3.5-turbo-0613:software-research-lab:ctbot:814tfHj0',
+			model: 'ft:gpt-3.5-turbo-0613:YOUR_ORG:ctbot:YOUR_JOB_ID',
 			// response_format: { type: 'json_object' },
 			messages: prompt,
 			temperature: 0,

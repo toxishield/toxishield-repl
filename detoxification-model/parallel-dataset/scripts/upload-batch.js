@@ -2,8 +2,7 @@ import fs from 'fs'
 import OpenAI from 'openai'
 
 const openai = new OpenAI({
-	apiKey:
-		'sk-svcacct-7Pz8aqrF2lG9ebCOxDtCFklvbTjb--0uMJFpjBzBAx7djzKBAn_w5XXFh-vT3BlbkFJcZSV1MZUVclppaKMifWrxJz3UvcSgx_vTl6DJb2qcbxdv-I_an1rqNxpHUgA',
+	apiKey: process.env.OPENAI_API_KEY || 'YOUR_OPENAI_API_KEY',
 })
 
 async function uploadFile(idx) {

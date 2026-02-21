@@ -6,7 +6,7 @@ import fs from 'fs'
 
 async function getVectorIndex(index_name) {
 	const pc = new Pinecone({
-		apiKey: 'b01ecc2d-b2f8-4c65-9303-b5269d90c696',
+		apiKey: process.env.PINECONE_API_KEY || 'YOUR_PINECONE_API_KEY',
 	})
 
 	const index = pc.index(index_name)
@@ -48,8 +48,7 @@ async function upsertRecords(index_name, params) {
 }
 
 const baseUrl = 'https://api.openai.com'
-const openaiApiKey =
-	'sk-svcacct-XI4ld8maip4DgY6hwAlF2kF8EQWBifSpSdviCPnrarmU8-5g4LtYnT3BlbkFJoPDqoqbeCRKZ68Y7UAzat2-3uT5UoVj7dKHPEXzQCWggA6yFD4CAA'
+const openaiApiKey = process.env.OPENAI_API_KEY || 'YOUR_OPENAI_API_KEY'
 const getOpenaiEmbeddings = async text => {
 	try {
 		const res = await axios.post(
