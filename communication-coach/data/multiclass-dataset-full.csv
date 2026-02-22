@@ -122,7 +122,7 @@ id,text,final_label,final_binary_label
 48344,"@TheFriggenSawbones Just deleting three files is going to cause a bunch of issues, that code isn't 100 % modular. For that matter, even the modules aren't","{""choices"": [""None: Is not toxic""]}",0
 48345,"@thockin needs another rebase, by the looks of things.","{""choices"": [""None: Is not toxic""]}",0
 48346,"@wariano its related to contact point computation, thats a totally different issue and affects stuff like trying to charge sindragosa while in demonic form (You'll get flying to her head, pretty funny)\n","{""choices"": [""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
-48347,@Wilchenx you're the one posting shit,"{""choices"": [""Profanity: cursing, expletives, swearing"", ""Insult: Insulting another person, person's relatives, or their works""]}",1
+48347,@Wilchenx you're the one posting shit,"{""choices"": ["Insult: Insulting another person, person's relatives, or their works""]}",1
 48348,"@Xhuis I didn't come up with the idea, I ripped the sprites STRAIGHT from Paradise","{""choices"": [""Self deprecation: Self-deprecating humor, and jokes and puns with profanities""]}",1
 48349,@Xhuis you'd be surprised how long it takes to get a dumbass to stand next to the summon rune,"{""choices"": [""Profanity: cursing, expletives, swearing""]}",1
 48350,@xsawyerx Because I'm a doofus. That's why.  >.<\n,"{""choices"": [""Self deprecation: Self-deprecating humor, and jokes and puns with profanities""]}",1
@@ -173,7 +173,7 @@ id,text,final_label,final_binary_label
 48395,> That doesn't mean that we can't make it less shit.\r\n\r\nAutoburger is bad because people are incapable of not being fucking apes and destroying it immediately because they're mad they got turned into a borg.,"{""choices"": [""Profanity: cursing, expletives, swearing"", ""Trolling: posts or makes inflammatory, insincere, digressive, extraneous, or off-topic messages""]}",1
 48396,> that's a nice comparison that means fuckall > HoS ninja apologists really think this,"{""choices"": [""Profanity: cursing, expletives, swearing""]}",1
 48397,> That's weird. Solo5 0.6.0+ always uses -std=c11.\r\n\r\napparently not :-),"{""choices"": [""Others: Toxic but fits none of the above""]}",1
-48398,"> the fire axe in cabinet looks like its just sticking out a bit.\r\n\r\no shit didn't even notice that, give me a second.","{""choices"": [""Profanity: cursing, expletives, swearing"", ""Self deprecation: Self-deprecating humor, and jokes and puns with profanities""]}",1
+48398,"> the fire axe in cabinet looks like its just sticking out a bit.\r\n\r\no shit didn't even notice that, give me a second.","{""choices"": [""Profanity: cursing, expletives, swearing""]}",1
 48399,> The whitespace after `function` is ugly to me here.\r\n\r\nThat is not an argument and it's already have been decided.. Let's not make circles again and again.,"{""choices"": [""Insult: Insulting another person, person's relatives, or their works""]}",1
 48400,> This broke from #55296\r\n\r\nWow they multiply it that\u2019s a bullshit amount of meatballs,"{""choices"": [""Profanity: cursing, expletives, swearing""]}",1
 48401,"> time to bring back donutstation\r\n\r\nThe slow diagonal movement was not the reason donutstation sucked, my guy.","{""choices"": [""Profanity: cursing, expletives, swearing""]}",1
