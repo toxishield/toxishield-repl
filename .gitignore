@@ -131,7 +131,6 @@ dist
 *.zip
 *.log
 **/__pycache__/
-*.pdf
 communication-coach/iterations/**/*.json
 
 # OpenMemory - IDE/Assistant specific rules
