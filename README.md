@@ -8,14 +8,14 @@ ToxiShield is a Chrome extension for real-time toxicity detection and detoxifica
 
 ## Quick Navigation
 
-| Paper Section | Folder | What you can reproduce |
-|---|---|---|
-| §2 – Toxicity Filter | [`toxicity-filter/`](toxicity-filter/) | Train BERT binary classifier; verify 98% accuracy / F1=0.97 |
-| §3 – Communication Coach | [`communication-coach/`](communication-coach/) | Verify Claude 3.5 Sonnet Macro F1=0.42, MCC=0.39 |
-| §4 – The Reframer | [`reframer/`](reframer/) | Fine-tune Llama 3.2 3B; evaluate J-Score=84% |
-| §5 – Browser Extension | [`browser-extension/`](browser-extension/) | Install and run the full system |
-| §5.1 – User Study | [`survey/`](survey/) | Inspect TAM survey responses |
-| Validation | [`manual-validation/`](manual-validation/) | Reproduce Cohen's κ for both annotation tasks |
+| Paper Section            | Folder                                         | What you can reproduce                                      |
+| ------------------------ | ---------------------------------------------- | ----------------------------------------------------------- |
+| §2 – Toxicity Filter     | [`toxicity-filter/`](toxicity-filter/)         | Train BERT binary classifier; verify 98% accuracy / F1=0.97 |
+| §3 – Communication Coach | [`communication-coach/`](communication-coach/) | Verify Claude 3.5 Sonnet Macro F1=0.42, MCC=0.39            |
+| §4 – The Reframer        | [`reframer/`](reframer/)                       | Fine-tune Llama 3.2 3B; evaluate J-Score=84%                |
+| §5 – Browser Extension   | [`browser-extension/`](browser-extension/)     | Install and run the full system                             |
+| §5.1 – User Study        | [`survey/`](survey/)                           | Inspect TAM survey responses                                |
+| Validation               | [`manual-validation/`](manual-validation/)     | Reproduce Cohen's κ for both annotation tasks               |
 
 ---
 
@@ -53,11 +53,11 @@ Inline suggestion shown to developer (accept / discard / rate)
 
 ## Key Results at a Glance
 
-| Module | Model | Primary Metric | Result |
-|---|---|---|---|
-| Toxicity Filter | BERT-base-uncased (fine-tuned) | F1 (toxic class) | **0.97** |
-| Communication Coach | Claude 3.5 Sonnet | Macro F1 / MCC | **0.42 / 0.39** |
-| The Reframer | Llama 3.2 3B (LoRA) | J-Score | **84.00%** |
+| Module              | Model                          | Primary Metric   | Result          |
+| ------------------- | ------------------------------ | ---------------- | --------------- |
+| Toxicity Filter     | BERT-base-uncased (fine-tuned) | F1 (toxic class) | **0.97**        |
+| Communication Coach | Claude 3.5 Sonnet              | Macro F1 / MCC   | **0.42 / 0.39** |
+| The Reframer        | Llama 3.2 3B (LoRA)            | J-Score          | **84.00%**      |
 
 ---
 
@@ -68,6 +68,7 @@ Inline suggestion shown to developer (accept / discard / rate)
 **Dataset construction:** 10,120 toxic samples (stratified sampling across ToxiCR probability bins) + 28,641 non-toxic samples. Dataset available at `[ANONYMIZED-ORG]/38k-dataset-labelled`.
 
 **To verify results:**
+
 ```bash
 cd toxicity-filter
 pip install -r requirements.txt
@@ -76,12 +77,14 @@ cat results/kfold-metrics/cross_validation_results.csv
 ```
 
 **To re-run training (requires GPU, ~10 GPU-hours):**
+
 ```bash
 jupyter notebook notebooks/train-classifier.ipynb
 # Run Section 2 only (cells 22–26): the 10-fold CV block
 ```
 
 **Stored verification artifacts:**
+
 - `results/kfold-metrics/cross_validation_results.csv` — per-fold TP/TN/FP/FN, accuracy, F1 (reconstructed from misclassification logs)
 - `results/kfold-misclassifications/misclassification_{1-10}.csv` — all 701 misclassified instances with error type
 - `comparison/openai-detection-inference/` — GPT-4o zero-shot baseline (Table 2, row 3)
@@ -95,6 +98,7 @@ jupyter notebook notebooks/train-classifier.ipynb
 **Prompt engineering:** 14 evolutionary stages (iter_1 → iter_14). Best performing prompt: `iterations/iter_4/prompt.py` (Stage 4 in paper).
 
 **To verify results (no GPU, no API key needed):**
+
 ```bash
 cd communication-coach
 pip install -r requirements.txt
@@ -104,6 +108,7 @@ python scripts/evaluate.py
 ```
 
 **To re-run inference (requires API key):**
+
 ```bash
 cp .env.example .env   # add OPENAI_API_KEY or ANTHROPIC_API_KEY
 # For GPT-4o (Table 4, row 1):
@@ -130,10 +135,10 @@ python scripts/openai-inference.py
 
 **Evaluation metrics** (all run from `detoxifier-fine-tuning/`):
 
-| Metric | Notebook | Models |
-|---|---|---|
-| DETOX (style accuracy) | `metric-incivility-decrease.ipynb` | All 6 models in `toxicr-outputs/` |
-| FL + PRESERVE + J-Score | `metric-style-acc-flu-sim.ipynb` | All 6 models |
+| Metric                  | Notebook                           | Models                            |
+| ----------------------- | ---------------------------------- | --------------------------------- |
+| DETOX (style accuracy)  | `metric-incivility-decrease.ipynb` | All 6 models in `toxicr-outputs/` |
+| FL + PRESERVE + J-Score | `metric-style-acc-flu-sim.ipynb`   | All 6 models                      |
 
 ```bash
 cd reframer/detoxifier-fine-tuning
@@ -142,6 +147,7 @@ jupyter notebook notebooks/metric-style-acc-flu-sim.ipynb
 ```
 
 **To re-run fine-tuning (requires GPU ≥16 GB VRAM):**
+
 ```bash
 jupyter notebook notebooks/fine-tune-huggingface.ipynb
 # Uses unsloth/Llama-3.2-3B-Instruct-bnb-4bit
@@ -186,11 +192,11 @@ See [`browser-extension/README.md`](browser-extension/README.md) for full setup.
 
 10 professional software developers used ToxiShield for two weeks on real GitHub repositories. Survey materials and anonymised responses are in [`survey/`](survey/).
 
-| File | Contents |
-|---|---|
-| `survey.xlsx` | Anonymised TAM responses (10 participants, 9 Likert items + open-ended) |
-| `ToxiShield_Developer_Survey_Guide.pdf` | Study protocol given to participants |
-| `ToxiShield _ Post-Study-Feedback-Form.pdf` | Post-study questionnaire |
+| File                                        | Contents                                                                |
+| ------------------------------------------- | ----------------------------------------------------------------------- |
+| `survey.xlsx`                               | Anonymised TAM responses (10 participants, 9 Likert items + open-ended) |
+| `ToxiShield_Developer_Survey_Guide.pdf`     | Study protocol given to participants                                    |
+| `ToxiShield _ Post-Study-Feedback-Form.pdf` | Post-study questionnaire                                                |
 
 ---
 
@@ -202,12 +208,12 @@ pip install -r requirements.txt
 jupyter notebook notebooks/kappa.ipynb
 ```
 
-| Task | κ | Interpretation |
-|---|---|---|
-| Multiclass subcategory (100 samples) | 0.67 | Substantial |
-| Detox quality — minimal change | 0.82 | Almost perfect |
-| Detox quality — context preservation | 0.72 | Substantial |
-| Detox quality — communication style | 0.77 | Substantial |
+| Task                                 | κ    | Interpretation |
+| ------------------------------------ | ---- | -------------- |
+| Multiclass subcategory (100 samples) | 0.67 | Substantial    |
+| Detox quality — minimal change       | 0.82 | Almost perfect |
+| Detox quality — context preservation | 0.72 | Substantial    |
+| Detox quality — communication style  | 0.77 | Substantial    |
 
 ---
 
@@ -232,6 +238,7 @@ pip install -r manual-validation/requirements.txt
 The browser extension and backend require **Node.js 18+**.
 
 **API keys** (set as environment variables or in module-level `.env`):
+
 ```
 OPENAI_API_KEY=...        # Module 2 (GPT runs), Module 3 (teacher data generation)
 ANTHROPIC_API_KEY=...     # Module 2 (Claude runs — best result)
@@ -242,21 +249,10 @@ HF_TOKEN=...              # Optional: only needed to push models to HuggingFace
 
 ## Reproducibility Notes
 
-| Finding | Verification | Re-run |
-|---|---|---|
-| BERT F1=0.97 (Table 2) | `toxicity-filter/results/kfold-metrics/` | ~10 GPU-hours, A100 |
+| Finding                   | Verification                                                        | Re-run                 |
+| ------------------------- | ------------------------------------------------------------------- | ---------------------- |
+| BERT F1=0.97 (Table 2)    | `toxicity-filter/results/kfold-metrics/`                            | ~10 GPU-hours, A100    |
 | Claude MCC=0.39 (Table 4) | `communicate-coach/iterations/iter_4/results-claude-3.5-sonnet.csv` | Anthropic API required |
-| Llama J=84% (Table 6) | `reframer/detoxifier-fine-tuning/data/toxicr-outputs/` | ~6 GPU-hours, A100 |
+| Llama J=84% (Table 6)     | `reframer/detoxifier-fine-tuning/data/toxicr-outputs/`              | ~6 GPU-hours, A100     |
 
 All LLM inference was run with `temperature=0` for determinism. Exact API model versions are recorded in the result CSVs (see `response_full` column).
-
----
-
-## Data Availability
-
-Datasets and models will be deposited to Zenodo upon acceptance and assigned a permanent DOI. The replication package DOI will be listed here.
-
-Sources:
-- [The State of Open Science in SE Research](https://arxiv.org/html/2601.02066v2)
-- [FSE 2026 Research Track](https://conf.researchr.org/track/fse-2026/fse-2026-research-papers)
-- [Zenodo SE Replication Examples](https://zenodo.org/records/10063353)
