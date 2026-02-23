@@ -9,14 +9,11 @@ import json
 import time
 import re
 import pandas as pd
-from pathlib import Path
 from openai import OpenAI
 from dotenv import load_dotenv
 
-# Load environment variables from .env file in scripts/
-project_root = Path(__file__).parent.parent.parent
-dotenv_path = project_root / "scripts" / ".env"
-load_dotenv(dotenv_path)
+# Load environment variables from .env file (searches CWD and parent directories)
+load_dotenv()
 
 # Import configuration
 from config import (

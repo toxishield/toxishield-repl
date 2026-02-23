@@ -8,8 +8,8 @@ Binary toxicity classifier (toxic / non-toxic) for GitHub pull request comments.
 
 | Resource | Handle |
 |---|---|
-| Model | `toxishield/toxic-classifier-38k` |
-| Dataset | `toxishield/38k-dataset-labelled` |
+| Model | `[ANONYMIZED-ORG]/toxic-classifier-38k` |
+| Dataset | `[ANONYMIZED-ORG]/38k-dataset-labelled` |
 
 ## Key Files
 
@@ -42,6 +42,6 @@ To load the published model directly:
 ```python
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
-tokenizer = AutoTokenizer.from_pretrained("toxishield/toxic-classifier-38k")
-model = AutoModelForSequenceClassification.from_pretrained("toxishield/toxic-classifier-38k")
+tokenizer = AutoTokenizer.from_pretrained("[ANONYMIZED-ORG]/toxic-classifier-38k")
+model = AutoModelForSequenceClassification.from_pretrained("[ANONYMIZED-ORG]/toxic-classifier-38k")
 ```

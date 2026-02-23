@@ -17,7 +17,6 @@ notice crappy solid edges (not present on PSX),"Please notice the solid edges he
 "This string shows in the product, and it looks a bit clumsy.",This string appears in the product and could be refined for better clarity.
 Consider reconsidering - this is ridiculous,Please reconsider this approach; it may not be the best solution.
 !rtg - this is getting ridiculous,This approach seems excessive. Could we simplify it?
-"""/obj/item/projectile/energy/megabuster"" Maybe they added it to text2path now that it just returns the path if it's given a path. But otherwise it breaks shit. ",
 """392""? Honestly, unless it breaks something else, these should just be named `poster_aspev_piping`, etc. This number stuff sucks.","Could we consider naming these as `poster_aspev_piping`, etc., instead of using numbers like '392'? The numeric naming might not be as clear."
 """as a normal person""? Wtf is up with the hostility Mega. That's not necessary.",The phrase 'as a normal person' seems unnecessary. Could we rephrase it to be more neutral?
 """Attention,"" is really weird grammatically",The use of 'Attention' here seems grammatically unusual.

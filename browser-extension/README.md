@@ -22,7 +22,7 @@ The classifier ONNX file must be placed at:
 browser-extension/public/bert-base/classifier_int8.onnx
 ```
 
-This is the INT8-quantised export of `toxishield/toxic-classifier-38k` produced by the training notebook in `../toxicity-filter/`. The vocabulary file (`vocab.json`) is already bundled at `public/static/vocab.json`.
+This is the INT8-quantised export of `[ANONYMIZED-ORG]/toxic-classifier-38k` produced by the training notebook in `../toxicity-filter/`. The vocabulary file (`vocab.json`) is already bundled at `public/static/vocab.json`.
 
 ## Quick Start
 

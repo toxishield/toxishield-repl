@@ -31,5 +31,5 @@ const inputFilePaths = [
 	'batch_UVnzYGz59Xj6PdFtOfHbqjdS_4_output.jsonl',
 ]
 
-const outputFilePath = 'ft-gpt-35-rahaman-test-inference-10k.jsonl' // Specify the output file path
+const outputFilePath = 'ft-gpt-35-baseline-test-inference-10k.jsonl' // Specify the output file path
 combineJsonlFiles(inputFilePaths, outputFilePath)

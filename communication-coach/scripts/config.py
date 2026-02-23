@@ -57,6 +57,12 @@ config = {
     # This automatically loads the corresponding prompt from iterations/iter-X/prompt.py
     "current_iteration": 4,
     # Model configuration
+    # NOTE: openai-inference.py uses the OpenAI client — it supports GPT-4o/GPT-4o-mini.
+    # The best paper result (Table 4) was produced by Claude 3.5 Sonnet via the Anthropic API.
+    # To reproduce Claude results, use the Anthropic client with ANTHROPIC_API_KEY
+    # and model name "claude-3-5-sonnet-20240620". The stored results are in
+    # iterations/iter_4/results-claude-3.5-sonnet.csv and can be evaluated directly
+    # with evaluate.py without re-running inference.
     "model": {
         "name": "gpt-4o",  # Options: gpt-4o-mini, gpt-4o, gpt-4-turbo
         "temperature": 0,  # 0 for deterministic, 0.7 for creative

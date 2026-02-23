@@ -8,4 +8,6 @@ evaluate>=0.4.0
 sacrebleu>=2.4.0
 numpy>=1.26.0
 pandas>=2.2.0
+openpyxl>=3.1.0
+sentence-transformers>=2.7.0
 jupyter>=1.0.0
