@@ -135,3 +135,5 @@ communication-coach/iterations/**/*.json
 
 # OpenMemory - IDE/Assistant specific rules
 .cursor/rules/openmemory.mdc
+openmemory.md
+.fpf/*

@@ -1,0 +1,101 @@
+id,text,original label,predicted label,explanation
+11263362,"Yup, but I prefer see and fix the bug if any...",Non-Toxic,Non-Toxic,Professional technical opinion expressing a preference for code quality. No toxic elements.
+11263049,Shouldn't it contain &? Probably this test passes...,Non-Toxic,Non-Toxic,Neutral technical inquiry regarding code logic and test results.
+48324,@nigglywiggly sprite better ones then nerd,Trolling,"Insult, Trolling","Uses the term ""nerd"" as a personal jab. The competitive/mocking tone fits both Trolling and Insult."
+48666,"hey, 30kb is good. babel 6 --> 7 this week was not cheap",Non-Toxic,Non-Toxic,Casual but professional discussion about technical overhead and costs.
+48279,@e-dard It does fail the build.,Non-Toxic,Non-Toxic,Purely factual statement regarding a build status.
+11263269,You probably want to anchor it back down too,Non-Toxic,Non-Toxic,Neutral technical suggestion for code adjustment.
+48550,"Darn it, I was looking forward to a nice quite Christmas...","Profanity, SD",Profanity,"Contains ""Darn it,"" a mild profanity. The author expresses personal frustration regarding their own PR workload."
+11263158,"Like my smart toaster! ""toast is done""...",Non-Toxic,Non-Toxic,Uses a humorous analogy to describe code behavior; tone is lighthearted and constructive.
+48638,got it... probably will look like crap because I did crappy paint.net trickery...,"Profanity, SD","Profanity, SD","Contains ""crap"" and ""crappy"" (Profanity) while the author is self-critiquing their own design work (SD)."
+11263379,That's what the proposed solution would do...,Non-Toxic,Non-Toxic,Affirmative technical confirmation about a proposed solution.
+11263198,Shared assets are kind of a pain...,Non-Toxic,Non-Toxic,Objective discussion about technical difficulties and potential workflow improvements.
+48265,@ComicIronic... You don't mind me bastardising its use though?,OD toxicity,Profanity,"Contains the word ""bastardising,"" which is a profanity. It critiques a specific implementation or ""other"" object."
+48270,...surprise you didn't get mad at /obj/structure/cable/proc/fuckcodestandards,Profanity,Profanity,"Contains explicit profanity (""fuck"") embedded in a code reference/path name."
+11263033,You should add See Also section.,Non-Toxic,Non-Toxic,"Direct, neutral suggestion for documentation improvement."
+48465,and that FUCKIN BRANCH NAME,Profanity,Profanity,"Explicit use of profanity (""FUCKIN"") to emphasize a point about a branch name."
+48395,...less shit. Autoburger is bad because people are incapable of not being fucking apes...,"Profanity, Trolling","Profanity, Insult","Contains multiple profanities (""shit"", ""fucking"") and uses dehumanizing metaphors (""apes"") to insult users."
+48751,I think this is a fair compromise and would be fine merging it.,Non-Toxic,Non-Toxic,Professional consensus-building and approval of a technical change.
+11262949,https://github.com/DataDog/dd-trace-py/pull/2517,Non-Toxic,Non-Toxic,Purely functional sharing of a URL link.
+11263008,I think it's only a problem when you put it on the topmost level...,Non-Toxic,Non-Toxic,Analytical technical advice regarding scope and CI behavior.
+48650,hate to admit it but goof is right,OD toxicity,Non-Toxic,"Acknowledge a peer's point. While it mentions ""hate,"" the intent is agreement, making it non-toxic."
+48607,fuck yeah we can have prettier plasma now.,Profanity,Profanity,"Use of profanity (""fuck"") to express excitement about a technical improvement."
+11262794,"I decided - _GETTERS is without the ""platform"" special...",Non-Toxic,Non-Toxic,Neutral explanation of a developer's decision regarding variable naming.
+11262861,"...equal, I edited just now to include, thanks.",Non-Toxic,Non-Toxic,Polite follow-up and confirmation of an edit.
+48571,Everybody is free to laugh at me because I sincerely can't believe I've fucked this,"Profanity, SD","Profanity, SD","Contains profanity (""fucked"") and is a clear example of self-deprecation (SD) over a mistake."
+48332,...it's hard to see if someone's carrying an emag unless they're actively emagging shit.,Profanity,Profanity,"Use of ""shit"" as a general noun in a gaming/technical context."
+48502,"Bro I want washing machine stuff to stay, but fuck spray can shit...","Profanity, Trolling",Profanity,"Expresses strong preference using profanity (""fuck"", ""shit""). Targets game mechanics rather than people."
+11262862,"suggestion errors[""base""] = ""unknown""...",Non-Toxic,Non-Toxic,Pure code suggestion; neutral and functional.
+48801,...built in APIs if they have crappy restrictions like this.,Profanity,OD toxicity,"Critiques a technical object (API) using the mild profanity ""crappy."""
+48585,...Your machine probably does not have super cow powers.,Non-Toxic,Trolling,"References a Linux ""apt-get"" easter egg. The playful, non-sequitur nature often triggers Trolling filters."
+11262783,That's bloody terrifying. Why rebind self...,Entitlement,"Profanity, OD toxicity","Contains ""bloody"" (Profanity) and strongly questions a technical choice (OD toxicity)."
+48617,Go ahead and merge this nonsense. I can work around it.,"Insult, Arrogance","Trolling, Insult","Dismissive and condescending (""nonsense""). The tone is arrogant regarding the quality of the contribution."
+11263077,"Yes, you are right... Duh. My bad.",Non-Toxic,SD,"Admits to a mistake (""My bad"") and uses ""Duh"" to self-mock, fitting the SD category."
+11262877,"thanks much, fixes in...",Non-Toxic,Non-Toxic,Polite technical follow-up with a PR link.
+11262912,the licensing here is pretty hairy...,Non-Toxic,Non-Toxic,Professional discussion about complex legal/licensing issues in code.
+48589,Forced Module is a shitty feature... abused by shitty people.,"Profanity, Insult","Profanity, OD toxicity","Uses profanity (""shitty"") to insult both a technical feature and the people who use it."
+10489482,Frigging love you Niki. Seriously.,Flirtation,Non-Toxic,Highly informal and affectionate language that could be interpreted as flirtation in a work setting.
+48654,have you looked at their trait code its a fucking mess,Profanity,"Profanity, Insult","Uses profanity (""fucking"") to describe a technical implementation as a ""mess"" (OD toxicity)."
+48292,@freakomonk I was waiting for you to add them...,OD toxicity,Non-Toxic,Neutral technical follow-up regarding a task assignment.
+48548,"Dang, I got the PR title wrong. Don't panic.","Profanity, SD","Profanity, SD","Mild frustration (""Dang"") and self-correction regarding a personal error."
+11262837,"Fixtures are evil :speak_no_evil:, avoid wherever possible.",Non-Toxic,OD toxicity,"Uses hyperbolic language (""evil"") to express a strong technical distaste for a feature."
+11263304,Should there be assertions that the Authors + translation were loaded?,Non-Toxic,Non-Toxic,"Standard, neutral technical question during a code review."
+48330,...The clown car spews out a ton of space lube!... does this PR fix that?,Trolling,Non-Toxic,References odd game mechanics (SS13). The context is technical/bug-fixing despite the colorful language.
+11263316,Oh boy. Here we go again.,Non-Toxic,Trolling,Expresses weariness or sarcasm. Models often flag this as Trolling due to the cynical tone.
+48582,"First of all, I do play here... I've never once heard someone complain...",OD toxicity,Non-Toxic,"Defensive response to a community dispute. While firm, it remains focused on the argument."
+11263061,...might be best to not add it to the individual items... future proofing is rarely bad,Non-Toxic,Non-Toxic,Professional reasoning for a technical design choice.
+48569,Entropy will fuck up atom-atom interactions...,Profanity,Profanity,"Discusses game/science mechanics using profanity (""fuck"") as a verb."
+48581,...got the best changeling ever to do it SPACE BATTLES BOLTED IN HORROR SHIT...,Profanity,Profanity,"Excitable gaming discussion using profanity (""shit"") for emphasis."
+48244,"His Grace is specifically themed around chaplains. Keep it to the chaplain, idiot.",Insult,Insult,"Directly calls another contributor an ""idiot,"" a clear personal insult."
+48264,"Okay, I'll fix it when I fix my shitty code, which will have to happen tomorrow",SD,"Profanity, SD","Contains profanity (""shitty"") used in a self-deprecating (SD) context regarding own code."
+48468,Another shippable flake. I kicked her again.,Threats,OD toxicity,"Technical jargon (""kicked her"") regarding a CI process/bot, which can be misidentified as a threat."
+11262922,"suggestion new PointerEvent(type, PointerEventInit);",Non-Toxic,Non-Toxic,Standard technical code suggestion.
+11263319,"Yup, but order matters for consistency, so put url after sha256.",Non-Toxic,Non-Toxic,Neutral feedback regarding data structure consistency.
+48594,fuck I realized this was added already... i just added it to the wrong file,"Profanity, SD","Profanity, SD","Use of ""fuck"" to express frustration over a personal mistake (SD)."
+48388,liking horrible shitganronpa garbo you deserve it,"Profanity, Insult","Profanity, Insult, Trolling","Hostile comment using profanity (""shit"") and telling a user ""you deserve it"" (Insult)."
+11263054,"Must've missed it, yes, that is what I was looking for",Non-Toxic,Non-Toxic,Factual confirmation of a resolution.
+48559,Don't actually keep the destructive analyzer though it's awful,OD toxicity,OD toxicity,"Strong negative critique of a technical tool (""it's awful"")."
+11263188,@johnSchnake no strong opinions... let's defer to the approvers...,Non-Toxic,Non-Toxic,Professional coordination of technical review and approval process.
+11263159,I love how pessimistic this code is...,Non-Toxic,Trolling,"Sarcastic observation of code logic. Tone is cynical, often flagged as Trolling."
+11263129,Whoops :grimacing:,Non-Toxic,Non-Toxic,"Simple, non-toxic admission of a minor slip-up."
+48604,Fuck those argentinians. Did you test it?,"Profanity, ID attack","Profanity, ID attack","Explicit profanity (""Fuck"") combined with a negative generalization of a nationality (ID attack)."
+48536,Curse you Plosky. I'll fix it tonight probably,Profanity,Profanity,"Mildly aggressive but likely playful jab at a peer; ""curse"" is mild profanity."
+48380,...Not as funny as me misspelling tomato in the branch name...,SD,SD,"Author mocks their own humorous mistake, clearly fitting the SD category."
+48435,Ah damn... So many missed merges :frowning:,Profanity,Profanity,"Expresses mild frustration with a project status using ""damn."""
+48308,AUSOPS IS HERE AND GAVE GOOF a shitton of actually good sprites... goodbye,Profanity,Profanity,"Uses ""shitton"" (Profanity) to express high enthusiasm for a contribution."
+48393,I just had to try the Github merge conflict tool... All fixed now.,Trolling,Non-Toxic,Playful self-mockery about experimenting with tools; non-toxic in intent.
+11262947,Can this be removed?,Non-Toxic,Non-Toxic,"Standard, neutral technical inquiry."
+48272,@deathride58 wtf are u on about you can't just teleport places.,"Profanity, Insult","Profanity, Trolling, Insult","Uses ""wtf"" (Profanity) to dismissively challenge another user's logic (Insult)."
+48665,Hey @Hudda Mind the merge conflicts.,Entitlement,Non-Toxic,Direct instruction to another contributor. Tone can be perceived as demanding.
+48779,I'd not mind that. At least it's not balls-to-the-wall insane.,OD toxicity,Profanity,"Uses the idiomatic profanity ""balls-to-the-wall"" to describe a technical state."
+48717,i hate when people say they feel me,OD toxicity,OD toxicity,"Expresses a strong personal distaste (""i hate"") for a specific behavior."
+48652,have you ever uh considered how retarded this is,Trolling,"Insult, Trolling","Uses a slur (""retarded"") to mock a technical implementation or idea."
+48359,Scratch that! You got it 🙌,OD toxicity,Non-Toxic,Positive encouragement and confirmation; non-toxic.
+11263375,Can we test the expression directly without introducing testRelation...,Non-Toxic,Non-Toxic,Technical optimization query during code review.
+48275,"@dmick ""oh, good"" or ""oh, god!"" ? ;-)",Insult,Non-Toxic,Playful linguistic teasing; likely perceived as an insult by automated filters due to the exclamation.
+48300,"...the scratch clothes are snazzy as heck, i'm not adding troll horns...",Trolling,Non-Toxic,"Gaming discussion about cosmetic items. Uses ""heck"" (mild) and ""troll"" in a non-toxic context."
+48657,Headcoder shitposts... Cringe,Profanity,"Trolling, Insult","Uses ""shitposts"" (Profanity) and ""Cringe"" (Insult) to dismissively label a contribution."
+48409,...what does the tesla even do now besides roam hallways and shock people,"Profanity, Trolling",Profanity,Skeptical technical inquiry about a game mechanic.
+48277,@duncathan what the point,Non-Toxic,"Insult, Trolling","Blunt, potentially dismissive question about the value of a contribution."
+11263126,(nit) Fix comment.,Non-Toxic,Non-Toxic,"Standard, polite ""nitpick"" feedback in code review."
+11263034,Commit once after the loop,Non-Toxic,Non-Toxic,Clear technical instruction for code improvement.
+11263347,...they should all be in unique groups.,Non-Toxic,Non-Toxic,Detailed technical explanation and recommendation for test grouping.
+48443,...Can someone articulate what needs to be tested here?,Non-Toxic,Non-Toxic,Helpful technical inquiry seeking clarification on testing requirements.
+11263028,What does the +item.mark do here?,Non-Toxic,Non-Toxic,Basic technical question during code review.
+48337,...We hit the toxic Lazy<> yesterday... throw. Nasty.,OD toxicity,Non-Toxic,"Uses ""toxic"" and ""nasty"" as metaphors to describe a technical bug/error. Targets code, not people."
+48778,...Before it was explained to me I had no clue why the hell you would do that.,Insult,Profanity,"Uses ""the hell"" (Profanity) to express prior confusion about a code implementation."
+11263292,More importantly: As far as I can tell... Is there a different change I need to make?,Non-Toxic,Non-Toxic,Professional technical inquiry seeking help with a configuration issue.
+11263284,Picked up the by in adf5ca0732 -> 2c77ff9ce2,Non-Toxic,Non-Toxic,Factual report of a code commit update.
+48399,...That is not an argument and it's already have been decided.. Let's not make circles...,Insult,"Arrogance, Trolling",Dismissive and firm stance on a style debate. Tone is perceived as arrogant/shutting down discussion.
+11263328,"Hm, pretty sure I was seeing a double deletion...",Non-Toxic,Non-Toxic,Factual technical observation regarding a bug scenario.
+11262800,I will look at the result either way...,Non-Toxic,Non-Toxic,Professional commitment to review and clean up documentation.
+48740,...dear fuck that was meta,Profanity,Profanity,"Use of profanity (""fuck"") as an intensifier in a gaming story."
+48688,how dare u accuse me of trying to freeload off other ppl,Threats,"Insult, Trolling",Hyperbolic and likely playful defensive response to an accusation.
+48512,Can somebody explain to me why layers use different icons bloating shit up...,Profanity,"Profanity, OD toxicity","Uses ""shit"" (Profanity) to critique a technical design as inefficient (""bloating"")."
+48608,"FUCK YOU @KorPhaeron, WHY CAN'T MOTHS HAVE LANGUAGES...","Profanity, Insult","Profanity, Insult, ID attack","Aggressive personal attack with explicit profanity (""FUCK YOU"") and identity-based complaints."
+11263270,"Yeah, this is gonna be a pain to sort out... gonna take some work...",Non-Toxic,Non-Toxic,Honest assessment of a difficult technical task ahead.
+11262855,cool! will make a note to look into...,Non-Toxic,Non-Toxic,"Positive, proactive response to a technical suggestion."
+48763,I use it for one damn shift and you already nerfed it. Sneaky c*ders at it again.,"Profanity, Insult","Profanity, Trolling","Uses ""damn"" and ""sneaky"" to mock the developer team (Trolling) after a balance change."
+11263093,it doesn't look like the number type assertions are needed here.,Non-Toxic,Non-Toxic,Correct technical observation for code simplification.
+48518,"Careful, being a catboy won't save you from ausops rule 0'ing you for troll PRs.",Trolling,"Trolling, Threats","Uses a community reference (""catboy"", ""rule 0"") to warn/mock a user about trolling."
+48347,@Wilchenx you're the one posting shit,"Profanity, Insult","Profanity, Insult","Uses ""shit"" (Profanity) to dismissively characterize another person's contributions (Insult)."

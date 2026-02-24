@@ -1,0 +1,13 @@
+unsloth>=2024.5
+transformers>=4.40.0
+torch>=2.2.0
+peft>=0.10.0
+datasets>=2.18.0
+trl>=0.8.6
+evaluate>=0.4.0
+sacrebleu>=2.4.0
+numpy>=1.26.0
+pandas>=2.2.0
+openpyxl>=3.1.0
+sentence-transformers>=2.7.0
+jupyter>=1.0.0
