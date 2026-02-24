@@ -60,6 +60,19 @@ The notebook loads `[ANONYMIZED-ORG]/20k-dataset-parallel`, fine-tunes `meta-lla
 jupyter notebook notebooks/metric-style-acc-flu-sim.ipynb
 ```
 
+## OpenAI Fine-Tuned Model IDs
+
+Two scripts reference OpenAI fine-tuned model IDs that must be replaced before running:
+
+| File | Placeholder | What to replace with |
+|---|---|---|
+| `parallel-dataset/scripts/classify-openai.js` | `ft:gpt-3.5-turbo-0613:YOUR_ORG:ctbot:YOUR_JOB_ID` | Your GPT-3.5 fine-tuned model ID from the OpenAI dashboard |
+| `openai-fine-tuning/pre-process.js` | `ft:gpt-4o-mini-2024-07-18:YOUR_ORG:toxishield-rephraser:YOUR_JOB_ID` | Your GPT-4o-mini fine-tuned model ID from the OpenAI dashboard |
+
+To obtain a fine-tuned model ID, upload the training data from `openai-fine-tuning/` to the [OpenAI fine-tuning dashboard](https://platform.openai.com/finetune), run the job, and copy the resulting model ID (format: `ft:model-name:org:suffix:job-id`). The training data for both models is already committed under `openai-fine-tuning/`.
+
+---
+
 ## Dataset Generation (Optional)
 
 The parallel dataset is published on HuggingFace. To regenerate using the GPT-4o teacher:

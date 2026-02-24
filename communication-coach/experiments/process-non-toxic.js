@@ -2,8 +2,8 @@ import fs from 'fs'
 import readline from 'readline'
 
 // Configure input and output files
-const inputFile = './600-random-nontoxic-from-38k.txt'
-const outputFile = './600-non-toxic.csv'
+const inputFile = './data/600-random-nontoxic-from-38k.txt'
+const outputFile = './data/600-non-toxic.csv'
 
 // Create read stream and readline interface
 const fileStream = fs.createReadStream(inputFile)

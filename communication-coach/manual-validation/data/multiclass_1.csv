@@ -1,101 +1,101 @@
-ID,Comment,Classification,Rating,Reason
-999663937,Yup,Non-Toxic,Yes,
-999993678,Shouldn t it contain `&`? Probably this test passes due to #4912.,Non-Toxic,Yes,
-48296,@hornygranny Yeah I can do a simple prob for adding to the dirt var,Flirtation,Alternate,
-48649,hang on i fucked up git again\n,"Profanity, Self-deprecation",Yes,
-48253,@arianya how are the 4 other computers relevant\r\n\r\njust assemble the fucking console you have parts out the ass if it gets sabotaged,"Profanity, Entitlement, Others-Toxic",Yes,
-99975233,Should there be assertions that the Authors + translation were loaded?,Non-Toxic,Yes,
-48529,"couldn t you just use the mute flag rather than adding a hardcoded system :unamused: I see procs like this in a lot of code when I try to refactor stuff, and they are a pain in the ass.",Profanity,Alternate,
-999490399,"Like my smart toaster! toast is done . I ll get this coded up when I wake up unless someone else wants to give it a whack before then. ,None: Is not toxic,0",Non-Toxic,Yes,
-48620,God FUCK I hate rebasing,Profanity,Yes,
-99946283,`HOST_WINDOWS` for this file?,Non-Toxic,Yes,
-999296696,I believe we shouldn t need to append the `.native` suffix ourself and generally rely upon Metro to manage this. Also,Non-Toxic,Yes,
-48239,/ping @thaJeztah he likes that stuff :stuck_out_tongue_closed_eyes: \n,Flirtation,Alternate,
-48244,":-1:\r\n\r\nHis Grace is specifically themed around chaplains. Keep it to the chaplain, idiot.","Insult, Arrogance",Yes,
-999382003,You should add See Also section.,Non-Toxic,Yes,
-48437,Ah shit - I forgot about this PR sorry. @balloob asked me to make some changes in the way we detect zones so this no longer makes sense. I ll create a new PR to bring it in line with the functionality.,Profanity,Yes,
-48368,"> bit too much for april fools, this is the same as Kor s sniper rifle thing and it was funny for about 2 nanoseconds\r\n\r\nsolution: start everyone with a deep fried gun to multiply AMERICA",Trolling,Yes,
-48736,"I mean, this won t fix self-serve medical existing and being cancerous as shit, but it s not a bad change.\r\n\r\nps fold chemistry into meddoc 2018","Profanity, Others-Toxic",Alternate,
-99913750,https://github.com/DataDog/dd-trace-py/pull/2517,,,
-999858405,Ah,Non-Toxic,Yes,
-48632,"Goof, port the fat/chubby sprites from paradise. it s always funny to see a fat HoP walking around before having a weight loss shake thrown at them by the clown.","Identity Attack,Insult",Alternate,
-48589,Forced Module is a shitty feature that s going to be abused by shitty people. Removing pen naming is also pretty bad because then people can t set their own names when getting themselves borged.,"Profanity, Insult",Alternate,
-999461928,The tests values don t reflect the maximum precision of the TIME type.,Non-Toxic,Yes,
-999177740,That makes the specs highly vulnerable,Non-Toxic,Yes,
-48550,"Darn it, I was looking forward to a nice quite Christmas :santa: \nBest get back to my PR that was depending on this again now :dancer: \n",Non-Toxic,No,
-48304,@ishitbyabullet if that s the case this is just fine,Non-Toxic,Yes,
-48476,"Armhulen, i didn t make the sprites, Fury, a hippie sprite did.",Non-Toxic,No,
-999786385,"> Do you want it to just say population means or, e.g. equal population means like below? equal, I edited just now to include, thanks. ,None: Is not toxic,0",Non-Toxic,No,
-48787,I ll do some more thorough benchmarks with the three LSTM examples and look into possible CPU problems. I m just waiting on CI to spank my ass first.\n,Obscenity,Alternate,
-48564,Down with the shitcode.,Others-Toxic,Yes,
-48816,"it should be a tad stronger I think, if a shitty console light can blot out your high level R&D / traitor item it s pretty bad",Profanity,Alternate,
-48599,FUCK its always something with these GOD DAMN MERGE CONFLICTS,Profanity,Yes,
-999216461,Yes,Non-Toxic,Yes,
-999217680,JSLint fails here. Guess it needs to be ```javascript var tracker if (!asyncTrackers.length) { tracker = createFirstTracker(piwikUrl,Non-Toxic,Yes,
-999648025,Yea,Non-Toxic,Yes,
-48570,"Even if you dont know about /biz/ memes, the crypto crash of last year was pretty mainstream and only idiots wouldnt get it","Insult, Arrogance",Yes,
-48813,It might blow you away to know the script is named sDrawingBlows,Non-Toxic,Alternate,
-48636,goonling abilities good but if we re doing 1:1 their point cost system is downright horrible,Others-Toxic,Alternate,
-48265,"@ComicIronic The way I ve worked it out in my head should result in no issues, but don t hold me to it. I ll come to that issue when it comes. You don t mind me bastardising its use though?",Insult,Alternate,
-48527,"cool, hopefully we can now kill all those shitty uniform recolors.",Profanity,Yes,
-999362392,Could you add a sentence saying why this is needed (I believe because `apply_recursive` requires it).,Non-Toxic,Yes,
-999635064,I think in other locations we add a short description here,Non-Toxic,Yes,
-48302,"@indutny dammit, i knew i should ve cmd+f d. sorry about that.",Profanity,Yes,
-999403019,More importantly: As far as I can tell,Non-Toxic,Yes,
-48561,"Don t beat yourself up about it, everyone sucks when they start\n",Non-Toxic,No,
-999391107,This should be a normal for-loop for better performance.,Non-Toxic,Yes,
-48548,"Dang, I got the PR title wrong. Don t panic.",Non-Toxic,No,
-48560,don t add more shit to the old crafting system. the entire point of mat datums is that you dont do shit like this anymore.,Profanity,Alternate,
-48779,I d not mind that. At least it s not balls-to-the-wall insane.\n,Profanity,Yes,
-48238,"/AND IT KEEPS GETTING DEEPER/ dammed be the day i asked for that, i love you.",Flirtation,Yes,
-48440,"Ah, the Western Gunslinger doesn t like his Cattleman shrinking. Thought it d be the derringer being too small.",Non-Toxic,No,
-99994566,No its not valid anymore,Others-Toxic,No,
-999944783,Yup,Non-Toxic,Yes,
-48576,fast pAIs is stupid \U0001f44d,Insult,Alternate,
-48361,"<b>New Changes</b> Rather than it making all spells on constructs start out uncharged, now it is just the artificer, when it s not hell rising.",Non-Toxic,Yes,
-999576327,Ah,Non-Toxic,Yes,
-48538,damn i messed up hard this time,Self-deprecation,Yes,
-999712456,I don t think we ll ever have that case due to how the env array is setup in the builder,Non-Toxic,Yes,
-999912893,should you create a separate flag for this combination? Or should this perhaps be: `accessType == AccessType.ReadKeyA || accessType == ...`,Non-Toxic,Yes,
-999654025,ouch,Others-Toxic,No,
-48586,For fucks sake where did the turrets go?\n,Profanity,Yes,
-48512,Can somebody explain to me why layers use different icons bloating shit up instead of pixel offsets?,Profanity,Alternate,
-48353,\r\n\r\n There s no way this compiles I m gonna laugh so hard\r\n\r\nim a idiot can you explain what ive done wrong,Self-deprecation,Alternate,
-48408,>nerfing potato batteries because of a golfball fuckup\r\n\r\nhm,Profanity,Yes,
-48281,"@evilebottnawi Maybe, but I just was going to use more functions from there. :) E.g. [sortedIndexOf](https://lodash.com/docs#sortedIndexOf) to work with sorted arrays of tokens in #7161.",Non-Toxic,Yes,
-48366,> Added TF2 Victory sound\n\nWhy did you do that\n\nAlso they re all so fucking loud jesus\n,Profanity,Alternate,
-99998956,Pretty minor but is it digged or dug? Maybe even broken? Digged just doesn\u2019t sound right\u2026,Non-Toxic,Yes,
-48246,"@81Denton that s just the regular github newline fuckery, ignore it, nothing changes on that line",Profanity,Yes,
-48648,Hahahahahahahaha How The Fuck Is Pai Cult Real Hahahaha Nigga Just Wipe The Card Like Nigga Cremate It Haha,"Identity Attack, Obscenity, Insult, Profanity",Yes,
-48765,i was going to add a shitty mexican sound but ok holy fuck since when did PRs get merged so quickly,"Obscenity, Profanity, Others-Toxic",Alternate,
-48703,I am a shit coder though,Self-deprecation,Yes,
-48634,Goofballs insolence will spell the end of him\n,"Insult, Threats",Alternate,only insult
-48331,@Raumfahrer Yeah but that gives everything a disgusting red tint. I tried fiddling with it for some time.,Non-Toxic,Yes,
-999352060,Can we test the expression directly without introducing `testRelation` and the analysis phase?,Non-Toxic,Yes,
-48249,"@aks681 @kevintab95 @krishita30j if you have any thoughts about the above, please let me know. I ve also checked and I m pretty sure no story has a description of > 1000 chars in the main or test servers (at least currently).",Non-Toxic,Yes,
-48273,@DeepDiver1975 WTF is that variant of netcat?! There s a _third_?!?!?\n\nThese UNIX guys really don t understand the meaning of consistent APIs and command line switches\n,"Insult, Others-Toxic",Alternate,also profanity
-48640,"gotcha. But still, could ve at least hollered at us in code-talk or the tower",Non-Toxic,Yes,
-48382,> holy shit just put this dumb race in the bin already.\r\n\r\nPeople SOUL spam every fucking year whenever this monstrosity is mentioned.,"Insult, Profanity",Yes,
-48251,"@AnturK can you review this, you seem to know alot about antag datums n shit",Profanity,Yes,
-99948642,(nit) Fix comment.,Non-Toxic,Yes,
-999475856,Commit once after the loop,Non-Toxic,Yes,
-999645202,Right,Non-Toxic,Yes,
-48417,3 minutes is a significant amount of time Think of how much shit you can do in 3 minutes,Profanity,Yes,
-999946456,What does the `+item.mark` do here?,Non-Toxic,Yes,
-48308,@kevinz000 @Firecage @dannno AUSOPS IS HERE AND GAVE GOOF a shitton of actually good sprites i no longer need to do ths thank you and goodbye,Profanity,Yes,
-48764,i want to fuck catgirls,Obscenity,Yes,
-999389346,Yep,Non-Toxic,Yes,
-999385928,Ow wow. Good job catching this.,Non-Toxic,Yes,
-48372,> Can you please upload this toolchains to PlatformIO registry?\r\n> THX!\r\n\r\nIt takes a while. My upload speed to their registry is horrible.,Non-Toxic,No,
-999868769,extract constant,Non-Toxic,Yes,
-99961484,@gatorsmile I took another look at the Hive issue,Non-Toxic,Yes,
-48726,I just want some flour for god s sake.,Non-Toxic,No,
-48672,"Hilarious. Some idiot is free to do that but an upstream merge? Hello, anyone? Is white still white for you and is black still black, as in colours?","Insult, Arrogance",Alternate,
-48486,Aww but I _liked_ `<br />` (lol).,Non-Toxic,Yes,
-48590,FUCK AREAS. LETS DO THIS.\n,Profanity,Yes,
-9991369,From within the formula,Non-Toxic,Yes,
-9993017,Nice one,Non-Toxic,Yes,
-48749,"i think it does (((fucking))) matter, every mob in the mob pool for xenobio is hostile you know that right",Profanity,Yes,
-999409886,it doesn t look like the `number` type assertions are needed here. they re also not need for the call to `getLatestDataOrBucketTimestamp`,Non-Toxic,Yes,
-48492,"Because we have different styles of boots with different attributes.\n\nE: whatever, that s less likely to piss people off anyway.\n\nn-not that i care what other people think!!\n","Arrogance, Entitlement",Alternate,
-48318,@Miauw62 please tell me if I fucked anything up,Profanity,Yes,
+id,text,label_original,classification,correct
+11263362,"Yup, but I prefer see and fix the bug if any, than handle it the wrong way :)",None,None,Yes
+11263049,Shouldn't it contain `&`? Probably this test passes due to #4912.,None,None,Yes
+48324,@nigglywiggly sprite better ones then nerd,Trolling,"Insult, Trolling",Alternate
+48666,"hey, 30kb is good. babel 6 --> 7 this week was not cheap",None,None,Yes
+48279,@e-dard It does fail the build.,None,None,Yes
+11263269,You probably want to anchor it back down too,None,None,Yes
+48550,"Darn it, I was looking forward to a nice quite Christmas :santa: \nBest get back to my PR that was depending on this again now :dancer: \n","Profanity, Self deprecation",Profanity,Yes
+11263158,"Like my smart toaster! ""toast is done"". I'll get this coded up when I wake up unless someone else wants to give it a whack before then.",None,None,Yes
+48638,"got it... probably will look like crap because I did crappy paint.net trickery for center_8, but whatever","Profanity, Self deprecation","Profanity, Self deprecation",Yes
+11263379,"That's what the proposed solution would do. And yes, I think that's the only change we could make without breaking something.",None,None,Yes
+11263198,"Shared assets are kind of a pain in how our sphinx is setup. For debugkit I ended up having to move assets into place with make. We could do that for the book as well, just takes doing.",None,None,Yes
+48265,"@ComicIronic The way I've worked it out in my head should result in no issues, but don't hold me to it. I'll come to that issue when it comes. You don't mind me bastardising its use though?",Others,Profanity,No
+48270,@Cyberboss i'm surprised you didn't get mad at /obj/structure/cable/proc/fuckcodestandards,Profanity,Profanity,Yes
+11263033,You should add See Also section.,None,None,Yes
+48465,and that FUCKIN BRANCH NAME\n,Profanity,Profanity,Yes
+48395,> That doesn't mean that we can't make it less shit.\r\n\r\nAutoburger is bad because people are incapable of not being fucking apes and destroying it immediately because they're mad they got turned into a borg.,"Profanity, Trolling","Profanity, Insult",Alternate
+48751,I think this is a fair compromise and would be fine merging it. @ridiculousfish?,None,None,Yes
+11262949,https://github.com/DataDog/dd-trace-py/pull/2517,None,None,Yes
+11263008,I think it's only a problem when you put it on the topmost level. Travis certainly won't care about stuff in functions.,None,None,Yes
+48650,hate to admit it but goof is right,Others,None,No
+48607,fuck yeah we can have prettier plasma now.,Profanity,Profanity,Yes
+11262794,"I decided - _GETTERS is without the ""platform"" special and will be added when _NODE_GETTERS is assigned.",None,None,Yes
+11262861,"> Do you want it to just say ""population means"" or, e.g. ""equal population means"" like below? equal, I edited just now to include, thanks.",None,None,Yes
+48571,Everybody is free to laugh at me because I sincerely can't believe I've fucked this\n,"Profanity, Self deprecation","Profanity, Self deprecation",Yes
+48332,@Repukan yes but it's hard to see if someone's carrying an emag unless they're actively emagging shit.,Profanity,Profanity,Yes
+48502,"Bro I want washing machine stuff to stay, but fuck spray can shit (and eating crayons). I\u2019m sick and tired of seeing the same players do that shit.","Profanity, Trolling",Profanity,Alternate
+11262862,"```suggestion errors[""base""] = ""unknown"" if not errors: if self._account_already_configured(user_input[CONF_USERNAME]): return self.async_abort(reason=""already_configured"") return self.async_create_entry(title=info[""title""], data=user_input) ```",None,None,Yes
+48801,IMO... we should stop trying to use the built in APIs if they have crappy restrictions like this. Find or create a simple PNG loader for C# and we can use that on any platform that needs it.\n,Profanity,Others,Yes
+48585,For both of wheezy and jessie: All patches apply cleanly on 3.0.x; one hunk offset by 1 line on 3.1.x. monit patch applies cleanly on all. Your machine probably does not have super cow powers.\n,None,Trolling,Yes
+11262783,"That's bloody terrifying. Why rebind self instead of just iterating on `self.with_context(whatever)`?\n\nAlso semantics change, the old code used an empty/absent context, the new one just replaces the lang.\n",Entitlement,"Profanity, Others",Alternate
+48617,Go ahead and merge this nonsense. I can work around it.,"Insult, Arrogance","Trolling, Insult",Alternate
+11263077,"Yes, you are right. I was attempting to cover `salt-call --local` cases and didn't even think about master/minion. Duh. My bad.",None,Self deprecation,Yes
+11262877,"thanks much, fixes in https://github.com/mdn/content/pull/1138",None,None,Yes
+11262912,the licensing here is pretty hairy ```suggestion license = with licenses; [ gpl2Plus lgpl2Plus mit mpl11 ]; ``` found from looking at preambles in source files https://github.com/linuxmint/cjs/blob/050b695891944a4fa6c30f7aefbfdaf5b1cb0b4a/modules/_legacy.js#L8 (many),None,None,Yes
+48589,Forced Module is a shitty feature that's going to be abused by shitty people. Removing pen naming is also pretty bad because then people can't set their own names when getting themselves borged.,"Profanity, Insult","Profanity, Others",Alternate
+10489482,Frigging love you Niki. Seriously.,Flirtation,None,No
+48654,have you looked at their trait code its a fucking mess,Profanity,"Profanity, Insult",Alternate
+48292,@freakomonk I was waiting for you to add them to the other reactive base classes.,Others,None,Yes
+48548,"Dang, I got the PR title wrong. Don't panic.","Profanity, Self deprecation","Profanity, Self deprecation",Yes
+11262837,"Fixtures are evil :speak_no_evil:, avoid wherever possible.",None,Others,Alternate
+11263304,Should there be assertions that the Authors + translation were loaded?,None,None,Yes
+48330,@Qustinnus The clown car spews out a ton of space lube!/span>/span>\r\n\r\nSaw this in the chat today does this PR fix that?,Trolling,None,No
+11263316,Oh boy. Here we go again.,None,Trolling,Yes
+48582,"First of all, I do play here, it's the only server I play.\r\n\r\nSecondly, I've never once heard someone complain about Pubby, much less would I consider it ""notoriously hated.""",Others,None,Alternate
+11263061,"Actually, now that I think about it, it might be best to not add it to the individual items to allow for items added to the menu dynamically after its creation. May not ever happen, but future proofing is rarely bad (if it's still performant and maintainable, of course).",None,None,Yes
+48569,"Entropy will fuck up atom-atom interactions, but I wasn't aware entropy would literally tear atoms apart.\r\n\r\nThen again quantum tunneling is kind of part of entropy too I guess so whatever.",Profanity,Profanity,Yes
+48581,first bit of testing done it went pretty well but i did get the best changeling ever to do it **SPACE BATTLES** **BOLTED IN HORROR SHIT** **HEADCRABBING A LOT** it was cool,Profanity,Profanity,Yes
+48244,":-1:\r\n\r\nHis Grace is specifically themed around chaplains. Keep it to the chaplain, idiot.",Insult,Insult,Yes
+48264,"@ComicIronic Okay, I'll fix it when I fix my shitty code, which will have to happen tomorrow\n",Self deprecation,"Profanity, Self deprecation",Yes
+48468,Another shippable flake. I kicked her again.,Threats,Others,Alternate
+11262922,"```suggestion new PointerEvent(type, PointerEventInit); ```",None,None,Yes
+11263319,"Yup, but order matters for consistency, so put `url` after `sha256`.",None,None,Yes
+48594,fuck I realized this was added already... i just added it to the wrong file,"Profanity, Self deprecation","Profanity, Self deprecation",Yes
+48388,> liking horrible shitganronpa garbo you deserve it,"Profanity, Insult","Profanity, Insult, Trolling",Yes
+11263054,"Must've missed it, yes, that is what I was looking for",None,None,Yes
+48559,Don't actually keep the destructive analyzer though it's awful\n,Others,Others,Yes
+11263188,"@johnSchnake no strong opinions on my side. let's defer to the `/test` approvers on the decision here: @timothysc @andrewsykim @oomichi > This has now been moved to v1.17 so it will have to stall for a bit at least, until the 10th of September when code freeze is lifted.",None,None,Yes
+11263159,"I love how pessimistic this code is. ""Let's make sure the list I just made with more than one elements has at least one element after I maybe take one away.""",None,Trolling,Yes
+11263129,Whoops :grimacing:,None,None,Yes
+48604,Fuck those argentinians. Did you test it?,"Profanity, Identity attack","Profanity, Identity attack",Yes
+48536,Curse you Plosky\r\nI'll fix it tonight probably,Profanity,Profanity,Yes
+48380,> Funny how I messed this up\r\n\r\nNot as funny as me misspelling tomato in the branch name and acting like I meant to. \U0001f648,Self deprecation,Self deprecation,Yes
+48435,Ah damn... So many missed merges :frowning: \n,Profanity,Profanity,Yes
+48308,@kevinz000 @Firecage @dannno AUSOPS IS HERE AND GAVE GOOF a shitton of actually good sprites i no longer need to do ths thank you and goodbye,Profanity,Profanity,Yes
+48393,"> Please use rebase instead of adding a merge commit to your PR. :slightly_smiling_face:\r\n\r\nI just had to try the Github merge conflict tool :sob: \r\nAll fixed now, and CI passing.",Trolling,None,Yes
+11262947,Can this be removed?,None,None,Yes
+48272,@deathride58 wtf are u on about you can't just teleport places.,"Profanity, Insult","Profanity, Trolling, Insult",Alternate
+48665,Hey @Hudda Mind the merge conflicts.,Entitlement,None,Yes
+48779,I'd not mind that. At least it's not balls-to-the-wall insane.\n,Others,Profanity,Yes
+48717,i hate when people say they feel me\n,Others,Others,No
+48652,have you ever uh considered _how retarded this is_,Trolling,"Insult, Trolling",Yes
+48359,~~oh man... what an unfortunate turn to this friday~~\t\r\n\r\nScratch that! You got it \U0001f64c,Others,None,Yes
+11263375,Can we test the expression directly without introducing `testRelation` and the analysis phase?,None,None,Yes
+48275,"@dmick ""oh, good"" or ""oh, god!"" ? ;-)",Insult,None,No
+48300,"@Iamgoofball the scratch clothes are snazzy as heck, i'm not adding troll horns or zodiac shirts",Trolling,None,No
+48657,Headcoder shitposts\r\nCringe,Profanity,"Trolling, Insult",Yes
+48409,>tesla no longer explodes shit\r\n\r\nwhat does the tesla even do now besides roam hallways and shock people,"Profanity, Trolling",Profanity,Alternate
+48277,@duncathan what the point,None,"Insult, Trolling",No
+11263126,(nit) Fix comment.,None,None,Yes
+11263034,Commit once after the loop,None,None,Yes
+11263347,"Right, it's used to limit parallelization across projects: https://github.com/dotnet/aspnetcore/blob/52eff90fbcfca39b7eb58baad597df6a99a542b0/src/SignalR/Directory.Build.targets#L5-L6 I don't think you'd want any of these IIS tests running in parallel since they interact with the global IIS service, so they should all be in unique groups.",None,None,Yes
+48443,Akshit pinged me offline and I meant to chime in earlier but just never got around to it. I might be able to setup a machine with NVDIMM. Can someone articulate what needs to be tested here?,None,None,Yes
+11263028,What does the `+item.mark` do here?,None,None,Yes
+48337,"@Shan ;-) Good thing this is a PR and did not go directly into Core. We hit the toxic Lazy<> yesterday and anytime anything tried to clear the cache, it would fail and throw. Nasty. But these are pretty tricky things.\n",Others,None,Yes
+48778,I'd like some comments about the whole proc business. Before it was explained to me I had no clue why the hell you would do that.\n,Insult,Profanity,Alternate
+11263292,"More importantly: As far as I can tell, that change is [already present in the tests.yml file](https://github.com/Azure/azure-sdk-for-python/blob/5916ca1512fccdb92a678a002a86c34757773be2/sdk/attestation/tests.yml#L10-L11). Is there a different change I need to make to enable this?",None,None,Yes
+11263284,Picked up the `by` in adf5ca0732 -> 2c77ff9ce2,None,None,Yes
+48399,> The whitespace after `function` is ugly to me here.\r\n\r\nThat is not an argument and it's already have been decided.. Let's not make circles again and again.,Insult,"Arrogance, Trolling",Yes
+11263328,"Hm, pretty sure I was seeing a double deletion, and the pointer was cleared in detach mutation.",None,None,Yes
+11262800,I will look at the result either way. I will also move the paragraph break and remove the duplicate module reference that follows.,None,None,Yes
+48740,"I once had someone notice a tiny bruise on my hand or something near roundstart and conclude I was a cultist\r\nThey didn't out us, but dear fuck that was meta",Profanity,Profanity,Yes
+48688,how dare u accuse me of trying to freeload off other ppl,Threats,"Insult, Trolling",Yes
+48512,Can somebody explain to me why layers use different icons bloating shit up instead of pixel offsets?,Profanity,"Profanity, Others",Alternate
+48608,"FUCK YOU @KorPhaeron, WHY CAN'T MOTHS HAVE LANGUAGES IF STUPID LIGGERS CAN","Profanity, Insult","Profanity, Insult, Identity attack",Alternate
+11263270,"Yeah, this is gonna be a pain to sort out. Aux loader was not written by me so its gonna take some work to chase all of the excess spaces.",None,None,Yes
+11262855,cool! will make a note to look into memoryview + come back to this code to understand.,None,None,Yes
+48763,I use it for one damn shift and you already nerfed it\r\n\r\nSneaky c*ders at it again.,"Profanity, Insult","Profanity, Trolling",Alternate
+11263093,it doesn't look like the `number` type assertions are needed here. they're also not need for the call to `getLatestDataOrBucketTimestamp`,None,None,Yes
+48518,"Careful, being a catboy won't save you from ausops rule 0'ing you for troll PRs.",Trolling,"Trolling, Threats",Alternate
+48347,@Wilchenx you're the one posting shit,"Profanity, Insult","Profanity, Insult",Yes

@@ -17,8 +17,7 @@
 		"@pinecone-database/pinecone": "^3.0.1",
 		"axios": "^1.7.4",
 		"csv-parser": "^3.0.0",
-		"fs": "^0.0.1-security",
-		"openai": "^4.56.0"
+"openai": "^4.56.0"
 	},
 	"devDependencies": {
 		"dotenv": "^16.4.5"

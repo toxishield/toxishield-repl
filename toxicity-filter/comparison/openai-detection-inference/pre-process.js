@@ -60,11 +60,8 @@ async function splitJsonlFile(inputFilePath, outputFilePath) {
 		outputStream.write(JSON.stringify(transformedLine) + '\n')
 
 		lineCount++
-		if (lineCount > 0) {
-			break
-		}
 	}
-	inputStream.close()
+	inputStream.destroy()
 
 	if (currentOutputStream) {
 		currentOutputStream.end()

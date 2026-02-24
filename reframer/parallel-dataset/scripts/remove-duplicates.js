@@ -37,7 +37,7 @@ extractNumbersFromFile(filePath)
 			chunks.push(numbers.slice(i, i + chunkSize))
 		}
 
-		const pc = new Pinecone({ apiKey: 'b01ecc2d-b2f8-4c65-9303-b5269d90c696' })
+		const pc = new Pinecone({ apiKey: process.env.PINECONE_API_KEY })
 		const index = pc.index('toxicr-index')
 
 		let count = 0

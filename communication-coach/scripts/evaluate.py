@@ -98,7 +98,15 @@ def find_prompt_column(df: pd.DataFrame) -> str:
 
 
 def main():
-    path = "../iterations/iter_4/results.csv"
+    import argparse
+    parser = argparse.ArgumentParser(description="Evaluate multiclass classification results.")
+    parser.add_argument(
+        "--input", "-i",
+        default=str(Path(__file__).parent.parent / "iterations" / "iter_14" / "results.csv"),
+        help="Path to results CSV (default: iterations/iter_14/results.csv)",
+    )
+    args = parser.parse_args()
+    path = args.input
     df = pd.read_csv(path, sep="|", engine="python")
 
     y_true_labels = df['label_original'].apply(parse_labels)

@@ -137,10 +137,7 @@ async function main() {
 			for (let i = 0; i < data.length; i++) {
 				const row = data[i]
 				// if row less than 1998, skip
-				if (i < 3706) {
-					continue
-				}
-				console.log(
+					console.log(
 					`Processing row [${row.idx}-${i + 1}]: ${row.toxic_messages}`
 				)
 				if (i > 49 && i % 1000 === 0) {

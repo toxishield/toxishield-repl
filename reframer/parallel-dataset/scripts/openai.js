@@ -225,6 +225,7 @@ function sleepSync(ms) {
 async function main() {
 	// Read from csv file in data directory
 	// Input and output file paths
+	// Input: toxic subset of the 38k detection dataset (see data/README.md)
 	const inputFilePath = './data/new-dataset-toxic.csv'
 	const outputFilePath = './openai-gpt-4o-2024-05-13-RAG-out-500sample.csv'
 	const uniqueDelim = '${$=$]$'
@@ -250,10 +251,7 @@ async function main() {
 				// if (i < 6000) {
 				// 	continue
 				// }
-				if (i > 500) {
-					break
-				}
-				// if (i > 49 && i % 3000 === 0) {
+					// if (i > 49 && i % 3000 === 0) {
 				// 	console.log('Sleeping for 90 seconds...')
 				// 	sleepSync(30000 + (i / 1000) * 1000)
 				// }

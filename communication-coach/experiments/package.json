@@ -1,0 +1,16 @@
+{
+  "name": "communication-coach-experiments",
+  "version": "1.0.0",
+  "description": "Legacy classification scripts for the Communication Coach module",
+  "type": "module",
+  "scripts": {
+    "classify": "node classify.js",
+    "process-non-toxic": "node process-non-toxic.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/bedrock-sdk": "^0.10.2",
+    "@aws-sdk/client-bedrock-runtime": "^3.637.0",
+    "axios": "^1.7.7",
+    "csv-parser": "^3.0.0"
+  }
+}
