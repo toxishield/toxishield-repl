@@ -1,0 +1,24 @@
+text,true_label,predicted_label,classification,Error_Category,,,
+Oof. Can we set a wider wrap point? Looks goofy auto-wrapping a single word here.,0,1,General Nuance / Context Error,General (Nuance/Context),,,
+i dig it. will do when i'm not drunk.,0,1,General Nuance / Context Error,Self Deprecation ,,GE,15
+"This seems hideously expensive if we load all the translations before we actually show any help.  Seems like this should be something in cobra, not in our code.  Why wouldn't all cobra consumers want this? ",0,1,General Nuance / Context Error,General (Nuance/Context),,SE,6
+"This means you can make pizza flavoured icecream, you tell me that isn't a hilarious notion.",0,1,General Nuance / Context Error,General (Nuance/Context),,SD,2
+"okay this I didn't know, that's hilarious",0,1,General Nuance / Context Error,General (Nuance/Context),,Acronym,0
+Jesus christ what is this proc signature.    How is this even compiling  aaaaaaah,0,1,Profanity / Slur / Acronym Handling,General (Nuance/Context),,,
+This is pretty much an abomination as far as I'm concerned. If every import needs its own name... then you're doing a TERRIBLE job naming your packages. I'm going to stop approving PRs that do this.    /assign @timothysc,0,1,Harsh Code-Focused Critique,General (Negative Sentiment),,,
+"this thing is still just terrible, average of 9s to down (compared to a bulldog with buckshots 5)    all following are done on local and live, vs unarmored humans",0,1,Harsh Code-Focused Critique,General (Negative Sentiment),,,
+Really? How bizarre.,0,1,General Nuance / Context Error,General (Nuance/Context),,,
+I guess i will have to comply with this horrid idea ;),0,1,Harsh Code-Focused Critique,Self Deprecation ,,,
+"well. i think that this is actually an autonaming hack, what we should probably do is convert anal.autoname into 'int' instead of 'bool' and allow to define the level of aggressivity on autonaming things",0,1,Software Engineering Domain Specific Error,SE-Specific (Technical Jargon),,,
+Are you kidding !?,0,1,General Nuance / Context Error,General (Nuance/Context) ,,,
+this is a wacky test,0,1,General Nuance / Context Error,General (Nuance/Context),,,
+Shut up paprka,0,1,Annotation Noise / Subjectivity,General (Nuance/Context),,,
+Do you really want to let the hulk do the damage even when the grille is shocked?,0,1,General Nuance / Context Error,General (Nuance/Context),,,
+All this fuss over a single-line comment? Talk about wasting people's time...,0,1,Harsh Code-Focused Critique,General (Nuance/Context),,,
+why isn't this just a jagged assoc list?,0,1,General Nuance / Context Error,SE-Specific (Technical Jargon),,,
+"Yeah, gibbing is super over the top here in this scenario mostly because it doesn't make sense and I'll remove it.    Generally, I'm all for more round removal and wacky balance but I suppose that's more of a philosophical issue rather than a coding one huh. Balance concerns are the fun part after all.",0,1,General Nuance / Context Error,SE-Specific (Code Snippets),,,
+"Hmm, this is clearly broken but my Twisted-fu is too weak to know what it should be instead. Suggestions? ",0,1,General Nuance / Context Error,SE-Specific (Technical Jargon),,,
+OK apparently this was because it has to be on the left-hand margin. SO GROSS.,0,1,Harsh Code-Focused Critique,General (Nuance/Context),,,
+is this true for `celo-blockchain` and `ganache`? this seems bizarre,0,1,General Nuance / Context Error,SE-Specific (Code Snippets),,,
+TACHYONS?!  What kind of tom-foolery is this?,0,1,General Nuance / Context Error,General (Nuance/Context)- Mockery,,,
+"Nit: I have a minor preference against nested resources\u2013e.g. `xblock/{usage_key_str}` for the OLX and `file/{usage_key}/<path>`. Mostly because our usage key parsing is a bit wacky.    Not strongly attached to this however, and I'm fine with the approach you've taken.",0,1,General Nuance / Context Error,SE-Specific (Code Snippets),,,
