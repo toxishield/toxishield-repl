@@ -2,6 +2,7 @@ const axios = require('axios')
 const config = require('../config/app')
 const logger = require('./logger')
 const reviewLogQuery = require('../queries/reviewLogQuery')
+const { prompt: classificationPrompt } = require('../prompts/classify')
 
 const baseUrl = config.openai.baseUrl
 const ollamaBaseUrl = process.env.OLLAMA_BASE_URL || 'http://localhost:11434'
@@ -9,6 +10,7 @@ const apiKey = config.openai.apiKey
 const DEFAULT_OLLAMA_MODEL = process.env.OLLAMA_MODEL || 'llama:latest'
 const DEFAULT_OPENAI_MODEL = config.openai.model || 'gpt-4o-mini'
 const OPENAI_MODELS = ['gpt-4o', 'gpt-4o-mini']
+const CLASSIFICATION_MODEL = 'gpt-4o-mini'
 
 const normalizeAvailableModels = models => {
 	const seen = new Set()
@@ -257,11 +259,72 @@ async function llmInference(text, metadata) {
 	}
 }
 
+const extractXmlTag = (content, tagName) => {
+	const match = content.match(
+		new RegExp(`<${tagName}>([\\s\\S]*?)<\\/${tagName}>`, 'i')
+	)
+	return match ? match[1].trim() : ''
+}
+
+const parseClassificationResponse = content => {
+	const categoriesContent = extractXmlTag(content, 'categories')
+	const rationale = extractXmlTag(content, 'rationale')
+
+	return {
+		categories: categoriesContent
+			.split(',')
+			.map(category => category.trim())
+			.filter(Boolean),
+		rationale,
+	}
+}
+
+async function llmClassify(text, metadata = {}) {
+	logger.info(
+		`Classifying [${metadata.device_id || 'unknown-device'}]:[${CLASSIFICATION_MODEL}] ${text}`
+	)
+
+	try {
+		const { data } = await axios.post(
+			`${baseUrl}/v1/chat/completions`,
+			{
+				model: CLASSIFICATION_MODEL,
+				messages: classificationPrompt(text),
+				temperature: 0,
+			},
+			{
+				headers: {
+					'Content-Type': 'application/json',
+					Authorization: `Bearer ${apiKey}`,
+				},
+			}
+		)
+
+		if (!data?.choices?.length || !data.choices[0]?.message?.content) {
+			logger.error('Invalid response from classification model:', data)
+			return {
+				categories: [],
+				rationale: 'Unable to classify comment',
+			}
+		}
+
+		return parseClassificationResponse(data.choices[0].message.content)
+	} catch (error) {
+		logger.error('Error in llmClassify', { error })
+		return {
+			categories: [],
+			rationale: 'Unable to classify comment',
+		}
+	}
+}
+
 module.exports = {
+	CLASSIFICATION_MODEL,
 	OPENAI_MODELS,
 	getOpenaiEmbeddings,
 	chatCompletion,
 	getModels,
+	llmClassify,
 	ollamaInference,
 	llmInference,
 }

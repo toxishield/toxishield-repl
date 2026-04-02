@@ -35,6 +35,9 @@ chrome.runtime.onInstalled.addListener(() => {
 						toxicityScore: [],
 						formId: '',
 						textareaId: '',
+						classificationText: '',
+						classificationCategories: [],
+						classificationRationale: '',
 					})
 				})
 			} else {
@@ -46,6 +49,9 @@ chrome.runtime.onInstalled.addListener(() => {
 					toxicityScore: [],
 					formId: '',
 					textareaId: '',
+					classificationText: '',
+					classificationCategories: [],
+					classificationRationale: '',
 				})
 			}
 			console.log(
@@ -61,6 +67,9 @@ chrome.runtime.onInstalled.addListener(() => {
 			toxicityScore: [],
 			formId: '',
 			textareaId: '',
+			classificationText: '',
+			classificationCategories: [],
+			classificationRationale: '',
 		})
 		console.log('Error finding deviceId in storage')
 	}
@@ -111,6 +120,9 @@ chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
 				toxicityScore: [],
 				formId: '',
 				textareaId: '',
+				classificationText: '',
+				classificationCategories: [],
+				classificationRationale: '',
 			})
 			console.log('Tab updated.')
 			// chrome.sidePanel.setOptions({
@@ -133,6 +145,9 @@ chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
 					toxicityScore: [],
 					formId: '',
 					textareaId: '',
+					classificationText: '',
+					classificationCategories: [],
+					classificationRationale: '',
 				},
 			})
 		}

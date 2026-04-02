@@ -87,6 +87,35 @@ if (typeof getReviewTextarea === 'undefined') {
 		form?.querySelector('textarea[name="pull_request_review[body]"]')
 }
 
+if (typeof setClassificationState === 'undefined') {
+	window.setClassificationState = classification =>
+		new Promise((resolve, reject) => {
+			chrome.storage.sync.set(
+				{
+					classificationText: classification.text || '',
+					classificationCategories: Array.isArray(classification.categories)
+						? classification.categories
+						: [],
+					classificationRationale: classification.rationale || '',
+				},
+				() => {
+					if (chrome.runtime.lastError) {
+						reject(chrome.runtime.lastError)
+					} else {
+						resolve()
+					}
+				}
+			)
+		})
+}
+
+if (typeof isNonToxicClassification === 'undefined') {
+	window.isNonToxicClassification = categories =>
+		Array.isArray(categories) &&
+		categories.length === 1 &&
+		categories[0].trim().toLowerCase() === 'none: is not toxic'
+}
+
 /**
  * Listens for messages from the extension and handles them accordingly.
  *
@@ -255,26 +284,29 @@ async function handleFormSubmissions(ev) {
 	// Get specific form element values
 	const textAreaElement = window.getReviewTextarea(form)
 	const content = textAreaElement?.value
-		? textAreaElement.value.toLowerCase()
+		? textAreaElement.value
 		: formContent ?? ''
 
 	console.log(`TextArea Value: ${content}`)
 
-	// Check if the form submission is toxic
+	if (!content.trim()) {
+		form.submit()
+		return
+	}
+
 	let isToxicFlagged = false
 	let deviceId = localStorage.getItem('toxiShieldDeviceId')
-	let toxicityScore = []
 	let selectedModel = DEFAULT_SELECTED_MODEL
+	let classificationResult = {
+		categories: [],
+		rationale: '',
+	}
 
 	try {
 		const result = await new Promise((resolve, reject) => {
 			chrome.storage.sync.get(
 				[
-					'toxicityScore',
-					'formId',
-					'textareaId',
 					'deviceId',
-					'predictions',
 					'selectedModelId',
 					'selectedModelProvider',
 				],
@@ -288,7 +320,6 @@ async function handleFormSubmissions(ev) {
 			)
 		})
 		deviceId = result.deviceId
-		toxicityScore = result.toxicityScore
 		selectedModel = {
 			id: result.selectedModelId || DEFAULT_SELECTED_MODEL.id,
 			provider:
@@ -296,81 +327,8 @@ async function handleFormSubmissions(ev) {
 					? 'ollama'
 					: DEFAULT_SELECTED_MODEL.provider,
 		}
-		console.log(
-			'toxicityScore',
-			result.toxicityScore,
-			'predictions',
-			result.predictions,
-			'textareaId',
-			result.textareaId,
-			'deviceId',
-			deviceId
-		)
-		if (result.textareaId !== textAreaElement.id) {
-			//Handle edge case where the text area has been submitted without input event
-			console.log('Text area has been submitted without input event')
-			chrome.runtime.sendMessage({
-				action: 'contentUpdate',
-				content: {
-					text: textAreaElement.value,
-					textareaId: textAreaElement.id,
-					formId: form.id,
-				},
-			})
-			await new Promise(resolve => setTimeout(resolve, 500))
-			handleFormSubmissions(ev)
-			return
-		}
-
-		if (
-			result.toxicityScore &&
-			result.toxicityScore.length > 0 &&
-			result.textareaId &&
-			result.textareaId === textAreaElement.id
-		) {
-			const score = result.toxicityScore[0]?.[1]
-			const label = result.toxicityScore[0]?.[0]
-
-			const atleastOneOffensive = result.predictions.filter(
-				result =>
-					result.results[0]?.match || result.results[0]?.probabilities[1] > 0.1
-			)
-			console.log(atleastOneOffensive)
-			if (
-				(typeof score === 'number' && score > 50 && label === 'toxic') ||
-				atleastOneOffensive.length > 0
-			) {
-				console.log('Form submission blocked due to presence of "toxicity".')
-				isToxicFlagged = true
-			} else {
-				console.log(
-					'Toxicity score is not above threshold or is not a number:',
-					score
-				)
-				chrome.storage.sync.set({
-					autoDetoxify: true,
-					toxicityScore: [],
-					formId: '',
-					textareaId: '',
-				})
-				// form.submit()
-				chrome.storage.local.set(
-					{
-						expectingNavigation: true,
-						prevTextAreaId: result.textareaId,
-						prevFormId: result.formId,
-						deviceId: deviceId,
-						prevToxicityScore: result.toxicityScore,
-					},
-					() => {
-						form.submit()
-					}
-				)
-				return
-			}
-		}
 	} catch (error) {
-		console.error('Error accessing toxicity score:', error)
+		console.error('Error accessing selected model:', error)
 	}
 
 	const suggestionBox = document.createElement('div')
@@ -394,27 +352,87 @@ async function handleFormSubmissions(ev) {
 		)
 	}
 
+	try {
+		const classificationResponse = await fetch(
+			`${BACKEND_BASE_URL}/inference/classify/llm`,
+			{
+				method: 'POST',
+				headers: {
+					'Content-Type': 'application/json',
+				},
+				body: JSON.stringify({
+					text: content,
+					device_id: deviceId,
+					textarea_id: textAreaElement?.id ?? null,
+				}),
+			}
+		)
+
+		if (classificationResponse.ok) {
+			classificationResult = await classificationResponse.json()
+		} else {
+			console.error(
+				'Classification request failed:',
+				classificationResponse.status
+			)
+		}
+	} catch (error) {
+		console.error('Classification request errored:', error)
+	}
+
+	await window.setClassificationState({
+		text: content,
+		categories: classificationResult.categories,
+		rationale: classificationResult.rationale,
+	})
+
+	const categories = Array.isArray(classificationResult.categories)
+		? classificationResult.categories
+		: []
+	isToxicFlagged =
+		categories.length > 0 && !window.isNonToxicClassification(categories)
+
+	suggestionBox.textContent = `Categories: ${
+		categories.length ? categories.join(', ') : 'Unavailable'
+	}`
+	if (classificationResult.rationale) {
+		const classificationRationaleDiv = document.createElement('div')
+		classificationRationaleDiv.style.marginTop = '8px'
+		classificationRationaleDiv.textContent = classificationResult.rationale
+		suggestionBox.appendChild(classificationRationaleDiv)
+	}
+
+	const classificationLoader = document.createElement('span')
+	classificationLoader.className = 'loader'
+	suggestionBox.appendChild(classificationLoader)
+
 	// Call detoxify model
 	console.log(`Calling TST model ===${deviceId}`)
 	const inferenceRoute =
 		selectedModel.provider === 'ollama'
 			? '/inference/detoxify'
 			: '/inference/llm'
-	const testResponse = await fetch(`${BACKEND_BASE_URL}${inferenceRoute}`, {
-		method: 'POST',
-		headers: {
-			'Content-Type': 'application/json',
-		},
-		body: JSON.stringify({
-			text: content,
-			device_id: deviceId,
-			toxicity_score: toxicityScore,
-			model: selectedModel.id,
-			textarea_id: textAreaElement.id,
-		}),
-	})
+	let result = null
+	try {
+		const testResponse = await fetch(`${BACKEND_BASE_URL}${inferenceRoute}`, {
+			method: 'POST',
+			headers: {
+				'Content-Type': 'application/json',
+			},
+			body: JSON.stringify({
+				text: content,
+				device_id: deviceId,
+				toxicity_score: [],
+				model: selectedModel.id,
+				textarea_id: textAreaElement.id,
+			}),
+		})
+		result = await testResponse.json()
+	} catch (error) {
+		console.error('Detoxification request errored:', error)
+	}
 
-	const result = await testResponse.json()
+	classificationLoader.remove()
 	console.log('===> API response:', result)
 
 	if (!result) {
@@ -445,6 +463,7 @@ async function handleFormSubmissions(ev) {
 			content: {
 				deviceId: deviceId,
 				text: content,
+				classification: classificationResult,
 				modelResponse: result,
 				textareaId: textAreaElement.id,
 				formId: form.id,
@@ -459,8 +478,23 @@ async function handleFormSubmissions(ev) {
 			// Display the suggestion message
 			suggestionBox.textContent = ''
 
+			const classificationDiv = document.createElement('div')
+			classificationDiv.style.fontWeight = 'bold'
+			classificationDiv.textContent = `Classification: ${
+				Array.isArray(classificationResult.categories) &&
+				classificationResult.categories.length
+					? classificationResult.categories.join(', ')
+					: 'Unavailable'
+			}`
+
+			const classificationRationaleDiv = document.createElement('div')
+			classificationRationaleDiv.style.marginTop = '5px'
+			classificationRationaleDiv.textContent =
+				classificationResult.rationale || 'Unable to classify comment'
+
 			// Create a div for the reason message
 			const reasonDiv = document.createElement('div')
+			reasonDiv.style.marginTop = '10px'
 			reasonDiv.textContent = result?.rationale
 
 			// Create a div for the detoxified suggestion label
@@ -764,6 +798,8 @@ async function handleFormSubmissions(ev) {
 			})
 
 			// Append the reason, label, output message, button container, and feedback container to the suggestionBox
+			suggestionBox.appendChild(classificationDiv)
+			suggestionBox.appendChild(classificationRationaleDiv)
 			suggestionBox.appendChild(reasonDiv)
 			suggestionBox.appendChild(suggestionLabelDiv)
 			suggestionBox.appendChild(outputMessageDiv)
@@ -789,13 +825,32 @@ async function handleFormSubmissions(ev) {
 				formId: '',
 				textareaId: '',
 			})
-			form.submit()
+			chrome.storage.local.set(
+				{
+					expectingNavigation: true,
+					prevTextAreaId: textAreaElement?.id ?? null,
+					prevFormId: form.id,
+					deviceId: deviceId,
+					prevToxicityScore: [],
+				},
+				() => {
+					form.submit()
+				}
+			)
+			return
 		}
 	}
 
 	if (textAreaElement) {
 		textAreaElement.addEventListener('input', () => {
 			console.log('input event', textAreaElement.value)
+			window.setClassificationState({
+				text: '',
+				categories: [],
+				rationale: '',
+			}).catch(error => {
+				console.error('Error clearing classification state:', error)
+			})
 
 			// textAreaElement.style.backgroundColor = 'white'
 			// textAreaElement.style.border = 'initial'

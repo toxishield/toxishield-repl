@@ -1,7 +1,9 @@
 const express = require('express')
 const {
+	CLASSIFICATION_MODEL,
 	OPENAI_MODELS,
 	getModels,
+	llmClassify,
 	ollamaInference,
 	llmInference,
 } = require('../utils/inference')
@@ -62,6 +64,38 @@ router.get('/models', async (req, res) => {
 		res.status(500).json({ models: [] })
 	}
 })
+
+router.post(
+	'/classify/llm',
+	validateRequest(openAICompleteSchema),
+	async (req, res) => {
+		const { text, device_id, textarea_id } = req.body
+
+		try {
+			logger.info(`Classification request received [${device_id}]: ${text}`)
+			const response = await llmClassify(text, {
+				device_id,
+				textarea_id,
+			})
+
+			res.json({
+				model: CLASSIFICATION_MODEL,
+				categories: Array.isArray(response?.categories)
+					? response.categories
+					: [],
+				rationale:
+					response?.rationale?.trim() || 'Unable to classify comment',
+			})
+		} catch (error) {
+			logger.error('Error in OpenAI classification:', error)
+			res.status(500).json({
+				model: CLASSIFICATION_MODEL,
+				categories: [],
+				rationale: 'Unable to classify comment',
+			})
+		}
+	}
+)
 
 // Helper function to determine the inference function
 // const getInferenceFunction = (model, newDevice) => {
