@@ -4,6 +4,7 @@ const openAICompleteSchema = Joi.object({
 	text: Joi.string().required(),
 	device_id: Joi.string().allow(null),
 	textarea_id: Joi.string().allow(null),
+	model: Joi.string().allow(null),
 	toxicity_score: Joi.array()
 		.items(
 			Joi.array().ordered(

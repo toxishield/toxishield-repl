@@ -1,22 +1,62 @@
-version: '3.9'
-
 services:
   app:
     build: .
-    command: npm run start
+    command:
+      - /bin/sh
+      - -lc
+      - >
+        node -e "const sequelize=require('./src/config/database'); require('./src/models/ReviewLog');
+        sequelize.sync().then(() => process.exit(0)).catch((error) => { console.error(error); process.exit(1); })"
+        && npm run start
     env_file:
       - .env
     environment:
       LOAD_ENV: 'true'
       PORT: 3000
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: toxishield
+      DB_USER: toxishield
+      DB_PASSWORD: toxishield
+      DB_SSL: 'false'
     ports:
       - '3000:3000'
-    restart: on-failure
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
     healthcheck:
-      test: ['CMD', 'curl', '-f', 'http://localhost:3000/status']
+      test:
+        - CMD
+        - node
+        - -e
+        - >
+          fetch('http://127.0.0.1:3000/status')
+            .then((response) => process.exit(response.ok ? 0 : 1))
+            .catch(() => process.exit(1))
       interval: 30s
-      timeout: 30s
-      retries: 3
+      timeout: 10s
+      retries: 5
+      start_period: 20s
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: toxishield
+      POSTGRES_USER: toxishield
+      POSTGRES_PASSWORD: toxishield
+    restart: unless-stopped
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U toxishield -d toxishield
+      interval: 10s
+      timeout: 5s
+      retries: 10
 
     # depends_on:
     #   - ollama
@@ -26,8 +66,8 @@ services:
   #   ports:
   #     - '11434:11434'
   #   volumes:
-  #     - ollama_data:/root/.ollama
-  #   command: ollama serve
+  #     - ollama:/root/.ollama
+  #   command: ollama run llama:latest
 
   # ollama-pull:
   #   image: ollama/ollama
@@ -35,5 +75,6 @@ services:
   #     - ollama
   #   restart: 'no'
   #   command: ollama pull gemma2:2b
-# volumes:
-#   ollama_data:
+volumes:
+  postgres_data:
+  ollama:

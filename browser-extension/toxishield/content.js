@@ -1,5 +1,11 @@
 console.log(' == Starting detoxification process == ')
 
+var BACKEND_BASE_URL = 'http://localhost:3000'
+var DEFAULT_SELECTED_MODEL = {
+	id: 'gpt-4o-mini',
+	provider: 'openai',
+}
+
 if (typeof style === 'undefined') {
 	const style = document.createElement('style')
 	style.textContent = `
@@ -73,6 +79,12 @@ if (typeof extractJson === 'undefined') {
 			console.error('No JSON content found.')
 		}
 	}
+}
+
+if (typeof getReviewTextarea === 'undefined') {
+	window.getReviewTextarea = form =>
+		form?.querySelector('textarea[name="comment[body]"]') ||
+		form?.querySelector('textarea[name="pull_request_review[body]"]')
 }
 
 /**
@@ -167,9 +179,7 @@ chrome.storage.sync.get(
 										)
 										form.setAttribute('data-detoxify-listener', 'true')
 										// add textarea listener
-										const textAreaElement = form.querySelector(
-											"textarea[name='comment[body]']"
-										)
+										const textAreaElement = window.getReviewTextarea(form)
 										if (textAreaElement) {
 											textAreaElement.addEventListener(
 												'input',
@@ -243,9 +253,7 @@ async function handleFormSubmissions(ev) {
 	}
 
 	// Get specific form element values
-	const textAreaElement =
-		form.querySelector('textarea[name="comment[body]"]') ||
-		form.querySelector('textarea[name="pull_request_review[body]"]')
+	const textAreaElement = window.getReviewTextarea(form)
 	const content = textAreaElement?.value
 		? textAreaElement.value.toLowerCase()
 		: formContent ?? ''
@@ -256,11 +264,20 @@ async function handleFormSubmissions(ev) {
 	let isToxicFlagged = false
 	let deviceId = localStorage.getItem('toxiShieldDeviceId')
 	let toxicityScore = []
+	let selectedModel = DEFAULT_SELECTED_MODEL
 
 	try {
 		const result = await new Promise((resolve, reject) => {
 			chrome.storage.sync.get(
-				['toxicityScore', 'formId', 'textareaId', 'deviceId', 'predictions'],
+				[
+					'toxicityScore',
+					'formId',
+					'textareaId',
+					'deviceId',
+					'predictions',
+					'selectedModelId',
+					'selectedModelProvider',
+				],
 				items => {
 					if (chrome.runtime.lastError) {
 						reject(chrome.runtime.lastError)
@@ -272,6 +289,13 @@ async function handleFormSubmissions(ev) {
 		})
 		deviceId = result.deviceId
 		toxicityScore = result.toxicityScore
+		selectedModel = {
+			id: result.selectedModelId || DEFAULT_SELECTED_MODEL.id,
+			provider:
+				result.selectedModelProvider === 'ollama'
+					? 'ollama'
+					: DEFAULT_SELECTED_MODEL.provider,
+		}
 		console.log(
 			'toxicityScore',
 			result.toxicityScore,
@@ -372,9 +396,11 @@ async function handleFormSubmissions(ev) {
 
 	// Call detoxify model
 	console.log(`Calling TST model ===${deviceId}`)
-	const baseUrl = 'https://api.toxishield.example.com'
-	// const baseUrl = 'http://localhost:3000'
-	const testResponse = await fetch(`${baseUrl}/inference/llm`, {
+	const inferenceRoute =
+		selectedModel.provider === 'ollama'
+			? '/inference/detoxify'
+			: '/inference/llm'
+	const testResponse = await fetch(`${BACKEND_BASE_URL}${inferenceRoute}`, {
 		method: 'POST',
 		headers: {
 			'Content-Type': 'application/json',
@@ -383,6 +409,7 @@ async function handleFormSubmissions(ev) {
 			text: content,
 			device_id: deviceId,
 			toxicity_score: toxicityScore,
+			model: selectedModel.id,
 			textarea_id: textAreaElement.id,
 		}),
 	})
@@ -681,7 +708,7 @@ async function handleFormSubmissions(ev) {
 					}
 					// Log the ratings
 					console.log('Submitted ratings:', { rating1, rating2 })
-					fetch(`${baseUrl}/logs/rating`, {
+					fetch(`${BACKEND_BASE_URL}/logs/rating`, {
 						method: 'POST',
 						headers: {
 							'Content-Type': 'application/json',
@@ -718,7 +745,7 @@ async function handleFormSubmissions(ev) {
 				}
 				// Log the ratings
 				console.log('Submitted ratings:', { rating1, rating2 })
-				fetch(`${baseUrl}/logs/rating`, {
+				fetch(`${BACKEND_BASE_URL}/logs/rating`, {
 					method: 'POST',
 					headers: {
 						'Content-Type': 'application/json',
@@ -825,9 +852,7 @@ function attachListenersToForms() {
 				form.addEventListener('submit', e => handleFormSubmissions(e, 'openai'))
 				form.setAttribute('data-detoxify-listener', 'true')
 				// add textarea listener
-				const textAreaElement = form.querySelector(
-					"textarea[name='comment[body]']"
-				)
+				const textAreaElement = window.getReviewTextarea(form)
 				if (textAreaElement) {
 					textAreaElement.addEventListener(
 						'input',
@@ -861,7 +886,7 @@ function attachListenersToForms() {
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 function attachTextAreaListener() {
 	const textAreaElements = document.querySelectorAll(
-		"textarea[name='comment[body]']"
+		'textarea[name="comment[body]"], textarea[name="pull_request_review[body]"]'
 	)
 	console.log(`Found ${textAreaElements.length} text areas on the page.`)
 	for (let i = 0; i < textAreaElements.length; i++) {

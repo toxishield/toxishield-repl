@@ -30,8 +30,7 @@
 			"32": "icons/icon32.png",
 			"48": "icons/icon48.png",
 			"128": "icons/icon128.png"
-		},
-		"default_popup": "index.html"
+		}
 	},
 	"content_scripts": [
 		{
@@ -45,6 +44,7 @@
 	"host_permissions": [
 		"http://github.com/*",
 		"https://github.com/*",
-		"*://www.github.com/*"
+		"*://www.github.com/*",
+		"http://localhost:3000/*"
 	]
 }

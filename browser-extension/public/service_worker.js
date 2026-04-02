@@ -30,6 +30,8 @@ chrome.runtime.onInstalled.addListener(() => {
 					chrome.storage.sync.set({
 						autoDetoxify: false,
 						deviceId: newDeviceId,
+						selectedModelId: 'gpt-4o-mini',
+						selectedModelProvider: 'openai',
 						toxicityScore: [],
 						formId: '',
 						textareaId: '',
@@ -39,6 +41,8 @@ chrome.runtime.onInstalled.addListener(() => {
 				chrome.storage.sync.set({
 					autoDetoxify: false,
 					deviceId: storedDeviceId,
+					selectedModelId: 'gpt-4o-mini',
+					selectedModelProvider: 'openai',
 					toxicityScore: [],
 					formId: '',
 					textareaId: '',
@@ -52,6 +56,8 @@ chrome.runtime.onInstalled.addListener(() => {
 	} else {
 		chrome.storage.sync.set({
 			autoDetoxify: false,
+			selectedModelId: 'gpt-4o-mini',
+			selectedModelProvider: 'openai',
 			toxicityScore: [],
 			formId: '',
 			textareaId: '',

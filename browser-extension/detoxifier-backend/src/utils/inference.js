@@ -4,12 +4,23 @@ const logger = require('./logger')
 const reviewLogQuery = require('../queries/reviewLogQuery')
 
 const baseUrl = config.openai.baseUrl
-// const ollamaBaseUrl =
-// 	config.env === 'dev'
-// 		? 'http://127.0.0.1:11434'
-// 		: 'http://host.docker.internal:11434'
-
+const ollamaBaseUrl = process.env.OLLAMA_BASE_URL || 'http://localhost:11434'
 const apiKey = config.openai.apiKey
+const DEFAULT_OLLAMA_MODEL = process.env.OLLAMA_MODEL || 'llama:latest'
+const DEFAULT_OPENAI_MODEL = config.openai.model || 'gpt-4o-mini'
+const OPENAI_MODELS = ['gpt-4o', 'gpt-4o-mini']
+
+const normalizeAvailableModels = models => {
+	const seen = new Set()
+	return models.filter(model => {
+		const key = `${model.provider}:${model.id}`
+		if (seen.has(key)) {
+			return false
+		}
+		seen.add(key)
+		return true
+	})
+}
 
 const getOpenaiEmbeddings = async text => {
 	try {
@@ -78,10 +89,33 @@ const prompt =
 	text => `You are an expert open-source repository maintainer. You help identify whether a given code-review comment is toxic or not. If you find any toxicity you also help rephrase the given code-review comment to remove any TOXICITY, without changing the meaning of the code change suggestions. For the code-review comment that is toxic, please rephrase it to make it professional & non-toxic, and give a reasoning/rationale for the rephrased comment. - DO NOT alter any code segments, code suggestions or any reference to the code.  - Only alter the tone of the comment to make it professional & non-toxic, and paste in the code portions exactly as it is. - DO NOT rephrase if the comment is not toxic - Please return a valid Json with the following keys: rephrased_comment: string, rationale: string. Code Review Comment:\n
 	${text}`
 
+async function getModels() {
+	const openaiModels = OPENAI_MODELS.map(model => ({
+		id: model,
+		label: `${model} (OpenAI)`,
+		provider: 'openai',
+	}))
+
+	try {
+		const { data } = await axios.get(`${ollamaBaseUrl}/api/tags`, {
+			timeout: 5000,
+		})
+		const ollamaModels = (data.models || []).map(model => ({
+			id: model.name,
+			label: `${model.name} (Local)`,
+			provider: 'ollama',
+		}))
+
+		return normalizeAvailableModels([...ollamaModels, ...openaiModels])
+	} catch (error) {
+		logger.error('Error fetching Ollama models', { error })
+		return openaiModels
+	}
+}
+
 async function ollamaInference(text, metadata) {
 	try {
-		const ollamaBaseUrl = process.env.OLLAMA_BASE_URL || 'http://localhost:11434'
-		const model = 'llama3.1-8B-ft:latest'
+		const model = metadata.model || DEFAULT_OLLAMA_MODEL
 		logger.info(`Detoxifying [${metadata.device_id}]:[${model}] ${text}`)
 
 		// 'gemma-2B-ft:latest'
@@ -151,17 +185,17 @@ async function ollamaInference(text, metadata) {
 }
 
 async function llmInference(text, metadata) {
-	const model = 'ft:gpt-4o-mini-2024-07-18'
+	const model = metadata.model || DEFAULT_OPENAI_MODEL
 	logger.info(`Detoxifying [${metadata.device_id}]:[${model}] ${text}`)
 	const options = {
 		method: 'POST',
-		url: 'https://api.openai.com/v1/chat/completions',
+		url: `${baseUrl}/v1/chat/completions`,
 		headers: {
 			'Content-Type': 'application/json',
 			Authorization: `Bearer ${apiKey}`,
 		},
 		data: {
-			model: 'ft:gpt-4o-mini-2024-07-18:YOUR_ORG:toxishield-rephraser:YOUR_JOB_ID',
+			model,
 			response_format: { type: 'json_object' },
 			messages: [
 				{
@@ -224,8 +258,10 @@ async function llmInference(text, metadata) {
 }
 
 module.exports = {
+	OPENAI_MODELS,
 	getOpenaiEmbeddings,
 	chatCompletion,
+	getModels,
 	ollamaInference,
 	llmInference,
 }

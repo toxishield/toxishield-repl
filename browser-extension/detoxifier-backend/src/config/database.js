@@ -7,6 +7,7 @@ const sequelize = new Sequelize(
 	process.env.DB_PASSWORD,
 	{
 		host: process.env.DB_HOST,
+		port: Number(process.env.DB_PORT || 5432),
 		dialect: 'postgres',
 		logging: (sql, timing) =>
 			logger.debug(`[DB] Query Execution Time: ${timing} ms - Query: ${sql}`, {
@@ -19,12 +20,15 @@ const sequelize = new Sequelize(
 			idle: 30000,
 			acquire: 60000,
 		},
-		dialectOptions: {
-			ssl: {
-				require: true,
-				rejectUnauthorized: false,
-			},
-		},
+		dialectOptions:
+			process.env.DB_SSL === 'true'
+				? {
+						ssl: {
+							require: true,
+							rejectUnauthorized: false,
+						},
+					}
+				: {},
 	}
 )
 
