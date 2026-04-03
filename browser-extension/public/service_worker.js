@@ -1,7 +1,3 @@
-chrome.runtime.onInstalled.addListener(() => {
-	console.log('Extension installed!')
-})
-
 // Fire alarms to cleanup listeners
 // chrome.alarms.onAlarm.addListener(alarm => {
 // 	console.log('Alarm fired:', alarm.name)
@@ -24,8 +20,6 @@ chrome.runtime.onInstalled.addListener(() => {
 			const storedDeviceId = result.toxiShieldDeviceId
 			if (!storedDeviceId) {
 				const newDeviceId = generateDeviceId()
-				console.log(' ========= GENERATED NEW DEVICE ID ========= ')
-				console.log(newDeviceId)
 				chrome.storage.local.set({ toxiShieldDeviceId: newDeviceId }, () => {
 					chrome.storage.sync.set({
 						autoDetoxify: false,
@@ -54,10 +48,6 @@ chrome.runtime.onInstalled.addListener(() => {
 					classificationRationale: '',
 				})
 			}
-			console.log(
-				'Detoxify Comments extension installed with default settings. DeviceID:' +
-					storedDeviceId
-			)
 		})
 	} else {
 		chrome.storage.sync.set({
@@ -71,7 +61,7 @@ chrome.runtime.onInstalled.addListener(() => {
 			classificationCategories: [],
 			classificationRationale: '',
 		})
-		console.log('Error finding deviceId in storage')
+		console.error('Error finding deviceId in storage')
 	}
 })
 
@@ -81,7 +71,6 @@ chrome.sidePanel
 
 chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
 	if (changeInfo.status === 'complete') {
-		console.log('Tab listener', tab, changeInfo)
 		if (tab.url && tab.url.includes('github.com')) {
 			chrome.storage.local.get(
 				[
@@ -124,7 +113,6 @@ chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
 				classificationCategories: [],
 				classificationRationale: '',
 			})
-			console.log('Tab updated.')
 			// chrome.sidePanel.setOptions({
 			// 	tabId,
 			// 	path: 'index.html',
@@ -137,7 +125,6 @@ chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
 			// })
 			//turn off all event listeners
 		} else {
-			console.log("Restarting the extension's state if tab changed")
 			chrome.runtime.sendMessage({
 				action: 'tabUpdated',
 				content: {
@@ -174,7 +161,6 @@ chrome.tabs.onActivated.addListener(activeInfo => {
 })
 
 chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
-	console.log('Received message:', request)
 	if (request.action === 'contentUpdate') {
 		chrome.runtime.sendMessage({
 			action: 'forwardContentUpdate',
@@ -184,7 +170,6 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
 		return true // By returning true from the listener, you indicate that you will send a response asynchronously.
 	}
 	if (request.action === 'getRedirectedUrl') {
-		console.log('getRedirectedUrl')
 		chrome.tabs.query({ active: true, currentWindow: true }, function (tabs) {
 			sendResponse({ url: tabs[0].url })
 		})
@@ -195,7 +180,6 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
 		chrome.storage.sync
 			.set({
 				toxicityScore: response.result_list,
-				predictions: response.predictions,
 				formId: response.senderMetadata.formId,
 				textareaId: response.senderMetadata.textareaId,
 			})

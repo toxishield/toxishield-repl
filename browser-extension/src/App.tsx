@@ -1,10 +1,22 @@
 import { useEffect, useState } from 'react'
 import './App.css'
+import { inference } from './util/inference.js'
+
+interface ToxicityState {
+	text: string
+	data: (string | number)[][]
+	latency: number
+}
 
 function App() {
 	const [enabled, setEnabled] = useState(false)
 	const [copySuccess, setCopySuccess] = useState(false)
 	const [deviceId, setDeviceId] = useState('')
+	const [toxicity, setToxicity] = useState<ToxicityState>({
+		text: '',
+		data: [],
+		latency: 0,
+	})
 
 	const generateDeviceId = () => {
 		const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'
@@ -27,9 +39,18 @@ function App() {
 		})
 	}
 
+	const resetLocalState = () => {
+		setToxicity({
+			text: '',
+			data: [],
+			latency: 0,
+		})
+	}
+
 	const stopMonitoring = async () => {
 		setEnabled(false)
 		resetSyncState(false)
+		resetLocalState()
 
 		const [tab] = await chrome.tabs.query({ active: true, currentWindow: true })
 		chrome.scripting.executeScript({
@@ -45,7 +66,6 @@ function App() {
 
 				if (window?.__myMutationObserver__) {
 					window.__myMutationObserver__.disconnect()
-					console.log('Mutation observer disconnected')
 				}
 
 				removeAllEventListeners('form')
@@ -76,6 +96,9 @@ function App() {
 
 		chrome.storage.sync.get(['autoDetoxify'], result => {
 			setEnabled(Boolean(result.autoDetoxify))
+			if (!result.autoDetoxify) {
+				resetLocalState()
+			}
 		})
 
 		const handleTabUpdated = async (
@@ -101,6 +124,7 @@ function App() {
 			})
 			setEnabled(false)
 			resetSyncState(false)
+			resetLocalState()
 		}
 
 		chrome.tabs.onUpdated.addListener(handleTabUpdated)
@@ -112,6 +136,39 @@ function App() {
 
 	useEffect(() => {
 		const messageListener = async (message, _sender, sendResponse) => {
+			if (message.action === 'forwardContentUpdate') {
+				try {
+					const content = message.content.text
+					const result = await inference(content)
+					setToxicity({
+						text: content,
+						data: result.result_list,
+						latency: result.duration,
+					})
+
+					sendResponse({
+						forwardContentUpdate: true,
+						senderMetadata: message.content,
+						duration: result.duration,
+						result_list: result.result_list,
+						text: content,
+					})
+
+					chrome.runtime.sendMessage({
+						action: 'toxicityScore',
+						content: {
+							forwardContentUpdate: true,
+							senderMetadata: message.content,
+							duration: result.duration,
+							result_list: result.result_list,
+							text: content,
+						},
+					})
+				} catch (error) {
+					console.error('Inference failed', error)
+				}
+			}
+
 			if (message.action === 'getDeviceId') {
 				sendResponse({
 					deviceId,
@@ -133,6 +190,7 @@ function App() {
 	const onHighlighClick = async () => {
 		setEnabled(true)
 		resetSyncState(true)
+		resetLocalState()
 
 		const [tab] = await chrome.tabs.query({ active: true, currentWindow: true })
 		chrome.scripting.executeScript({
@@ -161,6 +219,46 @@ function App() {
 					<button className="monitoring-button" onClick={stopMonitoring}>
 						Stop Scanning
 					</button>
+					<br />
+					<br />
+					{toxicity.text ? (
+						<div className="toxicity-stats">
+							<div className="stat-item">
+								<h4>Toxicity</h4>
+								<span style={{ marginBottom: '5px' }}>
+									<span style={{ fontWeight: 'bold', marginBottom: '5px' }}>
+										Evaluating:{' '}
+									</span>
+									{' ' + toxicity.text}
+								</span>
+								<br />
+								<br />
+								<div className="toxicity-bars">
+									{Array.isArray(toxicity.data) &&
+										toxicity.data.map((item, index) => (
+											<div key={index} className="toxicity-bar">
+												<div className="bar-label">{item[0]}</div>
+												<div className="bar-container">
+													<div
+														className={`bar-fill ${String(item[0]).toLowerCase()}`}
+														style={{ width: `${item[1]}%` }}
+													></div>
+												</div>
+												<div className="bar-percentage">{item[1]}%</div>
+											</div>
+										))}
+								</div>
+							</div>
+							<div className="stat-item latency">
+								<span>
+									Latency:{' '}
+									<span className="latency-value">
+										{toxicity.latency.toFixed(2)} ms
+									</span>
+								</span>
+							</div>
+						</div>
+					) : null}
 				</div>
 			) : (
 				<>

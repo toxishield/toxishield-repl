@@ -1,13 +1,12 @@
-console.log(' == Starting detoxification process == ')
-
 var BACKEND_BASE_URL = 'http://localhost:3000'
 var DEFAULT_SELECTED_MODEL = {
 	id: 'gpt-4o-mini',
 	provider: 'openai',
 }
 
-if (typeof style === 'undefined') {
+if (!document.getElementById('toxishield-content-styles')) {
 	const style = document.createElement('style')
+	style.id = 'toxishield-content-styles'
 	style.textContent = `
         .loader {
             border: 4px solid #f3f3f3;
@@ -70,7 +69,6 @@ if (typeof extractJson === 'undefined') {
 				const parsedJson = window.isValidJsonObject(jsonMatch[1])
 					? JSON.parse(jsonMatch[1])
 					: jsonMatch[1]
-				console.log('Parsed:', parsedJson)
 				return parsedJson
 			} catch (error) {
 				console.error('Failed to parse JSON:', error)
@@ -128,31 +126,32 @@ if (typeof isNonToxicClassification === 'undefined') {
  * @param {Object} sender.tab.url - The URL of the current tab.
  * @returns {boolean} - Indicates if the message processing is ongoing.
  */
-chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
-	if (message.action === 'newPageUrl') {
-		console.log('New page URL:', message)
-		// Handle the new URL as needed
-		// Call backend api to save comment url
-		fetch('https://api.toxishield.example.com/logs/feedback', {
-			method: 'POST',
-			headers: {
-				'Content-Type': 'application/json',
-			},
-			body: JSON.stringify({
-				url: message.url,
-				textarea_id: message.prevTextAreaId,
-				device_id: message.deviceId,
-			}),
-		})
-			.then(() => {
-				sendResponse({ received: true })
+if (!window.__toxishieldContentMessageListenerAdded__) {
+	window.__toxishieldContentMessageListenerAdded__ = true
+	chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
+		if (message.action === 'newPageUrl') {
+			fetch('https://api.toxishield.example.com/logs/feedback', {
+				method: 'POST',
+				headers: {
+					'Content-Type': 'application/json',
+				},
+				body: JSON.stringify({
+					url: message.url,
+					textarea_id: message.prevTextAreaId,
+					device_id: message.deviceId,
+				}),
 			})
-			.catch(error => {
-				console.error('Error submitting feedback:', error)
-			})
-		sendResponse({ received: true })
-	}
-})
+				.then(() => {
+					sendResponse({ received: true })
+				})
+				.catch(error => {
+					console.error('Error submitting feedback:', error)
+					sendResponse({ received: false })
+				})
+			return true
+		}
+	})
+}
 
 /**
  * Checks if autoDetoxify is enabled and sets up listeners and observers accordingly.
@@ -167,86 +166,81 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
  * @name autoDetoxifySetup
  * @listens chrome.storage.sync
  */
-chrome.storage.sync.get(
-	['autoDetoxify', 'toxicityScore'],
-	({ autoDetoxify, toxicityScore }) => {
-		console.log('autoDetoxify', autoDetoxify, 'toxicityScore', toxicityScore)
-		if (chrome.runtime.lastError) {
-			console.error(chrome.runtime.lastError)
-			return
-		}
+function initializeAutoDetoxifySetup() {
+	chrome.storage.sync.get(
+		['autoDetoxify', 'toxicityScore'],
+		({ autoDetoxify, toxicityScore }) => {
+			if (chrome.runtime.lastError) {
+				console.error(chrome.runtime.lastError)
+				return
+			}
 
-		// make sure they are not called redundantly
-		if (autoDetoxify && toxicityScore && toxicityScore.length === 0) {
-			console.log('Calling attachListenersToForms')
-			attachListenersToForms() // text area listeners are added within the form so they do not need to be called separately
+			if (!autoDetoxify || !toxicityScore || toxicityScore.length !== 0) {
+				return
+			}
 
-			/**
-			 * MutationObserver that watches for new forms added to the DOM.
-			 * When a new form is detected, it attaches necessary listeners.
-			 *
-			 * @type {MutationObserver}
-			 */
+			attachListenersToForms()
+
+			if (window.__myMutationObserver__) {
+				window.__myMutationObserver__.disconnect()
+			}
+
 			window.__myMutationObserver__ = new MutationObserver(mutations => {
 				mutations.forEach(mutation => {
-					if (mutation.type === 'childList') {
-						mutation.addedNodes.forEach(node => {
-							if (node instanceof HTMLElement) {
-								// Check if the node is a form
-								const forms = node.querySelectorAll('form')
-								forms.forEach(form => {
-									if (!form.hasAttribute('data-detoxify-listener')) {
-										const uniqueId = `form_${Date.now()}_${Math.random()
-											.toString(36)
-											.substr(2, 9)}`
-										form.setAttribute('data-detoxify-id', uniqueId)
-										console.log(
-											`[MutationObserver] Attaching listener to form with ID: ${form.id}`
-										)
-										form.addEventListener('submit', e =>
-											handleFormSubmissions(e, 'openai')
-										)
-										form.setAttribute('data-detoxify-listener', 'true')
-										// add textarea listener
-										const textAreaElement = window.getReviewTextarea(form)
-										if (textAreaElement) {
-											textAreaElement.addEventListener(
-												'input',
-												(() => {
-													let timeoutId
-													return () => {
-														console.log('input event', textAreaElement.value)
-														clearTimeout(timeoutId)
-														timeoutId = setTimeout(() => {
-															chrome.runtime.sendMessage({
-																action: 'contentUpdate',
-																content: {
-																	text: textAreaElement.value,
-																	textareaId: textAreaElement.id,
-																	formId: form.id,
-																},
-															})
-														}, 500) // 500ms delay, adjust as needed
-													}
-												})()
-											)
+					if (mutation.type !== 'childList') {
+						return
+					}
+					mutation.addedNodes.forEach(node => {
+						if (!(node instanceof HTMLElement)) {
+							return
+						}
+						const forms = node.querySelectorAll('form')
+						forms.forEach(form => {
+							if (form.hasAttribute('data-detoxify-listener')) {
+								return
+							}
+							const uniqueId = `form_${Date.now()}_${Math.random()
+								.toString(36)
+								.substr(2, 9)}`
+							form.setAttribute('data-detoxify-id', uniqueId)
+							form.addEventListener('submit', e => handleFormSubmissions(e))
+							form.setAttribute('data-detoxify-listener', 'true')
+							const textAreaElement = window.getReviewTextarea(form)
+							if (textAreaElement) {
+								textAreaElement.addEventListener(
+									'input',
+									(() => {
+										let timeoutId
+										return () => {
+											clearTimeout(timeoutId)
+											timeoutId = setTimeout(() => {
+												chrome.runtime.sendMessage({
+													action: 'contentUpdate',
+													content: {
+														text: textAreaElement.value,
+														textareaId: textAreaElement.id,
+														formId: form.id,
+													},
+												})
+											}, 500)
 										}
-									}
-								})
+									})()
+								)
 							}
 						})
-					}
+					})
 				})
 			})
 
-			// Start observing
 			window.__myMutationObserver__.observe(document.body, {
 				childList: true,
 				subtree: true,
 			})
 		}
-	}
-)
+	)
+}
+
+initializeAutoDetoxifySetup()
 
 /**
  * Function to block network requests when submit buttons are clicked, if "hello" is present.
@@ -255,7 +249,6 @@ chrome.storage.sync.get(
 async function handleFormSubmissions(ev) {
 	ev.preventDefault()
 
-	console.log(ev)
 	const form = ev.target
 	const formData = new FormData(form)
 
@@ -263,11 +256,9 @@ async function handleFormSubmissions(ev) {
 	// Log all form values
 	for (const [name, value] of formData.entries()) {
 		if (name === 'comment[body]') {
-			console.log(`Value====\n${name}: ${value}\n===========`)
 			formContent = value
 		}
 		if (name === 'pull_request_review[body]') {
-			console.log(`Value====\n${name}: ${value}\n===========`)
 			formContent = value
 		}
 	}
@@ -287,8 +278,6 @@ async function handleFormSubmissions(ev) {
 		? textAreaElement.value
 		: formContent ?? ''
 
-	console.log(`TextArea Value: ${content}`)
-
 	if (!content.trim()) {
 		form.submit()
 		return
@@ -297,6 +286,8 @@ async function handleFormSubmissions(ev) {
 	let isToxicFlagged = false
 	let deviceId = localStorage.getItem('toxiShieldDeviceId')
 	let selectedModel = DEFAULT_SELECTED_MODEL
+	let toxicityScore = []
+	let storedTextareaId = ''
 	let classificationResult = {
 		categories: [],
 		rationale: '',
@@ -309,6 +300,8 @@ async function handleFormSubmissions(ev) {
 					'deviceId',
 					'selectedModelId',
 					'selectedModelProvider',
+					'toxicityScore',
+					'textareaId',
 				],
 				items => {
 					if (chrome.runtime.lastError) {
@@ -327,8 +320,64 @@ async function handleFormSubmissions(ev) {
 					? 'ollama'
 					: DEFAULT_SELECTED_MODEL.provider,
 		}
+		toxicityScore = Array.isArray(result.toxicityScore)
+			? result.toxicityScore
+			: []
+		storedTextareaId = result.textareaId || ''
 	} catch (error) {
 		console.error('Error accessing selected model:', error)
+	}
+
+	if (
+		storedTextareaId !== textAreaElement?.id ||
+		!Array.isArray(toxicityScore) ||
+		toxicityScore.length === 0
+	) {
+		chrome.runtime.sendMessage({
+			action: 'contentUpdate',
+			content: {
+				text: textAreaElement?.value || content,
+				textareaId: textAreaElement?.id,
+				formId: form.id,
+			},
+		})
+		await new Promise(resolve => setTimeout(resolve, 500))
+		handleFormSubmissions(ev)
+		return
+	}
+
+	const score = toxicityScore[0]?.[1]
+	const label = toxicityScore[0]?.[0]
+	isToxicFlagged =
+		typeof score === 'number' && score > 50 && String(label) === 'toxic'
+
+	if (!isToxicFlagged) {
+		chrome.storage.sync.set({
+			autoDetoxify: true,
+			toxicityScore: [],
+			formId: '',
+			textareaId: '',
+			classificationText: '',
+			classificationCategories: [],
+			classificationRationale: '',
+		})
+		chrome.storage.local.set(
+			{
+				expectingNavigation: true,
+				prevTextAreaId: textAreaElement?.id ?? null,
+				prevFormId: form.id,
+				deviceId: deviceId,
+				prevToxicityScore: toxicityScore,
+			},
+			() => {
+				form.submit()
+			}
+		)
+		return
+	}
+
+	if (textAreaElement) {
+		textAreaElement.style.border = '2px solid red'
 	}
 
 	const suggestionBox = document.createElement('div')
@@ -389,8 +438,6 @@ async function handleFormSubmissions(ev) {
 	const categories = Array.isArray(classificationResult.categories)
 		? classificationResult.categories
 		: []
-	isToxicFlagged =
-		categories.length > 0 && !window.isNonToxicClassification(categories)
 
 	suggestionBox.textContent = `Categories: ${
 		categories.length ? categories.join(', ') : 'Unavailable'
@@ -407,7 +454,6 @@ async function handleFormSubmissions(ev) {
 	suggestionBox.appendChild(classificationLoader)
 
 	// Call detoxify model
-	console.log(`Calling TST model ===${deviceId}`)
 	const inferenceRoute =
 		selectedModel.provider === 'ollama'
 			? '/inference/detoxify'
@@ -433,10 +479,8 @@ async function handleFormSubmissions(ev) {
 	}
 
 	classificationLoader.remove()
-	console.log('===> API response:', result)
-
 	if (!result) {
-		console.log('Something went wrong with LLM completion')
+		console.error('Something went wrong with LLM completion')
 		chrome.storage.sync.set({
 			autoDetoxify: true,
 			toxicityScore: [],
@@ -741,7 +785,6 @@ async function handleFormSubmissions(ev) {
 						reviewCommentBtn.disabled = false
 					}
 					// Log the ratings
-					console.log('Submitted ratings:', { rating1, rating2 })
 					fetch(`${BACKEND_BASE_URL}/logs/rating`, {
 						method: 'POST',
 						headers: {
@@ -778,7 +821,6 @@ async function handleFormSubmissions(ev) {
 					reviewCommentBtn.disabled = false
 				}
 				// Log the ratings
-				console.log('Submitted ratings:', { rating1, rating2 })
 				fetch(`${BACKEND_BASE_URL}/logs/rating`, {
 					method: 'POST',
 					headers: {
@@ -814,11 +856,8 @@ async function handleFormSubmissions(ev) {
 
 			// Prevent form submission
 			ev.preventDefault()
-			console.log('Form submission blocked due to presence of', result)
 			// break
 		} else {
-			console.log('Submitting form manually')
-
 			chrome.storage.sync.set({
 				autoDetoxify: true,
 				toxicityScore: [],
@@ -843,7 +882,6 @@ async function handleFormSubmissions(ev) {
 
 	if (textAreaElement) {
 		textAreaElement.addEventListener('input', () => {
-			console.log('input event', textAreaElement.value)
 			window.setClassificationState({
 				text: '',
 				categories: [],
@@ -896,15 +934,13 @@ function attachListenersToForms() {
 		// const forms = document.getElementsByTagName('form')
 		const forms = document.querySelectorAll('form')
 
-		console.log(`Found ${forms.length} forms on the page.`)
 		forms.forEach(form => {
 			if (!form.hasAttribute('data-detoxify-listener')) {
 				const uniqueId = `form_${Date.now()}_${Math.random()
 					.toString(36)
 					.substr(2, 9)}`
 				form.setAttribute('data-detoxify-id', uniqueId)
-				console.log(`Attaching listener to form with ID: ${form.id}`)
-				form.addEventListener('submit', e => handleFormSubmissions(e, 'openai'))
+				form.addEventListener('submit', e => handleFormSubmissions(e))
 				form.setAttribute('data-detoxify-listener', 'true')
 				// add textarea listener
 				const textAreaElement = window.getReviewTextarea(form)
@@ -914,7 +950,6 @@ function attachListenersToForms() {
 						(() => {
 							let timeoutId
 							return () => {
-								console.log('input event', textAreaElement.value)
 								clearTimeout(timeoutId)
 								timeoutId = setTimeout(() => {
 									chrome.runtime.sendMessage({
@@ -933,8 +968,7 @@ function attachListenersToForms() {
 			}
 		})
 	} catch (error) {
-		console.log('Error in attaching event listener to forms')
-		console.log(error)
+		console.error('Error in attaching event listener to forms', error)
 	}
 }
 
@@ -943,18 +977,13 @@ function attachTextAreaListener() {
 	const textAreaElements = document.querySelectorAll(
 		'textarea[name="comment[body]"], textarea[name="pull_request_review[body]"]'
 	)
-	console.log(`Found ${textAreaElements.length} text areas on the page.`)
 	for (let i = 0; i < textAreaElements.length; i++) {
-		console.log(
-			`Attaching listener to text area with ID: ${textAreaElements[i].id}`
-		)
 		textAreaElements[i].addEventListener(
 			'input',
 			(() => {
 				let timeoutId
 				const textAreaElement = textAreaElements[i]
 				return () => {
-					console.log('input event', textAreaElement.value)
 					clearTimeout(timeoutId)
 					timeoutId = setTimeout(() => {
 						chrome.runtime.sendMessage({
