@@ -1,3 +1,4 @@
+;(() => {
 var BACKEND_BASE_URL = 'http://localhost:3000'
 var DEFAULT_SELECTED_MODEL = {
 	id: 'gpt-4o-mini',
@@ -999,3 +1000,4 @@ function attachTextAreaListener() {
 		)
 	}
 }
+})()
