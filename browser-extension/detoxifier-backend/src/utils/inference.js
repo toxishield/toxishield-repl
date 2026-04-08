@@ -5,12 +5,14 @@ const reviewLogQuery = require('../queries/reviewLogQuery')
 const { prompt: classificationPrompt } = require('../prompts/classify')
 
 const baseUrl = config.openai.baseUrl
+const openRouterBaseUrl = config.openrouter.baseUrl
 const ollamaBaseUrl = process.env.OLLAMA_BASE_URL || 'http://localhost:11434'
 const apiKey = config.openai.apiKey
+const openRouterApiKey = config.openrouter.apiKey
 const DEFAULT_OLLAMA_MODEL = process.env.OLLAMA_MODEL || 'llama:latest'
 const DEFAULT_OPENAI_MODEL = config.openai.model || 'gpt-4o-mini'
 const OPENAI_MODELS = ['gpt-4o', 'gpt-4o-mini']
-const CLASSIFICATION_MODEL = 'gpt-4o-mini'
+const CLASSIFICATION_MODEL = 'anthropic/claude-3.5-sonnet'
 
 const normalizeAvailableModels = models => {
 	const seen = new Set()
@@ -286,7 +288,7 @@ async function llmClassify(text, metadata = {}) {
 
 	try {
 		const { data } = await axios.post(
-			`${baseUrl}/v1/chat/completions`,
+			`${openRouterBaseUrl}/chat/completions`,
 			{
 				model: CLASSIFICATION_MODEL,
 				messages: classificationPrompt(text),
@@ -295,7 +297,9 @@ async function llmClassify(text, metadata = {}) {
 			{
 				headers: {
 					'Content-Type': 'application/json',
-					Authorization: `Bearer ${apiKey}`,
+					Authorization: `Bearer ${openRouterApiKey}`,
+					'HTTP-Referer': 'http://localhost:3000',
+					'X-Title': 'ToxiShield',
 				},
 			}
 		)

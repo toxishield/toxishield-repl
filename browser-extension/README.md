@@ -8,7 +8,6 @@ The backend API (`detoxifier-backend/`) is co-located here and must be running f
 
 **Stage 1 — Local detection:** A content script intercepts PR comment form submissions on `github.com` and forwards the text to the side panel, which runs:
 - `bert-base/classifier_int8.onnx` — the fine-tuned BERT model (INT8 ONNX) loaded via `onnxruntime-web` (`src/util/inference.js`)
-- `@tensorflow-models/toxicity` — secondary TF.js model for ensemble scoring
 
 If the combined toxicity score exceeds 0.5, the comment is flagged.
 
@@ -30,14 +29,16 @@ This is the INT8-quantised export of `[ANONYMIZED-ORG]/toxic-classifier-38k` pro
 
 ```bash
 cd browser-extension/detoxifier-backend
-cp .env.example .env        # fill in OPENAI_API_KEY, DB credentials, OLLAMA_BASE_URL
+cp .env.example .env        # fill in OPENAI_API_KEY, DB credentials, OLLAMA_BASE_URL, OPENROUTER_API_KEY
 npm install
 npm start                   # runs on http://localhost:3000
 ```
 
 The backend requires:
 - **PostgreSQL** for logging (or use the included `docker-compose.yml`: `docker-compose up -d`)
-- **Ollama** with the fine-tuned Llama model loaded: `ollama run llama3.1-8B-ft:latest`
+- **Ollama** with the fine-tuned Llama model loaded: `ollama run hf.co/showvikdbz/llama-3.2-3b-teacher-4o-05-13-gguf:Q8_0`
+
+The defaults in this repository assumes Ollama running on the local machine as a service. If you choose to run a separate Ollama contained in this project, you may uncomment the Ollama service in `docker-compose.yml` and update the `OLLAMA_BASE_URL` environment variable to `http://ollama:11434`, assuming that docker compose can resolve DNS by service names.
 
 ### 2. Load the Extension
 
@@ -52,7 +53,8 @@ A pre-built distribution is in `toxishield/`. To load it:
 1. Navigate to any GitHub pull request
 2. Open the ToxiShield side panel
 3. Click **Start Toxicity Scan**
-4. Write a PR comment — ToxiShield will flag toxic text and suggest a detoxified alternative
+4. Using the drop down model selector, select a model for detoxification. The drop down will portray all models present in the local Ollama, GPT 4o, and GPT 4o mini. If you want to run these models, you must provide your OpenAI API key in the `.env`.
+5. Submit a PR comment — ToxiShield will classify the toxicity using Claude 3.5 Sonnet, the best performing classifier, and flag toxic text and suggest a detoxified alternative.
 
 ## Development Build
 

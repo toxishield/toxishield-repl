@@ -17,6 +17,10 @@ module.exports = {
 		apiKey: process.env.OPENAI_API_KEY,
 		model: process.env.OPENAI_MODEL || 'gpt-4o-mini-2024-07-18',
 	},
+	openrouter: {
+		baseUrl: 'https://openrouter.ai/api/v1',
+		apiKey: process.env.OPENROUTER_API_KEY,
+	},
 	aws: {
 		region: process.env.AWS_REGION,
 		accessKeyId: process.env.AWS_ACCESS_KEY_ID,
