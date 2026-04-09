@@ -1,6 +1,6 @@
 # ToxiShield — Replication Package
 
-> Replication package for **"ToxiShield: Promoting Inclusive Developer Communication through Real-Time Toxicity Filtering"** (FSE 2026, under review).
+> Replication package for **"ToxiShield: Promoting Inclusive Developer Communication through Real-Time Toxicity Filtering"** (FSE 2026).
 
 ToxiShield is a Chrome extension for real-time toxicity detection and detoxification in GitHub pull request reviews. It is built around three ML modules, evaluated end-to-end through a user study with 10 professional developers.
 
