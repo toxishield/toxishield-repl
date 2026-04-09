@@ -6,10 +6,12 @@ const { prompt: classificationPrompt } = require('../prompts/classify')
 
 const baseUrl = config.openai.baseUrl
 const openRouterBaseUrl = config.openrouter.baseUrl
-const ollamaBaseUrl = process.env.OLLAMA_BASE_URL || 'http://localhost:11434'
+const ollamaBaseUrl = process.env.OLLAMA_BASE_URL || 'http://ollama:11434'
 const apiKey = config.openai.apiKey
 const openRouterApiKey = config.openrouter.apiKey
-const DEFAULT_OLLAMA_MODEL = process.env.OLLAMA_MODEL || 'llama:latest'
+const DEFAULT_OLLAMA_MODEL =
+	process.env.OLLAMA_MODEL ||
+	'hf.co/showvikdbz/llama-3.2-3b-teacher-4o-05-13-gguf:Q8_0'
 const DEFAULT_OPENAI_MODEL = config.openai.model || 'gpt-4o-mini'
 const OPENAI_MODELS = ['gpt-4o', 'gpt-4o-mini']
 const CLASSIFICATION_MODEL = 'anthropic/claude-3.5-sonnet'
@@ -261,22 +263,111 @@ async function llmInference(text, metadata) {
 	}
 }
 
+const CLASSIFICATION_CATEGORIES = [
+	'None: Is not toxic',
+	'Profanity',
+	'Trolling',
+	'Insult',
+	'Self deprecation',
+	'Others',
+	'Entitlement',
+	'Identity attack',
+	'Threats',
+	'Obscenity',
+	'Flirtation',
+	'Arrogance',
+]
+
+const normalizeClassificationContent = content => {
+	if (typeof content === 'string') {
+		return content.trim()
+	}
+
+	if (Array.isArray(content)) {
+		return content
+			.map(item => {
+				if (typeof item === 'string') {
+					return item
+				}
+
+				if (typeof item?.text === 'string') {
+					return item.text
+				}
+
+				if (typeof item?.content === 'string') {
+					return item.content
+				}
+
+				return ''
+			})
+			.join('\n')
+			.trim()
+	}
+
+	return ''
+}
+
+const stripCodeFences = content =>
+	content.replace(/^```(?:xml)?\s*/i, '').replace(/\s*```$/i, '').trim()
+
 const extractXmlTag = (content, tagName) => {
 	const match = content.match(
-		new RegExp(`<${tagName}>([\\s\\S]*?)<\\/${tagName}>`, 'i')
+		new RegExp(
+			`<${tagName}(?:\\s+[^>]*)?>([\\s\\S]*?)<\\/${tagName}>`,
+			'i'
+		)
 	)
 	return match ? match[1].trim() : ''
 }
 
-const parseClassificationResponse = content => {
-	const categoriesContent = extractXmlTag(content, 'categories')
-	const rationale = extractXmlTag(content, 'rationale')
+const extractLabeledSection = (content, label) => {
+	const match = content.match(
+		new RegExp(`${label}\\s*:\\s*([\\s\\S]*?)(?:\\n[A-Za-z ][A-Za-z ]*:\\s|$)`, 'i')
+	)
+	return match ? match[1].trim() : ''
+}
+
+const normalizeCategory = category => {
+	const normalized = category.replace(/^[-*]\s*/, '').trim()
+	const matchedCategory = CLASSIFICATION_CATEGORIES.find(
+		validCategory => validCategory.toLowerCase() === normalized.toLowerCase()
+	)
+	return matchedCategory || normalized
+}
+
+const parseCategories = categoriesContent => {
+	if (!categoriesContent) {
+		return []
+	}
+
+	return categoriesContent
+		.split(/,|\n/)
+		.map(normalizeCategory)
+		.filter(Boolean)
+}
+
+const inferCategoriesFromText = content => {
+	const normalizedContent = content.replace(/\s+/g, ' ').trim()
+	const matchedCategories = CLASSIFICATION_CATEGORIES.filter(category =>
+		normalizedContent.toLowerCase().includes(category.toLowerCase())
+	)
+
+	return matchedCategories.length ? matchedCategories : []
+}
+
+const parseClassificationResponse = rawContent => {
+	const content = stripCodeFences(normalizeClassificationContent(rawContent))
+	const categoriesContent =
+		extractXmlTag(content, 'categories') ||
+		extractLabeledSection(content, 'categories')
+	const rationale =
+		extractXmlTag(content, 'rationale') ||
+		extractLabeledSection(content, 'rationale')
+	const categories =
+		parseCategories(categoriesContent) || inferCategoriesFromText(content)
 
 	return {
-		categories: categoriesContent
-			.split(',')
-			.map(category => category.trim())
-			.filter(Boolean),
+		categories: categories.length ? categories : inferCategoriesFromText(content),
 		rationale,
 	}
 }
@@ -304,20 +395,34 @@ async function llmClassify(text, metadata = {}) {
 			}
 		)
 
-		if (!data?.choices?.length || !data.choices[0]?.message?.content) {
+		const content = data?.choices?.[0]?.message?.content
+
+		if (!data?.choices?.length || !content) {
 			logger.error('Invalid response from classification model:', data)
 			return {
 				categories: [],
-				rationale: 'Unable to classify comment',
+				rationale: '',
 			}
 		}
 
-		return parseClassificationResponse(data.choices[0].message.content)
+		const parsedResponse = parseClassificationResponse(content)
+
+		if (!parsedResponse.categories.length && !parsedResponse.rationale) {
+			logger.error('Unable to parse classification model response:', {
+				content,
+			})
+			return {
+				categories: [],
+				rationale: '',
+			}
+		}
+
+		return parsedResponse
 	} catch (error) {
 		logger.error('Error in llmClassify', { error })
 		return {
 			categories: [],
-			rationale: 'Unable to classify comment',
+			rationale: '',
 		}
 	}
 }

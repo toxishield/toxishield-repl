@@ -14,6 +14,21 @@ const { openAICompleteSchema } = require('../validators/inferenceValidator')
 
 const router = express.Router()
 
+const formatClassificationResponse = response => {
+	const categories = Array.isArray(response?.categories)
+		? response.categories.filter(Boolean)
+		: []
+	const rationale = response?.rationale?.trim()
+
+	return {
+		model: CLASSIFICATION_MODEL,
+		categories,
+		rationale:
+			rationale ||
+			(categories.length ? `Classified as ${categories.join(', ')}` : ''),
+	}
+}
+
 const formatInferenceResponse = (response, text) => {
 	if (response && response.rationale && response.rephrased_comment) {
 		return {
@@ -78,21 +93,10 @@ router.post(
 				textarea_id,
 			})
 
-			res.json({
-				model: CLASSIFICATION_MODEL,
-				categories: Array.isArray(response?.categories)
-					? response.categories
-					: [],
-				rationale:
-					response?.rationale?.trim() || 'Unable to classify comment',
-			})
+			res.json(formatClassificationResponse(response))
 		} catch (error) {
 			logger.error('Error in OpenAI classification:', error)
-			res.status(500).json({
-				model: CLASSIFICATION_MODEL,
-				categories: [],
-				rationale: 'Unable to classify comment',
-			})
+			res.status(500).json(formatClassificationResponse(null))
 		}
 	}
 )

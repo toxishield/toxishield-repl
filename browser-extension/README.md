@@ -21,7 +21,7 @@ The classifier ONNX file must be placed at:
 browser-extension/public/bert-base/classifier_int8.onnx
 ```
 
-This is the INT8-quantised export of `[ANONYMIZED-ORG]/toxic-classifier-38k` produced by the training notebook in `../toxicity-filter/`. The vocabulary file (`vocab.json`) is already bundled at `public/static/vocab.json`.
+This is the INT8-quantised export of `toxishield/toxic-classifier-38k` on HuggingFace produced by the training notebook in `../toxicity-filter/`. The vocabulary file (`vocab.json`) is already bundled at `public/static/vocab.json`.
 
 ## Quick Start
 
@@ -29,16 +29,22 @@ This is the INT8-quantised export of `[ANONYMIZED-ORG]/toxic-classifier-38k` pro
 
 ```bash
 cd browser-extension/detoxifier-backend
-cp .env.example .env        # fill in OPENAI_API_KEY, DB credentials, OLLAMA_BASE_URL, OPENROUTER_API_KEY
+cp .env.example .env        # fill in OPENAI_API_KEY, DB credentials, OPENROUTER_API_KEY
 npm install
-npm start                   # runs on http://localhost:3000
+docker compose up -d        # starts postgres, ollama, and the backend on http://localhost:3000
 ```
 
 The backend requires:
-- **PostgreSQL** for logging (or use the included `docker-compose.yml`: `docker-compose up -d`)
-- **Ollama** with the fine-tuned Llama model loaded: `ollama run hf.co/showvikdbz/llama-3.2-3b-teacher-4o-05-13-gguf:Q8_0`
+- **PostgreSQL** for logging
+- **Ollama** with the fine-tuned Llama model loaded
 
-The defaults in this repository assumes Ollama running on the local machine as a service. If you choose to run a separate Ollama contained in this project, you may uncomment the Ollama service in `docker-compose.yml` and update the `OLLAMA_BASE_URL` environment variable to `http://ollama:11434`, assuming that docker compose can resolve DNS by service names.
+The default setup now uses the `ollama` service from [docker-compose.yml](/home/pantha/research/ToxiShield/browser-extension/detoxifier-backend/docker-compose.yml). On startup it serves Ollama on `http://ollama:11434` inside the compose network and runs:
+
+```bash
+ollama run hf.co/showvikdbz/llama-3.2-3b-teacher-4o-05-13-gguf:Q8_0
+```
+
+If you run the backend outside Docker, override `OLLAMA_BASE_URL` back to `http://localhost:11434` in `.env`.
 
 ### 2. Load the Extension
 

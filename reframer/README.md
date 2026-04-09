@@ -17,7 +17,7 @@ Text detoxification via teacher-student knowledge distillation. GPT-4o-2024-05-1
 
 | Resource | Handle |
 |---|---|
-| Parallel dataset | `[ANONYMIZED-ORG]/20k-dataset-parallel` |
+| Parallel dataset | `toxishield/20k-dataset-parallel` |
 
 ## Sub-directories
 
@@ -52,7 +52,7 @@ pip install -r ../requirements.txt
 jupyter notebook notebooks/fine-tune-huggingface.ipynb
 ```
 
-The notebook loads `[ANONYMIZED-ORG]/20k-dataset-parallel`, fine-tunes `meta-llama/Llama-3.2-3B-Instruct` using LoRA (rank 16, 10 epochs), and pushes the merged model to HuggingFace Hub.
+The notebook loads `toxishield/20k-dataset-parallel`, fine-tunes `meta-llama/Llama-3.2-3B-Instruct` using LoRA (rank 16, 10 epochs), and pushes the merged model to HuggingFace Hub.
 
 ## Evaluate Detoxification Quality
 

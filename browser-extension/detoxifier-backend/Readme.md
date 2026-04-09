@@ -46,15 +46,19 @@ project-root/
    PGPASSWORD=your-postgres-password
    ENDPOINT_ID=your-endpoint-id
    OPENAI_API_KEY=your-openai-api-key
+   OPENROUTER_API_KEY=your-openrouter-api-key
+   OLLAMA_BASE_URL=http://ollama:11434
+   OLLAMA_MODEL=hf.co/showvikdbz/llama-3.2-3b-teacher-4o-05-13-gguf:Q8_0
    ```
 
 ## Running the Application
 
 1. Start the server:
    ```
-   npm start
+   docker compose up -d
    ```
 2. The server will run on `http://localhost:3000`.
+3. The default Docker setup also starts an `ollama` service and warms the default model by running `ollama run hf.co/showvikdbz/llama-3.2-3b-teacher-4o-05-13-gguf:Q8_0`.
 
 ## API Endpoints
 

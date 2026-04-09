@@ -13,6 +13,8 @@ services:
     environment:
       LOAD_ENV: 'true'
       PORT: 3000
+      OLLAMA_BASE_URL: http://ollama:11434
+      OLLAMA_MODEL: hf.co/showvikdbz/llama-3.2-3b-teacher-4o-05-13-gguf:Q8_0
       DB_HOST: postgres
       DB_PORT: 5432
       DB_NAME: toxishield
@@ -23,6 +25,10 @@ services:
       - '3000:3000'
     restart: unless-stopped
     depends_on:
+      ollama:
+        condition: service_healthy
+      ollama-pull:
+        condition: service_completed_successfully
       postgres:
         condition: service_healthy
     healthcheck:
@@ -38,9 +44,6 @@ services:
       timeout: 10s
       retries: 5
       start_period: 20s
-    extra_hosts:
-      - "host.docker.internal:host-gateway"
-
   postgres:
     image: postgres:16-alpine
     environment:
@@ -58,23 +61,38 @@ services:
       timeout: 5s
       retries: 10
 
-    # depends_on:
-    #   - ollama
+  ollama:
+    image: ollama/ollama:latest
+    environment:
+      OLLAMA_HOST: 0.0.0.0:11434
+    ports:
+      - '11434:11434'
+    volumes:
+      - ollama:/root/.ollama
+    command:
+      - serve
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - ollama
+        - list
+      interval: 15s
+      timeout: 10s
+      retries: 20
+      start_period: 30s
 
-  # ollama:
-  #   image: ollama/ollama
-  #   ports:
-  #     - '11434:11434'
-  #   volumes:
-  #     - ollama:/root/.ollama
-  #   command: ollama run llama:latest
-
-  # ollama-pull:
-  #   image: ollama/ollama
-  #   depends_on:
-  #     - ollama
-  #   restart: 'no'
-  #   command: ollama pull gemma2:2b
+  ollama-pull:
+    image: ollama/ollama:latest
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    command:
+      - pull
+      - hf.co/showvikdbz/llama-3.2-3b-teacher-4o-05-13-gguf:Q8_0
+    restart: "no"
 volumes:
   postgres_data:
   ollama:
